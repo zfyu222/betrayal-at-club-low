@@ -1,0 +1,896 @@
+{
+  "1": {
+    "resource": "level0#28468/intComparisonList/1/eventIfTrue/m_PersistentCalls/m_Calls/2/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "IntComparisonActions / InfoTextSource, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "2": {
+    "resource": "level0#28468/intComparisonList/2/eventIfTrue/m_PersistentCalls/m_Calls/1/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "IntComparisonActions / InfoTextSource, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "3": {
+    "resource": "level0#28477/intComparisonList/0/eventIfTrue/m_PersistentCalls/m_Calls/2/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "IntComparisonActions / InfoTextSource, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "4": {
+    "resource": "level0#28482/intComparisonList/0/eventIfTrue/m_PersistentCalls/m_Calls/2/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "IntComparisonActions / InfoTextSource, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "5": {
+    "resource": "level0#28712/unityEventsWithStrings/2/response/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SOEventStringListeners / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "6": {
+    "resource": "level0#28866/unityEventsWithStrings/0/response/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SOEventStringListeners / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "7": {
+    "resource": "level0#29057/unityEventsWithStrings/0/response/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SOEventStringListeners / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "8": {
+    "resource": "level0#29057/unityEventsWithStrings/1/response/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SOEventStringListeners / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "9": {
+    "resource": "level0#29057/unityEventsWithStrings/2/response/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SOEventStringListeners / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "10": {
+    "resource": "level0#29057/unityEventsWithStrings/3/response/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SOEventStringListeners / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "11": {
+    "resource": "level0#29057/unityEventsWithStrings/4/response/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SOEventStringListeners / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "12": {
+    "resource": "level0#29057/unityEventsWithStrings/5/response/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SOEventStringListeners / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "13": {
+    "resource": "level0#29057/unityEventsWithStrings/6/response/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SOEventStringListeners / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "14": {
+    "resource": "level0#29057/unityEventsWithStrings/7/response/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SOEventStringListeners / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "15": {
+    "resource": "level0#29057/unityEventsWithStrings/9/response/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SOEventStringListeners / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "16": {
+    "resource": "level0#29057/unityEventsWithStrings/10/response/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SOEventStringListeners / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "17": {
+    "resource": "level0#29086/intComparisonList/1/eventIfTrue/m_PersistentCalls/m_Calls/2/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "IntComparisonActions / InfoTextSource, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "18": {
+    "resource": "level0#29086/intComparisonList/2/eventIfTrue/m_PersistentCalls/m_Calls/1/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "IntComparisonActions / InfoTextSource, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "19": {
+    "resource": "level0#29292/events/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "EventsSimple_CMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "20": {
+    "resource": "level0#29295/events/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "EventsSimple_CMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "21": {
+    "resource": "level0#29298/events/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "EventsSimple_CMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "22": {
+    "resource": "level0#29303/sequenceEvents/1/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "23": {
+    "resource": "level0#29303/sequenceEvents/2/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "24": {
+    "resource": "level0#29303/sequenceEvents/3/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "25": {
+    "resource": "level0#29303/sequenceEvents/4/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "26": {
+    "resource": "level0#29303/sequenceEvents/5/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "27": {
+    "resource": "level0#29310/events/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "EventsSimple_CMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "28": {
+    "resource": "level0#29357/m_OnClick/m_PersistentCalls/m_Calls/6/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "Button / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "29": {
+    "resource": "level0#29358/m_OnClick/m_PersistentCalls/m_Calls/6/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "Button / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "30": {
+    "resource": "level0#29406/events/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "EventsSimple_CMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "31": {
+    "resource": "level0#29414/sequenceEvents/1/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "32": {
+    "resource": "level0#29414/sequenceEvents/2/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "33": {
+    "resource": "level0#29414/sequenceEvents/3/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "34": {
+    "resource": "level0#29414/sequenceEvents/4/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "35": {
+    "resource": "level0#29414/sequenceEvents/5/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "36": {
+    "resource": "level0#29428/events/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "EventsSimple_CMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "37": {
+    "resource": "level0#29504/sequenceEvents/1/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "38": {
+    "resource": "level0#29504/sequenceEvents/2/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "39": {
+    "resource": "level0#29504/sequenceEvents/3/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "40": {
+    "resource": "level0#29513/events/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "EventsSimple_CMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "41": {
+    "resource": "level0#29550/sequenceEvents/1/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "42": {
+    "resource": "level0#29550/sequenceEvents/2/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "43": {
+    "resource": "level0#29550/sequenceEvents/3/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "44": {
+    "resource": "level0#29550/sequenceEvents/4/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "45": {
+    "resource": "level0#29550/sequenceEvents/5/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "46": {
+    "resource": "level0#29564/sequenceEvents/1/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "47": {
+    "resource": "level0#29564/sequenceEvents/3/sequenceEvent/m_PersistentCalls/m_Calls/2/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "48": {
+    "resource": "level0#29564/sequenceEvents/4/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "49": {
+    "resource": "level0#29674/events/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "EventsSimple_CMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "50": {
+    "resource": "level0#29774/events/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "EventsSimple_CMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "51": {
+    "resource": "level0#29785/m_OnClick/m_PersistentCalls/m_Calls/6/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "Button / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "52": {
+    "resource": "level0#29786/m_OnClick/m_PersistentCalls/m_Calls/6/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "Button / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "53": {
+    "resource": "level0#29787/m_OnClick/m_PersistentCalls/m_Calls/6/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "Button / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "54": {
+    "resource": "level0#29788/m_OnClick/m_PersistentCalls/m_Calls/6/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "Button / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "55": {
+    "resource": "level0#29789/m_OnClick/m_PersistentCalls/m_Calls/6/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "Button / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "56": {
+    "resource": "level0#29790/m_OnClick/m_PersistentCalls/m_Calls/6/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "Button / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "57": {
+    "resource": "level0#29791/m_OnClick/m_PersistentCalls/m_Calls/6/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "Button / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "58": {
+    "resource": "level0#29792/m_OnClick/m_PersistentCalls/m_Calls/6/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "Button / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "59": {
+    "resource": "level0#29793/m_OnClick/m_PersistentCalls/m_Calls/6/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "Button / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "60": {
+    "resource": "level0#29796/events/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "EventsSimple_CMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "61": {
+    "resource": "level0#29806/events/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "EventsSimple_CMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "62": {
+    "resource": "level0#29809/events/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "EventsSimple_CMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "63": {
+    "resource": "level0#29857/events/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "EventsSimple_CMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "64": {
+    "resource": "level0#29870/sequenceEvents/2/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "65": {
+    "resource": "level0#29870/sequenceEvents/3/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "66": {
+    "resource": "level0#29876/events/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "EventsSimple_CMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "67": {
+    "resource": "level0#29894/sequenceEvents/2/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "68": {
+    "resource": "level0#29894/sequenceEvents/3/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "69": {
+    "resource": "level0#29926/sequenceEvents/1/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "70": {
+    "resource": "level0#29926/sequenceEvents/2/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "71": {
+    "resource": "level0#29926/sequenceEvents/3/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "72": {
+    "resource": "level0#29926/sequenceEvents/4/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "73": {
+    "resource": "level0#29994/events/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "EventsSimple_CMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "74": {
+    "resource": "level0#30005/events/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "EventsSimple_CMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "75": {
+    "resource": "level0#30007/events/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "EventsSimple_CMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "76": {
+    "resource": "level0#30034/sequenceEvents/1/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "77": {
+    "resource": "level0#30034/sequenceEvents/3/sequenceEvent/m_PersistentCalls/m_Calls/3/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "78": {
+    "resource": "level0#30034/sequenceEvents/4/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "79": {
+    "resource": "level0#30034/sequenceEvents/5/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "80": {
+    "resource": "level0#30034/sequenceEvents/6/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "81": {
+    "resource": "level0#30052/m_OnClick/m_PersistentCalls/m_Calls/6/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "Button / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "82": {
+    "resource": "level0#30063/sequenceEvents/1/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "83": {
+    "resource": "level0#30063/sequenceEvents/2/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "84": {
+    "resource": "level0#30063/sequenceEvents/3/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "85": {
+    "resource": "level0#30063/sequenceEvents/4/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "86": {
+    "resource": "level0#30088/events/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "EventsSimple_CMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "87": {
+    "resource": "level0#30097/events/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "EventsSimple_CMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "88": {
+    "resource": "level0#30253/events/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "EventsSimple_CMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "89": {
+    "resource": "level0#30287/events/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "EventsSimple_CMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "90": {
+    "resource": "level0#30295/events/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "EventsSimple_CMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "91": {
+    "resource": "level0#30316/sequenceEvents/1/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "92": {
+    "resource": "level0#30316/sequenceEvents/2/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "93": {
+    "resource": "level0#30316/sequenceEvents/4/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "94": {
+    "resource": "level0#30316/sequenceEvents/5/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "95": {
+    "resource": "level0#30351/sequenceEvents/1/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "96": {
+    "resource": "level0#30351/sequenceEvents/3/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "97": {
+    "resource": "level0#30351/sequenceEvents/4/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "98": {
+    "resource": "level0#30351/sequenceEvents/5/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "99": {
+    "resource": "level0#30351/sequenceEvents/6/sequenceEvent/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SequencerCMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "100": {
+    "resource": "level1#15171/unityEventsWithStrings/0/response/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SOEventStringListeners / UIEventMan, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "101": {
+    "resource": "level1#15171/unityEventsWithStrings/1/response/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "SOEventStringListeners / UIEventMan, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "102": {
+    "resource": "level1#15861/events/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "EventsSimple_CMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "103": {
+    "resource": "level1#15862/events/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "EventsSimple_CMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "104": {
+    "resource": "level1#15864/events/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "EventsSimple_CMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "105": {
+    "resource": "level1#15867/events/m_PersistentCalls/m_Calls/0/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "EventsSimple_CMD / RythmicTextDisplay, Assembly-CSharp",
+    "text_type": "序列化显示事件"
+  },
+  "106": {
+    "resource": "level2#9358/m_OnClick/m_PersistentCalls/m_Calls/6/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "Button / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "107": {
+    "resource": "level2#9359/m_OnClick/m_PersistentCalls/m_Calls/6/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "Button / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "108": {
+    "resource": "level2#9360/m_OnClick/m_PersistentCalls/m_Calls/6/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "Button / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "109": {
+    "resource": "level2#9361/m_OnClick/m_PersistentCalls/m_Calls/6/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "Button / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "110": {
+    "resource": "level2#9362/m_OnClick/m_PersistentCalls/m_Calls/6/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "Button / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "111": {
+    "resource": "level2#9363/m_OnClick/m_PersistentCalls/m_Calls/6/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "Button / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "112": {
+    "resource": "level2#9364/m_OnClick/m_PersistentCalls/m_Calls/6/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "Button / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "113": {
+    "resource": "level2#9365/m_OnClick/m_PersistentCalls/m_Calls/6/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "Button / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "114": {
+    "resource": "level2#9366/m_OnClick/m_PersistentCalls/m_Calls/6/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "Button / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "115": {
+    "resource": "level2#9367/m_OnClick/m_PersistentCalls/m_Calls/6/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "Button / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "116": {
+    "resource": "level2#11098/m_OnClick/m_PersistentCalls/m_Calls/6/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "Button / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "117": {
+    "resource": "level2#11611/m_OnClick/m_PersistentCalls/m_Calls/6/m_Arguments/m_StringArgument",
+    "group": "序列化显示事件",
+    "note": "Button / TMPro.TMP_Text, Unity.TextMeshPro",
+    "text_type": "序列化显示事件"
+  },
+  "118": {
+    "resource": "Assembly-CSharp.dll#100664207/150",
+    "group": "运行时界面文案",
+    "note": "ClueMan / System.Void ClueMan::ClueReceiverWithMystery(IntSO,UnityEngine.ScriptableObject,ClueSender/ClueSendType,System.Boolean)",
+    "text_type": "运行时界面文案"
+  },
+  "119": {
+    "resource": "Assembly-CSharp.dll#100664213/36",
+    "group": "运行时界面文案",
+    "note": "ClueMan / System.Void ClueMan::NewClueUI(IntSO,UnityEngine.ScriptableObject,System.Boolean)",
+    "text_type": "运行时界面文案"
+  },
+  "120": {
+    "resource": "Assembly-CSharp.dll#100664215/90",
+    "group": "运行时界面文案",
+    "note": "ClueMan / System.Void ClueMan::UpdateClueUI(IntSO,UnityEngine.ScriptableObject,System.Boolean)",
+    "text_type": "运行时界面文案"
+  },
+  "121": {
+    "resource": "Assembly-CSharp.dll#100664216/142",
+    "group": "运行时界面文案",
+    "note": "ClueMan / System.Void ClueMan::StrikeThroughClue(UnityEngine.ScriptableObject,System.Boolean)",
+    "text_type": "运行时界面文案"
+  },
+  "122": {
+    "resource": "Assembly-CSharp.dll#100664218/63",
+    "group": "运行时界面文案",
+    "note": "ClueMan / System.Void ClueMan::RemoveClueUI(IntSO,System.Boolean)",
+    "text_type": "运行时界面文案"
+  },
+  "123": {
+    "resource": "Assembly-CSharp.dll#100664255/69",
+    "group": "运行时界面文案",
+    "note": "ClueTextMan / System.Void ClueTextMan::ClueDataUpdate(IntSO,UnityEngine.ScriptableObject)",
+    "text_type": "运行时界面文案"
+  },
+  "124": {
+    "resource": "Assembly-CSharp.dll#100664325/96",
+    "group": "运行时界面文案",
+    "note": "DiceDataManager2 / System.Void DiceDataManager2::InitDice(System.Int32,System.Int32,System.Int32,System.Int32,ActionSO,System.Collections.Generic.List`1<CoreDice>,System.Collections.Generic.List`1<CoreDice>,UnityEngine.Color,UnityEngine.Color,System.Collections.Generic.List`1<ItemSO>)",
+    "text_type": "运行时界面文案"
+  },
+  "125": {
+    "resource": "Assembly-CSharp.dll#100664376/65",
+    "group": "运行时界面文案",
+    "note": "DiceRollFSM / System.Void DiceRollFSM::ReRollSelectionDice()",
+    "text_type": "运行时界面文案"
+  },
+  "126": {
+    "resource": "Assembly-CSharp.dll#100664376/101",
+    "group": "运行时界面文案",
+    "note": "DiceRollFSM / System.Void DiceRollFSM::ReRollSelectionDice()",
+    "text_type": "运行时界面文案"
+  },
+  "127": {
+    "resource": "Assembly-CSharp.dll#100664497/41",
+    "group": "运行时界面文案",
+    "note": "DiceTower / System.Void DiceTower::Start()",
+    "text_type": "运行时界面文案"
+  },
+  "128": {
+    "resource": "Assembly-CSharp.dll#100664506/126",
+    "group": "运行时界面文案",
+    "note": "DiceTower / System.Void DiceTower::DropDiceInTower()",
+    "text_type": "运行时界面文案"
+  },
+  "129": {
+    "resource": "Assembly-CSharp.dll#100664712/4",
+    "group": "运行时界面文案",
+    "note": "DispositionManager / System.String DispositionManager::DispositionDescription(System.String,Disposition)",
+    "text_type": "运行时界面文案"
+  },
+  "130": {
+    "resource": "Assembly-CSharp.dll#100664712/20",
+    "group": "运行时界面文案",
+    "note": "DispositionManager / System.String DispositionManager::DispositionDescription(System.String,Disposition)",
+    "text_type": "运行时界面文案"
+  },
+  "131": {
+    "resource": "Assembly-CSharp.dll#100664712/36",
+    "group": "运行时界面文案",
+    "note": "DispositionManager / System.String DispositionManager::DispositionDescription(System.String,Disposition)",
+    "text_type": "运行时界面文案"
+  },
+  "132": {
+    "resource": "Assembly-CSharp.dll#100664712/52",
+    "group": "运行时界面文案",
+    "note": "DispositionManager / System.String DispositionManager::DispositionDescription(System.String,Disposition)",
+    "text_type": "运行时界面文案"
+  },
+  "133": {
+    "resource": "Assembly-CSharp.dll#100664712/68",
+    "group": "运行时界面文案",
+    "note": "DispositionManager / System.String DispositionManager::DispositionDescription(System.String,Disposition)",
+    "text_type": "运行时界面文案"
+  },
+  "134": {
+    "resource": "Assembly-CSharp.dll#100664712/80",
+    "group": "运行时界面文案",
+    "note": "DispositionManager / System.String DispositionManager::DispositionDescription(System.String,Disposition)",
+    "text_type": "运行时界面文案"
+  },
+  "135": {
+    "resource": "Assembly-CSharp.dll#100664962/43",
+    "group": "运行时界面文案",
+    "note": "RollPreviewPanel / System.Void RollPreviewPanel::SetPlayerRollText(SkillSO,UnityEngine.Color)",
+    "text_type": "运行时界面文案"
+  },
+  "136": {
+    "resource": "Assembly-CSharp.dll#100665367/328",
+    "group": "运行时界面文案",
+    "note": "ActionButtonController / System.String ActionButtonController::GetPizzaDice(System.Collections.Generic.List`1<CoreDice>)",
+    "text_type": "运行时界面文案"
+  },
+  "137": {
+    "resource": "Assembly-CSharp.dll#100665492/33",
+    "group": "运行时界面文案",
+    "note": "ConditionRewardPreview / System.String ConditionRewardPreview::DiceTextFromCondition(ConditionSO,ConditionRewardPreview/ConditionSource)",
+    "text_type": "运行时界面文案"
+  },
+  "138": {
+    "resource": "Assembly-CSharp.dll#100665533/9",
+    "group": "运行时界面文案",
+    "note": "UIConditionDisplayMessage / System.Void UIConditionDisplayMessage::.ctor()",
+    "text_type": "运行时界面文案"
+  },
+  "139": {
+    "resource": "Assembly-CSharp.dll#100665533/20",
+    "group": "运行时界面文案",
+    "note": "UIConditionDisplayMessage / System.Void UIConditionDisplayMessage::.ctor()",
+    "text_type": "运行时界面文案"
+  },
+  "140": {
+    "resource": "Assembly-CSharp.dll#100665533/31",
+    "group": "运行时界面文案",
+    "note": "UIConditionDisplayMessage / System.Void UIConditionDisplayMessage::.ctor()",
+    "text_type": "运行时界面文案"
+  },
+  "141": {
+    "resource": "Assembly-CSharp.dll#100665533/42",
+    "group": "运行时界面文案",
+    "note": "UIConditionDisplayMessage / System.Void UIConditionDisplayMessage::.ctor()",
+    "text_type": "运行时界面文案"
+  },
+  "142": {
+    "resource": "Assembly-CSharp.dll#100665533/53",
+    "group": "运行时界面文案",
+    "note": "UIConditionDisplayMessage / System.Void UIConditionDisplayMessage::.ctor()",
+    "text_type": "运行时界面文案"
+  },
+  "143": {
+    "resource": "Assembly-CSharp.dll#100665561/66",
+    "group": "运行时界面文案",
+    "note": "DialogButton / System.Void DialogButton::Start()",
+    "text_type": "运行时界面文案"
+  },
+  "144": {
+    "resource": "Assembly-CSharp.dll#100665561/136",
+    "group": "运行时界面文案",
+    "note": "DialogButton / System.Void DialogButton::Start()",
+    "text_type": "运行时界面文案"
+  },
+  "145": {
+    "resource": "Assembly-CSharp.dll#100665631/136",
+    "group": "运行时界面文案",
+    "note": "InfoPanel / System.Void InfoPanel::DisplayConditionInfo(ConditionSO,UnityEngine.GameObject,System.Boolean)",
+    "text_type": "运行时界面文案"
+  },
+  "146": {
+    "resource": "Assembly-CSharp.dll#100665845/58",
+    "group": "运行时界面文案",
+    "note": "UIRewardDisplayMessage / System.Void UIRewardDisplayMessage::RewardPanelInfo(SkillResult,System.Int32,System.Int32)",
+    "text_type": "运行时界面文案"
+  },
+  "147": {
+    "resource": "Assembly-CSharp.dll#100665845/101",
+    "group": "运行时界面文案",
+    "note": "UIRewardDisplayMessage / System.Void UIRewardDisplayMessage::RewardPanelInfo(SkillResult,System.Int32,System.Int32)",
+    "text_type": "运行时界面文案"
+  },
+  "148": {
+    "resource": "Assembly-CSharp.dll#100665845/144",
+    "group": "运行时界面文案",
+    "note": "UIRewardDisplayMessage / System.Void UIRewardDisplayMessage::RewardPanelInfo(SkillResult,System.Int32,System.Int32)",
+    "text_type": "运行时界面文案"
+  },
+  "149": {
+    "resource": "Assembly-CSharp.dll#100665846/39",
+    "group": "运行时界面文案",
+    "note": "UIRewardDisplayMessage / System.String UIRewardDisplayMessage::PizzaEnabled(System.Int32)",
+    "text_type": "运行时界面文案"
+  }
+}

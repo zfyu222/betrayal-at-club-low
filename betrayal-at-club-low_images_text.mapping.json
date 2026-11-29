@@ -1,0 +1,1652 @@
+{
+  "schema": 2,
+  "csv_sha256": "076e4833b5266a5a049c6d238b5025a2cb0b73e4253ad1f24c2ef73830503a93",
+  "records": 30,
+  "regions": [
+    {
+      "csv_row": 1,
+      "image_id": "7fdea8bb3505753325de0c4eedf7fbcf3fea59da1e42593ae8db8985985ed468",
+      "region_id": "confirmed-7fdea8bb35057533-0",
+      "box": [
+        328.0,
+        1242.709,
+        667.0,
+        1286.636
+      ],
+      "sources": [
+        {
+          "path": "globalgamemanagers.assets_33.png",
+          "file_sha256": "b3a03121ada7e9b5c8a6500842258564b4024ac9b86ff9cb8cd004326b5a173e",
+          "image_id": "7fdea8bb3505753325de0c4eedf7fbcf3fea59da1e42593ae8db8985985ed468",
+          "width": 1000,
+          "height": 1417,
+          "provenance": {
+            "asset_file": "globalgamemanagers.assets",
+            "path_id": 33,
+            "name": "cosmo d studios"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "开发商徽标主品牌置于徽标中央并保留，下方可读地点为 BROOKLYN, NYC。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\3809bc116d7a0fae45e8d5c72be6c0c3904206fb6237ce4e62fbb9809c663d5b\\24.png",
+        "package_hash": "6c954ec0d63798a15127682c6a3f6823a89f47535ea2542a4b68e6ebe15cc49b"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "46036ac3a65ac363f66f0ab311c13f413802101adeb32560f29a6ce361e04c0b",
+      "region_id": "confirmed-46036ac3a65ac363-0",
+      "box": [
+        622.592,
+        151.552,
+        686.08,
+        179.2
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_1032.png",
+          "file_sha256": "cee8b8e174d135347709fdc735a8bf9619a46b9bc01ca0c6a5d981e7a89e23cd",
+          "image_id": "46036ac3a65ac363f66f0ab311c13f413802101adeb32560f29a6ce361e04c0b",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 1032,
+            "name": "beer_taps"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "查看放大后的整张酒头图集。逐个确认圆徽中的 STOUT 和 LAGER；IPA 缩写与 CRAFTER'S 品牌原样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\09d7adb50cc093b3206d22fa0fc177d0601eb8554229f1438b3b16ddcbf32dc8\\3.png",
+        "package_hash": "2ead55078b9f1e62f976872ac35edcfe18c301e8e190b941775af79c6032676c"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "46036ac3a65ac363f66f0ab311c13f413802101adeb32560f29a6ce361e04c0b",
+      "region_id": "confirmed-46036ac3a65ac363-1",
+      "box": [
+        622.592,
+        236.544,
+        686.08,
+        265.216
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_1032.png",
+          "file_sha256": "cee8b8e174d135347709fdc735a8bf9619a46b9bc01ca0c6a5d981e7a89e23cd",
+          "image_id": "46036ac3a65ac363f66f0ab311c13f413802101adeb32560f29a6ce361e04c0b",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 1032,
+            "name": "beer_taps"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "查看放大后的整张酒头图集。逐个确认圆徽中的 STOUT 和 LAGER；IPA 缩写与 CRAFTER'S 品牌原样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\09d7adb50cc093b3206d22fa0fc177d0601eb8554229f1438b3b16ddcbf32dc8\\3.png",
+        "package_hash": "2ead55078b9f1e62f976872ac35edcfe18c301e8e190b941775af79c6032676c"
+      }
+    },
+    {
+      "csv_row": 3,
+      "image_id": "46036ac3a65ac363f66f0ab311c13f413802101adeb32560f29a6ce361e04c0b",
+      "region_id": "confirmed-46036ac3a65ac363-2",
+      "box": [
+        455.68,
+        231.424,
+        522.24,
+        260.096
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_1032.png",
+          "file_sha256": "cee8b8e174d135347709fdc735a8bf9619a46b9bc01ca0c6a5d981e7a89e23cd",
+          "image_id": "46036ac3a65ac363f66f0ab311c13f413802101adeb32560f29a6ce361e04c0b",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 1032,
+            "name": "beer_taps"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "查看放大后的整张酒头图集。逐个确认圆徽中的 STOUT 和 LAGER；IPA 缩写与 CRAFTER'S 品牌原样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\09d7adb50cc093b3206d22fa0fc177d0601eb8554229f1438b3b16ddcbf32dc8\\3.png",
+        "package_hash": "2ead55078b9f1e62f976872ac35edcfe18c301e8e190b941775af79c6032676c"
+      }
+    },
+    {
+      "csv_row": 3,
+      "image_id": "46036ac3a65ac363f66f0ab311c13f413802101adeb32560f29a6ce361e04c0b",
+      "region_id": "confirmed-46036ac3a65ac363-3",
+      "box": [
+        763.904,
+        223.232,
+        830.464,
+        250.88
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_1032.png",
+          "file_sha256": "cee8b8e174d135347709fdc735a8bf9619a46b9bc01ca0c6a5d981e7a89e23cd",
+          "image_id": "46036ac3a65ac363f66f0ab311c13f413802101adeb32560f29a6ce361e04c0b",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 1032,
+            "name": "beer_taps"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "查看放大后的整张酒头图集。逐个确认圆徽中的 STOUT 和 LAGER；IPA 缩写与 CRAFTER'S 品牌原样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\09d7adb50cc093b3206d22fa0fc177d0601eb8554229f1438b3b16ddcbf32dc8\\3.png",
+        "package_hash": "2ead55078b9f1e62f976872ac35edcfe18c301e8e190b941775af79c6032676c"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "46036ac3a65ac363f66f0ab311c13f413802101adeb32560f29a6ce361e04c0b",
+      "region_id": "confirmed-46036ac3a65ac363-4",
+      "box": [
+        824.32,
+        440.32,
+        888.832,
+        468.992
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_1032.png",
+          "file_sha256": "cee8b8e174d135347709fdc735a8bf9619a46b9bc01ca0c6a5d981e7a89e23cd",
+          "image_id": "46036ac3a65ac363f66f0ab311c13f413802101adeb32560f29a6ce361e04c0b",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 1032,
+            "name": "beer_taps"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "查看放大后的整张酒头图集。逐个确认圆徽中的 STOUT 和 LAGER；IPA 缩写与 CRAFTER'S 品牌原样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\09d7adb50cc093b3206d22fa0fc177d0601eb8554229f1438b3b16ddcbf32dc8\\3.png",
+        "package_hash": "2ead55078b9f1e62f976872ac35edcfe18c301e8e190b941775af79c6032676c"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "46036ac3a65ac363f66f0ab311c13f413802101adeb32560f29a6ce361e04c0b",
+      "region_id": "confirmed-46036ac3a65ac363-5",
+      "box": [
+        824.32,
+        526.336,
+        888.832,
+        553.984
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_1032.png",
+          "file_sha256": "cee8b8e174d135347709fdc735a8bf9619a46b9bc01ca0c6a5d981e7a89e23cd",
+          "image_id": "46036ac3a65ac363f66f0ab311c13f413802101adeb32560f29a6ce361e04c0b",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 1032,
+            "name": "beer_taps"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "查看放大后的整张酒头图集。逐个确认圆徽中的 STOUT 和 LAGER；IPA 缩写与 CRAFTER'S 品牌原样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\09d7adb50cc093b3206d22fa0fc177d0601eb8554229f1438b3b16ddcbf32dc8\\3.png",
+        "package_hash": "2ead55078b9f1e62f976872ac35edcfe18c301e8e190b941775af79c6032676c"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "46036ac3a65ac363f66f0ab311c13f413802101adeb32560f29a6ce361e04c0b",
+      "region_id": "confirmed-46036ac3a65ac363-6",
+      "box": [
+        643.072,
+        581.632,
+        711.68,
+        609.28
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_1032.png",
+          "file_sha256": "cee8b8e174d135347709fdc735a8bf9619a46b9bc01ca0c6a5d981e7a89e23cd",
+          "image_id": "46036ac3a65ac363f66f0ab311c13f413802101adeb32560f29a6ce361e04c0b",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 1032,
+            "name": "beer_taps"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "查看放大后的整张酒头图集。逐个确认圆徽中的 STOUT 和 LAGER；IPA 缩写与 CRAFTER'S 品牌原样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\09d7adb50cc093b3206d22fa0fc177d0601eb8554229f1438b3b16ddcbf32dc8\\3.png",
+        "package_hash": "2ead55078b9f1e62f976872ac35edcfe18c301e8e190b941775af79c6032676c"
+      }
+    },
+    {
+      "csv_row": 3,
+      "image_id": "46036ac3a65ac363f66f0ab311c13f413802101adeb32560f29a6ce361e04c0b",
+      "region_id": "confirmed-46036ac3a65ac363-7",
+      "box": [
+        850.944,
+        657.408,
+        917.504,
+        686.08
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_1032.png",
+          "file_sha256": "cee8b8e174d135347709fdc735a8bf9619a46b9bc01ca0c6a5d981e7a89e23cd",
+          "image_id": "46036ac3a65ac363f66f0ab311c13f413802101adeb32560f29a6ce361e04c0b",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 1032,
+            "name": "beer_taps"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "查看放大后的整张酒头图集。逐个确认圆徽中的 STOUT 和 LAGER；IPA 缩写与 CRAFTER'S 品牌原样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\09d7adb50cc093b3206d22fa0fc177d0601eb8554229f1438b3b16ddcbf32dc8\\3.png",
+        "package_hash": "2ead55078b9f1e62f976872ac35edcfe18c301e8e190b941775af79c6032676c"
+      }
+    },
+    {
+      "csv_row": 3,
+      "image_id": "46036ac3a65ac363f66f0ab311c13f413802101adeb32560f29a6ce361e04c0b",
+      "region_id": "confirmed-46036ac3a65ac363-8",
+      "box": [
+        850.944,
+        741.376,
+        917.504,
+        769.024
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_1032.png",
+          "file_sha256": "cee8b8e174d135347709fdc735a8bf9619a46b9bc01ca0c6a5d981e7a89e23cd",
+          "image_id": "46036ac3a65ac363f66f0ab311c13f413802101adeb32560f29a6ce361e04c0b",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 1032,
+            "name": "beer_taps"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "查看放大后的整张酒头图集。逐个确认圆徽中的 STOUT 和 LAGER；IPA 缩写与 CRAFTER'S 品牌原样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\09d7adb50cc093b3206d22fa0fc177d0601eb8554229f1438b3b16ddcbf32dc8\\3.png",
+        "package_hash": "2ead55078b9f1e62f976872ac35edcfe18c301e8e190b941775af79c6032676c"
+      }
+    },
+    {
+      "csv_row": 3,
+      "image_id": "46036ac3a65ac363f66f0ab311c13f413802101adeb32560f29a6ce361e04c0b",
+      "region_id": "confirmed-46036ac3a65ac363-9",
+      "box": [
+        850.944,
+        824.32,
+        917.504,
+        851.968
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_1032.png",
+          "file_sha256": "cee8b8e174d135347709fdc735a8bf9619a46b9bc01ca0c6a5d981e7a89e23cd",
+          "image_id": "46036ac3a65ac363f66f0ab311c13f413802101adeb32560f29a6ce361e04c0b",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 1032,
+            "name": "beer_taps"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "查看放大后的整张酒头图集。逐个确认圆徽中的 STOUT 和 LAGER；IPA 缩写与 CRAFTER'S 品牌原样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\09d7adb50cc093b3206d22fa0fc177d0601eb8554229f1438b3b16ddcbf32dc8\\3.png",
+        "package_hash": "2ead55078b9f1e62f976872ac35edcfe18c301e8e190b941775af79c6032676c"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "46036ac3a65ac363f66f0ab311c13f413802101adeb32560f29a6ce361e04c0b",
+      "region_id": "confirmed-46036ac3a65ac363-10",
+      "box": [
+        701.44,
+        960.512,
+        770.048,
+        988.16
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_1032.png",
+          "file_sha256": "cee8b8e174d135347709fdc735a8bf9619a46b9bc01ca0c6a5d981e7a89e23cd",
+          "image_id": "46036ac3a65ac363f66f0ab311c13f413802101adeb32560f29a6ce361e04c0b",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 1032,
+            "name": "beer_taps"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "查看放大后的整张酒头图集。逐个确认圆徽中的 STOUT 和 LAGER；IPA 缩写与 CRAFTER'S 品牌原样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\09d7adb50cc093b3206d22fa0fc177d0601eb8554229f1438b3b16ddcbf32dc8\\3.png",
+        "package_hash": "2ead55078b9f1e62f976872ac35edcfe18c301e8e190b941775af79c6032676c"
+      }
+    },
+    {
+      "csv_row": 3,
+      "image_id": "46036ac3a65ac363f66f0ab311c13f413802101adeb32560f29a6ce361e04c0b",
+      "region_id": "confirmed-46036ac3a65ac363-11",
+      "box": [
+        788.48,
+        960.512,
+        855.04,
+        988.16
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_1032.png",
+          "file_sha256": "cee8b8e174d135347709fdc735a8bf9619a46b9bc01ca0c6a5d981e7a89e23cd",
+          "image_id": "46036ac3a65ac363f66f0ab311c13f413802101adeb32560f29a6ce361e04c0b",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 1032,
+            "name": "beer_taps"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "查看放大后的整张酒头图集。逐个确认圆徽中的 STOUT 和 LAGER；IPA 缩写与 CRAFTER'S 品牌原样保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\09d7adb50cc093b3206d22fa0fc177d0601eb8554229f1438b3b16ddcbf32dc8\\3.png",
+        "package_hash": "2ead55078b9f1e62f976872ac35edcfe18c301e8e190b941775af79c6032676c"
+      }
+    },
+    {
+      "csv_row": 4,
+      "image_id": "e2312e61a2b6b5e4df9bccde425626eb3373ab11a3c74b92872d828bfb7b7e51",
+      "region_id": "confirmed-e2312e61a2b6b5e4-0",
+      "box": [
+        3293.184,
+        3645.44,
+        5505.024,
+        4521.984
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_1054.png",
+          "file_sha256": "fcb8619649d0bdcfdbc0d11354a38cc5262b4cddf520541000a3e25dae826a9e",
+          "image_id": "e2312e61a2b6b5e4df9bccde425626eb3373ab11a3c74b92872d828bfb7b7e51",
+          "width": 8192,
+          "height": 8192,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 1054,
+            "name": "decal textures"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "白色涂鸦图集中，中央偏左的 DINER 字样清楚。其余多为交织的涂鸦签名，形状无法可靠逐字辨读。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\e7b1f1ce3b65411f0285d62e62e3ccbe3c813445bfa1993b242969a9c0eb9467\\17.png",
+        "package_hash": "7d78d798c3d6107b5812cf2acd02a1b50e6a8cca44159a5a485e8cb7f49ed252"
+      }
+    },
+    {
+      "csv_row": 5,
+      "image_id": "7549f92e7e59fa368d813b9f58eae69d465f9e02cdfcf0e2a00227fe3c50e475",
+      "region_id": "confirmed-7549f92e7e59fa36-0",
+      "box": [
+        593.28,
+        50.76,
+        1355.52,
+        1018.44
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_1055.png",
+          "file_sha256": "ab4fdd7921b096cbe7bd714aba875ae26d08e34b936d766dfce9bf0430fb77b6",
+          "image_id": "7549f92e7e59fa368d813b9f58eae69d465f9e02cdfcf0e2a00227fe3c50e475",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 1055,
+            "name": "betrayal at club low logo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "标题以立体盒造型呈现，顶部白灰字为 BETRAYAL，左面写 at，右面为两行红字 CLUB LOW。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\09d7adb50cc093b3206d22fa0fc177d0601eb8554229f1438b3b16ddcbf32dc8\\5.png",
+        "package_hash": "2ead55078b9f1e62f976872ac35edcfe18c301e8e190b941775af79c6032676c"
+      }
+    },
+    {
+      "csv_row": 6,
+      "image_id": "8fd7a627c1dca0557f18d225e1c405980a8ecd7486e01f5b8bef8d46274fc314",
+      "region_id": "confirmed-8fd7a627c1dca055-0",
+      "box": [
+        907.264,
+        1441.792,
+        1042.432,
+        1517.568
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_536.png",
+          "file_sha256": "b47af30876226af0bfb00f669b8e4b38d769ea631302e49c5f2e385cc294b439",
+          "image_id": "8fd7a627c1dca0557f18d225e1c405980a8ecd7486e01f5b8bef8d46274fc314",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 536,
+            "name": "doors_bar"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对酒吧门材质上的菜单局部，区块标题和营业时间清晰，部分小字因源图像素密度无法可靠辨读。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\09d7adb50cc093b3206d22fa0fc177d0601eb8554229f1438b3b16ddcbf32dc8\\6.png",
+        "package_hash": "2ead55078b9f1e62f976872ac35edcfe18c301e8e190b941775af79c6032676c"
+      }
+    },
+    {
+      "csv_row": 7,
+      "image_id": "8fd7a627c1dca0557f18d225e1c405980a8ecd7486e01f5b8bef8d46274fc314",
+      "region_id": "confirmed-8fd7a627c1dca055-1",
+      "box": [
+        905.216,
+        1536.0,
+        1036.288,
+        1560.576
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_536.png",
+          "file_sha256": "b47af30876226af0bfb00f669b8e4b38d769ea631302e49c5f2e385cc294b439",
+          "image_id": "8fd7a627c1dca0557f18d225e1c405980a8ecd7486e01f5b8bef8d46274fc314",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 536,
+            "name": "doors_bar"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对酒吧门材质上的菜单局部，区块标题和营业时间清晰，部分小字因源图像素密度无法可靠辨读。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\09d7adb50cc093b3206d22fa0fc177d0601eb8554229f1438b3b16ddcbf32dc8\\6.png",
+        "package_hash": "2ead55078b9f1e62f976872ac35edcfe18c301e8e190b941775af79c6032676c"
+      }
+    },
+    {
+      "csv_row": 8,
+      "image_id": "8fd7a627c1dca0557f18d225e1c405980a8ecd7486e01f5b8bef8d46274fc314",
+      "region_id": "confirmed-8fd7a627c1dca055-2",
+      "box": [
+        1087.488,
+        1536.0,
+        1208.32,
+        1560.576
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_536.png",
+          "file_sha256": "b47af30876226af0bfb00f669b8e4b38d769ea631302e49c5f2e385cc294b439",
+          "image_id": "8fd7a627c1dca0557f18d225e1c405980a8ecd7486e01f5b8bef8d46274fc314",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 536,
+            "name": "doors_bar"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对酒吧门材质上的菜单局部，区块标题和营业时间清晰，部分小字因源图像素密度无法可靠辨读。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\09d7adb50cc093b3206d22fa0fc177d0601eb8554229f1438b3b16ddcbf32dc8\\6.png",
+        "package_hash": "2ead55078b9f1e62f976872ac35edcfe18c301e8e190b941775af79c6032676c"
+      }
+    },
+    {
+      "csv_row": 9,
+      "image_id": "8fd7a627c1dca0557f18d225e1c405980a8ecd7486e01f5b8bef8d46274fc314",
+      "region_id": "confirmed-8fd7a627c1dca055-3",
+      "box": [
+        937.984,
+        1736.704,
+        1011.712,
+        1757.184
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_536.png",
+          "file_sha256": "b47af30876226af0bfb00f669b8e4b38d769ea631302e49c5f2e385cc294b439",
+          "image_id": "8fd7a627c1dca0557f18d225e1c405980a8ecd7486e01f5b8bef8d46274fc314",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 536,
+            "name": "doors_bar"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对酒吧门材质上的菜单局部，区块标题和营业时间清晰，部分小字因源图像素密度无法可靠辨读。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\09d7adb50cc093b3206d22fa0fc177d0601eb8554229f1438b3b16ddcbf32dc8\\6.png",
+        "package_hash": "2ead55078b9f1e62f976872ac35edcfe18c301e8e190b941775af79c6032676c"
+      }
+    },
+    {
+      "csv_row": 10,
+      "image_id": "8fd7a627c1dca0557f18d225e1c405980a8ecd7486e01f5b8bef8d46274fc314",
+      "region_id": "confirmed-8fd7a627c1dca055-4",
+      "box": [
+        933.888,
+        1835.008,
+        1011.712,
+        1857.536
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_536.png",
+          "file_sha256": "b47af30876226af0bfb00f669b8e4b38d769ea631302e49c5f2e385cc294b439",
+          "image_id": "8fd7a627c1dca0557f18d225e1c405980a8ecd7486e01f5b8bef8d46274fc314",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 536,
+            "name": "doors_bar"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对酒吧门材质上的菜单局部，区块标题和营业时间清晰，部分小字因源图像素密度无法可靠辨读。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\09d7adb50cc093b3206d22fa0fc177d0601eb8554229f1438b3b16ddcbf32dc8\\6.png",
+        "package_hash": "2ead55078b9f1e62f976872ac35edcfe18c301e8e190b941775af79c6032676c"
+      }
+    },
+    {
+      "csv_row": 11,
+      "image_id": "8fd7a627c1dca0557f18d225e1c405980a8ecd7486e01f5b8bef8d46274fc314",
+      "region_id": "confirmed-8fd7a627c1dca055-5",
+      "box": [
+        1103.872,
+        1835.008,
+        1200.128,
+        1855.488
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_536.png",
+          "file_sha256": "b47af30876226af0bfb00f669b8e4b38d769ea631302e49c5f2e385cc294b439",
+          "image_id": "8fd7a627c1dca0557f18d225e1c405980a8ecd7486e01f5b8bef8d46274fc314",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 536,
+            "name": "doors_bar"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对酒吧门材质上的菜单局部，区块标题和营业时间清晰，部分小字因源图像素密度无法可靠辨读。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\09d7adb50cc093b3206d22fa0fc177d0601eb8554229f1438b3b16ddcbf32dc8\\6.png",
+        "package_hash": "2ead55078b9f1e62f976872ac35edcfe18c301e8e190b941775af79c6032676c"
+      }
+    },
+    {
+      "csv_row": 12,
+      "image_id": "8fd7a627c1dca0557f18d225e1c405980a8ecd7486e01f5b8bef8d46274fc314",
+      "region_id": "confirmed-8fd7a627c1dca055-6",
+      "box": [
+        1075.2,
+        1732.608,
+        1218.56,
+        1763.328
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_536.png",
+          "file_sha256": "b47af30876226af0bfb00f669b8e4b38d769ea631302e49c5f2e385cc294b439",
+          "image_id": "8fd7a627c1dca0557f18d225e1c405980a8ecd7486e01f5b8bef8d46274fc314",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 536,
+            "name": "doors_bar"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对酒吧门材质上的菜单局部，区块标题和营业时间清晰，部分小字因源图像素密度无法可靠辨读。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\09d7adb50cc093b3206d22fa0fc177d0601eb8554229f1438b3b16ddcbf32dc8\\6.png",
+        "package_hash": "2ead55078b9f1e62f976872ac35edcfe18c301e8e190b941775af79c6032676c"
+      }
+    },
+    {
+      "csv_row": 13,
+      "image_id": "8fd7a627c1dca0557f18d225e1c405980a8ecd7486e01f5b8bef8d46274fc314",
+      "region_id": "confirmed-8fd7a627c1dca055-7",
+      "box": [
+        1075.2,
+        1767.424,
+        1216.512,
+        1816.576
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_536.png",
+          "file_sha256": "b47af30876226af0bfb00f669b8e4b38d769ea631302e49c5f2e385cc294b439",
+          "image_id": "8fd7a627c1dca0557f18d225e1c405980a8ecd7486e01f5b8bef8d46274fc314",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 536,
+            "name": "doors_bar"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对酒吧门材质上的菜单局部，区块标题和营业时间清晰，部分小字因源图像素密度无法可靠辨读。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\09d7adb50cc093b3206d22fa0fc177d0601eb8554229f1438b3b16ddcbf32dc8\\6.png",
+        "package_hash": "2ead55078b9f1e62f976872ac35edcfe18c301e8e190b941775af79c6032676c"
+      }
+    },
+    {
+      "csv_row": 14,
+      "image_id": "8fd7a627c1dca0557f18d225e1c405980a8ecd7486e01f5b8bef8d46274fc314",
+      "region_id": "confirmed-8fd7a627c1dca055-8",
+      "box": [
+        1095.68,
+        1462.272,
+        1142.784,
+        1515.52
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_536.png",
+          "file_sha256": "b47af30876226af0bfb00f669b8e4b38d769ea631302e49c5f2e385cc294b439",
+          "image_id": "8fd7a627c1dca0557f18d225e1c405980a8ecd7486e01f5b8bef8d46274fc314",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 536,
+            "name": "doors_bar"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "核对酒吧门材质上的菜单局部，区块标题和营业时间清晰，部分小字因源图像素密度无法可靠辨读。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\09d7adb50cc093b3206d22fa0fc177d0601eb8554229f1438b3b16ddcbf32dc8\\6.png",
+        "package_hash": "2ead55078b9f1e62f976872ac35edcfe18c301e8e190b941775af79c6032676c"
+      }
+    },
+    {
+      "csv_row": 15,
+      "image_id": "5ebcdcacd8df54346962767e0afa86cc3620953cbf1b669f1cf40f06f1d982eb",
+      "region_id": "confirmed-5ebcdcacd8df5434-0",
+      "box": [
+        1687.552,
+        77.824,
+        1939.456,
+        311.296
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_743.png",
+          "file_sha256": "f4be365bfc4d076836c13e1a7b46fa99ee7a14858be010cd5c2f41b9ca98615d",
+          "image_id": "5ebcdcacd8df54346962767e0afa86cc3620953cbf1b669f1cf40f06f1d982eb",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 743,
+            "name": "spritesheet"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "图标图集中 VS 是唯一用于表示对阵的字样，其余为图标。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\a7adf5a9ec983ed7e5d0d9f3a2592187a28fb1cbf81d6f24500c808869969f34\\7.png",
+        "package_hash": "11c3e160c7add188df47c8e87d5341a28c5bb140ce4f60837cfbd6b73836fd6e"
+      }
+    },
+    {
+      "csv_row": 16,
+      "image_id": "23c3e3e9e5f5ffe82d236f63de796fdcf4d4b71a1ea1b2be96fa1c8b929e522a",
+      "region_id": "confirmed-23c3e3e9e5f5ffe8-0",
+      "box": [
+        243.712,
+        356.352,
+        702.464,
+        450.56
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_934.png",
+          "file_sha256": "1a8fdba766aa2d1718cdab0a8054f814bffcd223cb0bbfff4f8b787c8253aa9c",
+          "image_id": "23c3e3e9e5f5ffe82d236f63de796fdcf4d4b71a1ea1b2be96fa1c8b929e522a",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 934,
+            "name": "CrateTexture1"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "转正后原木箱印刷能看清 FRESH APPLES。前缀和另一块木板的旧印章未完全辨明。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\a7adf5a9ec983ed7e5d0d9f3a2592187a28fb1cbf81d6f24500c808869969f34\\5.png",
+        "package_hash": "11c3e160c7add188df47c8e87d5341a28c5bb140ce4f60837cfbd6b73836fd6e"
+      }
+    },
+    {
+      "csv_row": 17,
+      "image_id": "9efe5280c5b3dcb9adf558bb15d8364ffdb61350d5bef77583be3f9e3d69dd34",
+      "region_id": "confirmed-9efe5280c5b3dcb9-0",
+      "box": [
+        230.4,
+        105.84,
+        1090.56,
+        218.16
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_206.png",
+          "file_sha256": "3e48b0eeaed4d762f4da8395236e9577d7a5c42a3b3053df2d47323b2fc2a8fe",
+          "image_id": "9efe5280c5b3dcb9adf558bb15d8364ffdb61350d5bef77583be3f9e3d69dd34",
+          "width": 3840,
+          "height": 2160,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 206,
+            "name": "Teaser Trailer Text"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "透明底宣传字图，辨认引导语和三个游戏标志。三条标志之间的水平分隔线保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\a7adf5a9ec983ed7e5d0d9f3a2592187a28fb1cbf81d6f24500c808869969f34\\10.png",
+        "package_hash": "11c3e160c7add188df47c8e87d5341a28c5bb140ce4f60837cfbd6b73836fd6e"
+      }
+    },
+    {
+      "csv_row": 18,
+      "image_id": "9efe5280c5b3dcb9adf558bb15d8364ffdb61350d5bef77583be3f9e3d69dd34",
+      "region_id": "confirmed-9efe5280c5b3dcb9-1",
+      "box": [
+        126.72,
+        319.68,
+        1167.36,
+        535.68
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_206.png",
+          "file_sha256": "3e48b0eeaed4d762f4da8395236e9577d7a5c42a3b3053df2d47323b2fc2a8fe",
+          "image_id": "9efe5280c5b3dcb9adf558bb15d8364ffdb61350d5bef77583be3f9e3d69dd34",
+          "width": 3840,
+          "height": 2160,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 206,
+            "name": "Teaser Trailer Text"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "透明底宣传字图，辨认引导语和三个游戏标志。三条标志之间的水平分隔线保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\a7adf5a9ec983ed7e5d0d9f3a2592187a28fb1cbf81d6f24500c808869969f34\\10.png",
+        "package_hash": "11c3e160c7add188df47c8e87d5341a28c5bb140ce4f60837cfbd6b73836fd6e"
+      }
+    },
+    {
+      "csv_row": 19,
+      "image_id": "9efe5280c5b3dcb9adf558bb15d8364ffdb61350d5bef77583be3f9e3d69dd34",
+      "region_id": "confirmed-9efe5280c5b3dcb9-2",
+      "box": [
+        134.4,
+        727.92,
+        1159.68,
+        1092.96
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_206.png",
+          "file_sha256": "3e48b0eeaed4d762f4da8395236e9577d7a5c42a3b3053df2d47323b2fc2a8fe",
+          "image_id": "9efe5280c5b3dcb9adf558bb15d8364ffdb61350d5bef77583be3f9e3d69dd34",
+          "width": 3840,
+          "height": 2160,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 206,
+            "name": "Teaser Trailer Text"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "透明底宣传字图，辨认引导语和三个游戏标志。三条标志之间的水平分隔线保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\a7adf5a9ec983ed7e5d0d9f3a2592187a28fb1cbf81d6f24500c808869969f34\\10.png",
+        "package_hash": "11c3e160c7add188df47c8e87d5341a28c5bb140ce4f60837cfbd6b73836fd6e"
+      }
+    },
+    {
+      "csv_row": 20,
+      "image_id": "9efe5280c5b3dcb9adf558bb15d8364ffdb61350d5bef77583be3f9e3d69dd34",
+      "region_id": "confirmed-9efe5280c5b3dcb9-3",
+      "box": [
+        261.12,
+        1304.64,
+        1044.48,
+        2032.56
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_206.png",
+          "file_sha256": "3e48b0eeaed4d762f4da8395236e9577d7a5c42a3b3053df2d47323b2fc2a8fe",
+          "image_id": "9efe5280c5b3dcb9adf558bb15d8364ffdb61350d5bef77583be3f9e3d69dd34",
+          "width": 3840,
+          "height": 2160,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 206,
+            "name": "Teaser Trailer Text"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "透明底宣传字图，辨认引导语和三个游戏标志。三条标志之间的水平分隔线保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\a7adf5a9ec983ed7e5d0d9f3a2592187a28fb1cbf81d6f24500c808869969f34\\10.png",
+        "package_hash": "11c3e160c7add188df47c8e87d5341a28c5bb140ce4f60837cfbd6b73836fd6e"
+      }
+    },
+    {
+      "csv_row": 21,
+      "image_id": "adc2e25e2796269e205d4f851ccdc3dc5a9699c0f86d3640274392220577abd0",
+      "region_id": "confirmed-adc2e25e2796269e-0",
+      "box": [
+        30.72,
+        71.68,
+        1916.928,
+        235.52
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_272.png",
+          "file_sha256": "4b70e3829461790106c18f86cfeced821a640c97f4c5cefe5106e10935a7ebaf",
+          "image_id": "adc2e25e2796269e205d4f851ccdc3dc5a9699c0f86d3640274392220577abd0",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 272,
+            "name": "subway sign"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "原图第一行是地铁站名。彩色圆圈内是线路数字和图标，未纳入文字区域。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\09d7adb50cc093b3206d22fa0fc177d0601eb8554229f1438b3b16ddcbf32dc8\\8.png",
+        "package_hash": "2ead55078b9f1e62f976872ac35edcfe18c301e8e190b941775af79c6032676c"
+      }
+    },
+    {
+      "csv_row": 22,
+      "image_id": "9b93658b4adf5ecbfb877f56d7086810a1c3c701b8724e5532e7ed62a6827a4f",
+      "region_id": "confirmed-9b93658b4adf5ecb-0",
+      "box": [
+        111.616,
+        178.176,
+        923.648,
+        491.52
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_273.png",
+          "file_sha256": "486c8f30c9e4a7c5ff6491dea640212b90bf3f91bb6872364f58b2def195252e",
+          "image_id": "9b93658b4adf5ecbfb877f56d7086810a1c3c701b8724e5532e7ed62a6827a4f",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 273,
+            "name": "CLUB SIGN"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "原图箭头上方只有 CLUB，箭头是方向图形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\09d7adb50cc093b3206d22fa0fc177d0601eb8554229f1438b3b16ddcbf32dc8\\7.png",
+        "package_hash": "2ead55078b9f1e62f976872ac35edcfe18c301e8e190b941775af79c6032676c"
+      }
+    },
+    {
+      "csv_row": 23,
+      "image_id": "33437b246e40639b2b95bac574825f33e5f6c866ebd91cfd5a3f7aa57221a343",
+      "region_id": "confirmed-33437b246e40639b-0",
+      "box": [
+        556.8,
+        86.4,
+        1397.76,
+        180.36
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_292.png",
+          "file_sha256": "6d1d7655b267ec23e5c83e7c0a503d001fcae283c9026e707482ce93d0392ce6",
+          "image_id": "33437b246e40639b2b95bac574825f33e5f6c866ebd91cfd5a3f7aa57221a343",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 292,
+            "name": "title screen- test pressing"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "经整图确认，上方黑条、中央红黄标题和底部灰字各自独立。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\09d7adb50cc093b3206d22fa0fc177d0601eb8554229f1438b3b16ddcbf32dc8\\2.png",
+        "package_hash": "2ead55078b9f1e62f976872ac35edcfe18c301e8e190b941775af79c6032676c"
+      }
+    },
+    {
+      "csv_row": 24,
+      "image_id": "33437b246e40639b2b95bac574825f33e5f6c866ebd91cfd5a3f7aa57221a343",
+      "region_id": "confirmed-33437b246e40639b-1",
+      "box": [
+        595.2,
+        262.44,
+        1309.44,
+        867.24
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_292.png",
+          "file_sha256": "6d1d7655b267ec23e5c83e7c0a503d001fcae283c9026e707482ce93d0392ce6",
+          "image_id": "33437b246e40639b2b95bac574825f33e5f6c866ebd91cfd5a3f7aa57221a343",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 292,
+            "name": "title screen- test pressing"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "经整图确认，上方黑条、中央红黄标题和底部灰字各自独立。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\09d7adb50cc093b3206d22fa0fc177d0601eb8554229f1438b3b16ddcbf32dc8\\2.png",
+        "package_hash": "2ead55078b9f1e62f976872ac35edcfe18c301e8e190b941775af79c6032676c"
+      }
+    },
+    {
+      "csv_row": 25,
+      "image_id": "33437b246e40639b2b95bac574825f33e5f6c866ebd91cfd5a3f7aa57221a343",
+      "region_id": "confirmed-33437b246e40639b-2",
+      "box": [
+        648.96,
+        922.32,
+        1255.68,
+        1013.04
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_292.png",
+          "file_sha256": "6d1d7655b267ec23e5c83e7c0a503d001fcae283c9026e707482ce93d0392ce6",
+          "image_id": "33437b246e40639b2b95bac574825f33e5f6c866ebd91cfd5a3f7aa57221a343",
+          "width": 1920,
+          "height": 1080,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 292,
+            "name": "title screen- test pressing"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "经整图确认，上方黑条、中央红黄标题和底部灰字各自独立。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\09d7adb50cc093b3206d22fa0fc177d0601eb8554229f1438b3b16ddcbf32dc8\\2.png",
+        "package_hash": "2ead55078b9f1e62f976872ac35edcfe18c301e8e190b941775af79c6032676c"
+      }
+    },
+    {
+      "csv_row": 26,
+      "image_id": "06d3675b88064b9f68bbeac0b91bf6dbdb8160ec1355dc61eb778ab8cac032d9",
+      "region_id": "confirmed-06d3675b88064b9f-0",
+      "box": [
+        1212.416,
+        1482.752,
+        1351.68,
+        1521.664
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_369.png",
+          "file_sha256": "7d3225b7f40fb063f812a8fca6e0d2d78223bdd09e45e8547d51ff076bbf1e7a",
+          "image_id": "06d3675b88064b9f68bbeac0b91bf6dbdb8160ec1355dc61eb778ab8cac032d9",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 369,
+            "name": "T_Metal_Door_BaseColor"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "放大并辨认倒置的天然气警告贴纸。AARDGAS 清楚，品牌和警告图标保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\a7adf5a9ec983ed7e5d0d9f3a2592187a28fb1cbf81d6f24500c808869969f34\\3.png",
+        "package_hash": "11c3e160c7add188df47c8e87d5341a28c5bb140ce4f60837cfbd6b73836fd6e"
+      }
+    },
+    {
+      "csv_row": 27,
+      "image_id": "0c3b7a22663868ca0e308008a8a58140f09e5ed5970c0030bfb8e52ff3d8d173",
+      "region_id": "confirmed-0c3b7a22663868ca-0",
+      "box": [
+        178.176,
+        89.088,
+        866.304,
+        594.944
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_384.png",
+          "file_sha256": "71f7c06fcd11287543d86d0b848718e8c7b50f4af5849963df9e3de7996be212",
+          "image_id": "0c3b7a22663868ca0e308008a8a58140f09e5ed5970c0030bfb8e52ff3d8d173",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 384,
+            "name": "stage door"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "舞台指路牌由 TO / STAGE 两行及箭头组成，箭头保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\a7adf5a9ec983ed7e5d0d9f3a2592187a28fb1cbf81d6f24500c808869969f34\\4.png",
+        "package_hash": "11c3e160c7add188df47c8e87d5341a28c5bb140ce4f60837cfbd6b73836fd6e"
+      }
+    },
+    {
+      "csv_row": 28,
+      "image_id": "a7f8d5c9ac21f02eb9c84f306f137a2a6adac800da4dc4faa409c6dfa3b2891e",
+      "region_id": "confirmed-a7f8d5c9ac21f02e-0",
+      "box": [
+        1155.072,
+        1615.872,
+        1251.328,
+        1808.384
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_106.png",
+          "file_sha256": "6eef5842737e63fd66a1a79ddab3fea11cdd0bd5258249f9378ca96f8e254df6",
+          "image_id": "a7f8d5c9ac21f02eb9c84f306f137a2a6adac800da4dc4faa409c6dfa3b2891e",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 106,
+            "name": "Boxes_BaseColor"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "将倒置披萨盒区域旋转，清楚看到 Vinny's 和 PIZZA PLACE，电话和商标图形保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\a7adf5a9ec983ed7e5d0d9f3a2592187a28fb1cbf81d6f24500c808869969f34\\11.png",
+        "package_hash": "11c3e160c7add188df47c8e87d5341a28c5bb140ce4f60837cfbd6b73836fd6e"
+      }
+    },
+    {
+      "csv_row": 29,
+      "image_id": "9043d063cae97c0a5523f3503ca8ad0f9ee6143bc4ab85a0863201d4628bd8ec",
+      "region_id": "confirmed-9043d063cae97c0a-0",
+      "box": [
+        324.608,
+        978.944,
+        392.192,
+        994.304
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_88.png",
+          "file_sha256": "12a0978064174282927ae1fd9871f497bc7cf63b98c2dcf26dbc04954d18b263",
+          "image_id": "9043d063cae97c0a5523f3503ca8ad0f9ee6143bc4ab85a0863201d4628bd8ec",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 88,
+            "name": "power box - albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "放大黄色警示标可辨认四行，电击图形和其他不可辨小标签不包含在本区域。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\a7adf5a9ec983ed7e5d0d9f3a2592187a28fb1cbf81d6f24500c808869969f34\\9.png",
+        "package_hash": "11c3e160c7add188df47c8e87d5341a28c5bb140ce4f60837cfbd6b73836fd6e"
+      }
+    },
+    {
+      "csv_row": 30,
+      "image_id": "9043d063cae97c0a5523f3503ca8ad0f9ee6143bc4ab85a0863201d4628bd8ec",
+      "region_id": "confirmed-9043d063cae97c0a-1",
+      "box": [
+        325.632,
+        992.256,
+        390.144,
+        1011.712
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_88.png",
+          "file_sha256": "12a0978064174282927ae1fd9871f497bc7cf63b98c2dcf26dbc04954d18b263",
+          "image_id": "9043d063cae97c0a5523f3503ca8ad0f9ee6143bc4ab85a0863201d4628bd8ec",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 88,
+            "name": "power box - albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "放大黄色警示标可辨认四行，电击图形和其他不可辨小标签不包含在本区域。",
+        "reviewer_type": "conversation_agent",
+        "model_label": "codex",
+        "evidence": "tiered\\agent\\a7adf5a9ec983ed7e5d0d9f3a2592187a28fb1cbf81d6f24500c808869969f34\\9.png",
+        "package_hash": "11c3e160c7add188df47c8e87d5341a28c5bb140ce4f60837cfbd6b73836fd6e"
+      }
+    }
+  ],
+  "scan_hash": "fb2cba12aa05126027608950bd7f4482823a0c14229dce19c015f7ea55108f4d",
+  "plan_hash": "b51ea26059bf59110122330d2d08191fc719efea9b2e9eaea109ffad3f009a08",
+  "unresolved_image_ids": [
+    "009fe0a43f131383e2ba092f699e397e70dd45162ec26b37b4d2ba4994e1ad38",
+    "018998510ef3dc500519842204410005a63aac327836383619fa69d73863ea72",
+    "01c82d142f1b5bf5da2deac5ad39a6ce543ee06e6e4a42aabc8aa78aa999c86e",
+    "02810dee77086af7fa084d72311248016702bfda78cc8601271c3747f845dcd4",
+    "02b7ddf176af069c51b08c2fe05b75f19be77e31cd00c6acebceb25f07a08115",
+    "034dd0585f08e865c332cd6aa1d83ba4d41b5d381c986e3a40f4f26549a768f0",
+    "03ee92df9d707ff785c4191e5b9f6a903a448d2dffee065eafda9173115087c2",
+    "04e9087134d6fa843927a58fd13d7b59ebbc2940820bd2ce378c02a195600cec",
+    "04f545ad9efa9f71917412ace084b2e3f08da24cfede6b9984b3af03eaffdd9d",
+    "061b0770d2b07c1f65cf00ff286fd6a5760c6ba9000a14144e03df2db392841d",
+    "0624c31b25c17c274269f967a736f16fd4f65a8b816730eb2eadcbbb1e240648",
+    "064544f663a0193d6dba1c05be0e209197033407c2b4e45e1735a9c37d9352da",
+    "06c9f13ba8439e5252bd663039b0a77662eb1cdf4e9a539d9751c33e0fff3177",
+    "06ed3e7d6d0bcdaf0a59d3f4e24a47ec4973a31a4413ef12537504a2ff5d2cce",
+    "0733ac8861b9810cc8065ce01f2e2ea9ef77e8736beec01e06537753e9497162",
+    "0929d03337246f61a1db222d7be3e6d621a5d36d15e4c82af8d03ce220708937",
+    "09ff7f8e7d0cc756d07b801b8f5bdcfce21fc0849bbd1bbe9c8acb56626f156d",
+    "0be5c887fe6ce269ae2743b3cd4ba13095158cad0f1ea218b35f65b3d9022e35",
+    "0c51658d9b95bb2476ccc5b3430db58ec23fa19a70385b57a46c95d6fb39a58d",
+    "0d57da24679294645eaba76f1f5e9176ab8efcbb1b490cbb8ec0ee221b1c402a",
+    "0db4b3e9d24c678ccd0b2c4bba8f4f3ef93c8e334e9f5503119b99bfa33f8bfb",
+    "0e37ed131912ee993a01fa9e92adc1271feff3d31d3f3dda8bbd6ec31f33a26a",
+    "0e96b969d28dfd9717ba7339a77e4657ae32036c3fcedbf06a4cd1dd5ae7ac9d",
+    "0f63237e964982b5ec9bbca61fe580d804a829c8500408bf96cc7468e512e944",
+    "0f9815172649959722106da57fd68ceb4d5c8fd7c2da53a2c6fa833a0a614995",
+    "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+    "109255d9d17f65769711f8d0d3ef4757cf2a12ec091f1f325593d9a61e5072e8",
+    "139aa4067aa51e865a1e9e4dc38e9bcf96d7d897f1047f58249572bfdc713606",
+    "149fe4c0fed10d4d918411d520b3aa712837e72c21c88d40ff595da39c19f551",
+    "14d8306be0d69b855755aa7d76eb43439f170d29a74b8a29e3a206608ef0af5d",
+    "15979e68c7b2e4b4d6df8376b2316aa9ad46d6173918b4bb36e5205fb58ce7e2",
+    "15df1718f38935372b1933fa6eb1e4aee768ea6418b2cf78efdcc97abd40f9ac",
+    "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+    "17841c4c72b03e5e169e69ac3b133f2249593d89644fc3d0564e0baecce9531f",
+    "1a00521cf0043e75b87d3f10d3529ba559b6016f7b9fe4991b46fb21819eea1f",
+    "1c2ac892ea111e8bb119a5dcd01e24f5b6447045dc4d2fc6b939c5d59c4c86b4",
+    "1c3d1a6fa15741a2c37c7ef368c8ceeeb63246ef8075c270ec67268bd8278cd6",
+    "1c707fbb4d8e75decb9e81905afb108bde760841c064af8fbd6c775ea89f43a4",
+    "1c9d8b0d5e71b0774ff3232a0c0b8c5b51dca4cd9ff0da81c839a9579993a811",
+    "1cc4d2d54d3899d98ef643cd0d0bc7d50d0670b3587d6716558f274d199aee6f",
+    "1eb0c70f758891db5a10efdf4fb5028cf8e86f76fa1253e00dcb079f32ba5fd1",
+    "1f07f0dce4d0f111bc2014dd68a5e0f19be55bffac19a80ff657c9319d2533e2",
+    "1f0b1a6f0c92c2ee295efb28c0ab65fe5eb9266e8df40e774d670ef4e113b846",
+    "20aff61431aeddb611a170b371872e591652b6d4b502e33e290663cae23f1486",
+    "216af2b9773a5347f7bf740487b0a6cf3fd770190f46aa150866cfb2cf1380af",
+    "2358efff7d80f36fc1a206783790ccfa05f289425c0908633ee55d0fea7668d8",
+    "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+    "23c3e3e9e5f5ffe82d236f63de796fdcf4d4b71a1ea1b2be96fa1c8b929e522a",
+    "246c5b5d2eecd2b23cdfebe3fbe9ecb2dec3d939f6f574d4213ed711fb068815",
+    "260ebf1e7defc7c548369de96dfe47a77738bcc5e08149d25a9821ee729d2a75",
+    "265d250bb2a8c71ab34ca1e0d06a4bf2d0b2b1e6260ce09fb6b12e8150257fbf",
+    "26a66983d1a13fa245866eeed8ab5a9966760c9c832ae5b225406417862cdfe7",
+    "26c04aa9de68795b519f62f5c4c32bb0e9efd716f7bf611ba719dd7801d084d3",
+    "2741f7dea5cb919f8bf35d0c45a5fdcad4646d770731f1b2920f3f22d7c52e6f",
+    "27fc653dfc5339669fe38eda82905c9b827dfac2494c588cb4b08d22795f358d",
+    "284f29e03dc9c768cc67b4ac1cb58f5882cd3e6d5236ee4827c42feb4bf9b821",
+    "28963ba99dfc3147ba29e12f26157e6eb0e3910e3b6a7b395cef7103abd00a32",
+    "2957df3b95cf58542866d9d3b6b15087a3e0c5241c97f566b39178c22a5e9fbb",
+    "29f7d5de24475df5ec6189f9523c8e0135c49885f97c9d5993281cd121c57649",
+    "2a214fdd0b5d2ddab112998fb0abb3afefd277cf7b8e5e62120691d17d9ef0cc",
+    "2a295e5db67a97a0a2108c8b736f70fb935f4809d001b68682758fa0069b9ab0",
+    "2b5b0c96b53e1f67aed6c11901cac24a4dc5081e4e3ff6851281d84f745c9a68",
+    "2c1cac133581a77a1a23549a285e781ba22053f70795d781a1eac365c9cbde73",
+    "2e7d3bb0d1ee9762422eae9f5ba368700e0e47ea061784155429f978adddd859",
+    "2e9e352b2cb489778a2bf1f50ecc94e4d35bd23ebe1c1692f295cc7b20681b83",
+    "3266030ad46841a268392b2bfd725c4c9842639e5a7e3c616a7f408d9f8e0e13",
+    "326ccaa89d44938b9d95de878a39ba07f0812c9834660266c3a941ebde28d21d",
+    "32aa4f925ad4dfd22e5291a4c15f2eaf23d1723ecdc631b71903dec09d3b392e",
+    "333ef4c4949b0977fc276879e9ec472a15463492677306ff186cb03614f32d74",
+    "3387a8650ff3ac4888688cd078a978f1efa516ae104b33272da221fa012b1729",
+    "33e33839f72f84ced29815767f92e87e7e36081653238de25f44e28ef5e8380b",
+    "342b3eefe12194be662fe54ac531351551d9ba5d3f132eea24c0e6c0ba33585f",
+    "3537ce9314883fec1846b6257b6385e05374a775b20e16add8ca4773f5ef8be3",
+    "35e96fcab9a1bee879132cad4ae74460b65a81cd10bc8ea5760ee62762cc40d4",
+    "36b796ca83953928f97c037776c43946a51cc4f9aa14c1236ca555d26618ca08",
+    "3771772d70fde6c5ddcf84b3accf39ca85c07900cd6cd068e001c0a3544da540",
+    "38fdcefa67243df003f69688f1828c9093a29bc7a906baa5cfd3b38adc92cfb6",
+    "3a333084b606751faad5074fded9bdfc68588031646160159929aef9dc825c67",
+    "3a3b0aadc6bdcc53a2a58fe655c29cf68b2d9009e1a4456b07d3638c2d75ffa8",
+    "3ba01568dbb94e38dabcaa34e639d1e70d27c422c7290aee5fa30a94e4326db2",
+    "3c8bb6b773eab73b9e78f366768deb7008af418c906857ea381679e3c65060a4",
+    "3d3c6f655038713b95a35f3cec7ac9f1251cbc91af80a81add6d0bcc3b061f08",
+    "3e11c362c8dcbe5d05527e978b0cfd807416cbdeca8645373575fe7980727f8a",
+    "3e51dfac343b67ca7b26a0f6129f127ea3d51c365ce497e9f211ca642488017f",
+    "3e84193fc971ef1989397fc81186fb7f9ecb8f525fbba0e5b3d1919c72299dc3",
+    "3e917feea1ff216d7c6a84a29b396652a6bc5bac48b713ac21fc446eac7d33b2",
+    "41f33c23351cb0c99fc22e4e44b2554c5beac6133bce8049fd91f4cfd83fbe1e",
+    "42120aba6caf960c21b7be4410cbb60ea6533ded461734a681a5ae527e9d68c0",
+    "4243165554140bedb1777c0c2db886a59eabe5872684f7bdc115c8dcd63300c4",
+    "42560e7af2dfe38f69956289f9d7bd2ad6d55475d1dd4b61e32956d0b505121d",
+    "4256bb01b4becec2a1cd6c70b12a4fa6090c681fbe57002ba08d3b01555ff062",
+    "42d19a5b97782a6a5437060996356dc98750832eb4fd8ef05cb0a3330cd842fc",
+    "4308e46cf7d69b9b4af8046d0ce088a05b618ee467bb796f176bad7b9009b6f1",
+    "43d35dd92a4c40c2ea02764b5d461ba7f9527accd18d261bd2e7f2b628ca31a7",
+    "45cf8804d7b5eed0fb8ad514116dbed83a193218e82f19ff0684f26c12b492f0",
+    "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+    "46235482f045ddd3c7ad0460e08c19cf36a7e43355295fe288bc319a8e3e45d3",
+    "476da05b568c814a42c7fd9ec13871ace54549239d0d2594cdcb85878addca33",
+    "48358f110bb21badf2ed23cd055342a5fec2c436b178b5b392fb077c46fb601e",
+    "48b0bafb4ceec09f83c4a3b6de5edcf45fcb75137919bc8a85cc342af681e35b",
+    "49aac232ffd941e44a61f272d865dd4ea4057aeaec64cdc5881d10f25408011c",
+    "4a3d5258e0ffa67a04f30d790452321703308e8373f40b35a461138e8681c0f1",
+    "4a5627b5a206d1390e13b99d20f37f5de4b5eedf77232c7034ac6e2df6e0e25d",
+    "4a6b2fc6db605b77d36923454a5ef1ff44a3af47b4765eec71fe12ba7fa56e17",
+    "4b63a005367e3e2b705f1fc74d66853adc0c3fe187af823d8da2da958f638e49",
+    "4bb3192589a675f56e3309aaa94d5dbe0b0525613988eb3454fea3f5c024d5d6",
+    "4c456e1377f9bfd0d9f3a2b7a18edfffb5ee3b551d644c6b0eb9feea913c0fc7",
+    "4c8d554f6207df61805fff326dd83f9149a49232f70bd52eda92090f5e2dc738",
+    "4e30e540b6252185f9c28fd3f9541cc5ec0e2a4915924a4daf0891ae03bb2f03",
+    "5048ee1fbde05e08e81681462999efea67fedbb0d267b742123a31cbf30f051d",
+    "51f751c8aee3f673da61553fe8c1eb6d13335b25fc6d01f13b3bec148625663a",
+    "53c9a2a442725b7d4786d9d56b7baaa0b0531f603aa3e90086b4fd3177fa279f",
+    "5551896cb2ff486cd925c0b110f7dcb6b79d520adc177b8936758f07308a5cda",
+    "5626d00d6ebd1c9e46d5899f5767f802e67a2cd5065298f05cb999026c0aea29",
+    "569080cd8e1a251e87b797cb4f4b1e027487facd365089003c012dd36fa51933",
+    "56d8464431c346681ac2e6b6565f811f3f3cef1c88cc2afb737cccb6c7680cef",
+    "5772b18aea2aa377d97e26cb99bf37f1ba9e05f73b50635b90dd4d2729c068e2",
+    "5780819092f3019cacb097a1717f4fed6555291230759b1ba9fbe426ed556092",
+    "57a07a7f511c2bf9297c87b8c34d9941ff0fc3a82a4593c68b49da9ac0095e67",
+    "5a9f8e367e255f29a553ae1ad78406400365ffd8f8545e4b8b7db6d208e37abb",
+    "5ae3b852c7b6d6f311dd77822684bfed3bc2e99645faa6a7860614fd8786b756",
+    "5b2de87b059875d301badd35d871fbaf70652e8c2013a06b6357e1424221968f",
+    "5bbc723758353ea14fc96f7b22da10a95931d4a4b9997e0d92c1ec819e8217ca",
+    "5cde31cedc1c791dc2c04f47e01ffa35584730d861f560c6f5be51dee4a4b7db",
+    "6083a2f5e8953ba88c45ba4bdcd9c455ed39da715665410b8df559c896398c14",
+    "60f302230fa09138a6dca48ee5513807c082e249c8aa7f51e74c88496977c22b",
+    "6253db983c3465c2070084d2b5b4a7685ee58db8c85a0e9dfc65ba61b9c46192",
+    "62865c97337b72484a6f1981646add7487439282962a8ea18223a0230e1acf87",
+    "6398ab2479bf76c3735b104c5a490404a4b3329ebc642febc310412e7b360d74",
+    "63bbfd199a62e4309444163d9a5aa7c3edf2518f3cc4c1b0278308730a36d841",
+    "6770e17de8a85c7094e4fe18c61b5e88607b451c54f4bb1edeea6cd59311f84f",
+    "6a54a321d78915576719592e0d68a9618ac3a96cd563d4eeff2c9e16de852ed0",
+    "6a6afeda4d78f573fb6faa6b4d8d2aa26be6d05e2b69ee9a3eafb9dfe0e3b99f",
+    "6b7cdae4824b674faaa594b274d720ee976210f5f265875b4569f9e81156c108",
+    "6b9cbd6a487c5b8a14e287c39b5989ab0c59bc33403ca9d237c55626447b13f5",
+    "6bb53c0c3d95fee8ce86c40d7e0bb53e9f5aa3465253b68fa0baca4ba1746984",
+    "6d7dcb8ff69843789e952c76a3f7a0b07cdd24a25edba40b8e6a51dbb6aec598",
+    "6e06ce4e832a00f3c41cfea6c52205cda1f372ecc1226eb6e1f72e5340bcaa63",
+    "6e539ffd87bdf7e83ea3665e5ec5eb9478f9bf665bfe0457181a09739a7a79f1",
+    "6eb39a4d3c76308ef1db12e5409237007f1f0edbf2637ca4dd3675be24da5013",
+    "6ee48241c396fe1db2682122fd4215dcff764b10b059eead5e84f9be56de31cc",
+    "6fe8f0daed8efb9aea6f587c43e602fc134761be321ebca48045149c9cee0346",
+    "7003d93520b6249abeac1974d950bd3c04ece62850a6c0e0e8f51ca8c6ba6d6e",
+    "700ba1df2531090a3581c57fa8878c5b54c93ad6188c35278312629b173f7e0c",
+    "7142e4b90a88e26ea24dd3e030b7de3d2a52680035caf2fc8a5de354af3da6de",
+    "71fa336dfe048551accdc3a8147ee2fd6270f004e4677ea5376605f762970147",
+    "72b8035ebc3fa58e70ad4c0127332652c320e86383828b303346230244887cb8",
+    "7408c99b6ffc8b178dbde9dd894ece2b20c077872a9c499a61fcdd32824c6eb0",
+    "7434f8b5d29b11402c7d8f2f8ec33ad88940e762ce9f75c3daf5c463ed05ef6e",
+    "759e2b541ebf79745683eae78230ebedba6b59e80951039f7d8f9ab350d0d21a",
+    "760eb1de14410e5ca40ec9de93d95445a358bb9b95de7e2c712616ac2b4dff44",
+    "76832d7e798746693f995c11b6f201cdbe970a8566f17a3d05c4de7aa29e8fa0",
+    "79039345377877404acc25f883456bf69d4261d1df802463e532ee1e495f5863",
+    "7941d02e1de831fa998f6baab409f5e099b982d47ce3ad6df527876512fa56cc",
+    "7a403738c6596c3dc157966ace5794280544bd467519390747cfb38c788c0b59",
+    "7b5543ea4bc1bdca551dab1c3eaa21236d7d764fa31680fcf8bb66d24fefd356",
+    "7b5a458e35c7e9ab76fe75f50fd6279e6d2178499b4845f441c3c6f37cce7b51",
+    "7ba8430d50688574dda7cdf2d15b5569b2d1de1746a5e7483e7955b24ea9975b",
+    "7bd84ed6edf8c4df0ca93b40d06f0dfdf37c6e41dac384a4810ef4a43e9f4b39",
+    "7c027e3aef171c7b73041429715d827ceb2c130b31da1faf305f59a856c73a02",
+    "7dc622aefa71298b2da5067a3c5abeb04cd0902cfb2b71487dd53b5d824dc5cc",
+    "7e9ee0c26aff62b5ca8fd36c204b864fcc8ea11e19fb7b0faf73c82610857ebc",
+    "7f7d0aff4cdc0bda0c808a50dc7e538f4ee0e0ac71f3118e2fc78405fa849aab",
+    "80bf40067edad9a852febff0308685d236a406b751698df96bbe4c27737ea94a",
+    "8105aaf804cb2c6ffbdbfabfab598ce6a7535a648d95c8bb537bd92175f288d0",
+    "83afdbe89f78bfd900327d193a73aed26824d0a7e97874a314c81ee0e16cfdc4",
+    "83bcd8430a9698623d2179958aa0d68e94b09260f4afdad72e00e2a69ecf595c",
+    "84ec501eaaf3c132f9b1f5bf74f78e7ed1ca4561dbd417feec54d6817bf171cd",
+    "86932190a0542821caf9a411dd9809b0f3c8d6b8aeb692c0e0462535b47731bc",
+    "8712ef59516dfbe9c3b2eb16dbe62e9e169ccee89aaea663fb5dad24fed88f0b",
+    "87d7b12697327226c74b8983411b18a03d67694f4e865ee9b566ca81bfe388d5",
+    "87ed1cd77eba677f8e268071caa696490a91b48b850c6c14ee39c60fe4a053ed",
+    "8a08520219fe94c293eb0e781ad93e45c5058ba09ca7791e5b6548d3a4b6a777",
+    "8a3e51577ddf6dae13e24b1621b89b16829e2a3e1fe869f368a0b9752762817b",
+    "8adedb6dec7abde247e231a5ae6f554fe989d56fce32a5b667e79dce6fae14bb",
+    "8cc455e46b5fa60e9ed5537d9261ba79a95eaf8084108445908ea8813abdb284",
+    "8d294435ed6d8875bf380b6b1a543609eee7a694e184a39af790c60398964702",
+    "8de27b19199eb7cf88a1e87c787cf54003018b74e086d99c72d8ea5c4baaa275",
+    "8eefe06cfdf6df401e73c0f6e6949f0bf8945c6e838b8afa2abd0aa4d64f0fd1",
+    "8f14184f1bce4bef937b69d7bcdb5e6db9801798f68d82d0c55b2510aeb139b4",
+    "8fd7a627c1dca0557f18d225e1c405980a8ecd7486e01f5b8bef8d46274fc314",
+    "903bd45aa457e61ceb2db06f065e48fbae3e5371c9ed0040518b467821fab9a4",
+    "9043d063cae97c0a5523f3503ca8ad0f9ee6143bc4ab85a0863201d4628bd8ec",
+    "90546f307f3832017072840da84528d284789bd2526dd5a2923856cd4e0c7400",
+    "90987aac52c1bc39ca8cbd4ce5c991a5b69d69d43ee765ccb717814668a3f276",
+    "910065888b23bf3b48879207bc57d7cfd39c9d0397fdb528d29c817fc8d195de",
+    "9181d22687e80046a784e4720840496aa56ef5db3fce6c49a1b70ee40e4c3e17",
+    "91b7fb0b39578be6b6e0256c7714473f559d6a7d9d9197870c074f0f41bdf5bc",
+    "91c82de0857887af7ad53383fd4ec883f6f5b0b1ce74776448b5aa4221de5bff",
+    "9298074834bed504e1ac5a48b990c2633780cd959a5e015875d67202aa9ca249",
+    "92b69be4aa46ec6c180dd4facf2dbfe7661941c3c88b45a7d51d0fe79258272b",
+    "93ca671405a6dbd359a92e637bd1674bea85b5efe816a14ea82a6cea75dfb0f2",
+    "940c8220e50eb5f1cd866a0dc151007f73185b5f19ad6d9530835662800973b6",
+    "9432105638a8baca7e598cdeefbbe6bff64c5171d01fb587e9034013e684c00c",
+    "9596ba32d9361c9bc318fe5e9ee18b625f99db0c23e69c3b0203006b5d1e4ce7",
+    "976782e6907a03be022fb07724ccb66b74ce8f9a72f662966c60daafeec8a887",
+    "9769089336796fcc08c37a3449b555e533de220d1234db92c70686066da5dbb3",
+    "99f5df0cf5657f374a9b4d9697a77d6de2931790e87d4838ddfbdcec6ee3d73d",
+    "9a27798705ba19804150b15d3ea49ace9b26bad1b9dbe04067400c117db2efc9",
+    "9a54f4c5000bb9924312021fb3708f4c205ee0e390f772971f1e63a2654cd345",
+    "9af333680450e587e2730496ee5f0d8031be135da2af4ec5aeee0dafcdd14544",
+    "9b03a5a6bcbe350bb1100cb16219b43eda675222c30035a7e5901d679adfffd9",
+    "9b496ca150b699ecba054ff5c58894c356570b4a0a9befda60ee5e52b1b1911c",
+    "9bd0819464a4002f49eda21a75502a87b0e16aa30f66f9c9ea8eeb61ce8e4fc7",
+    "9d40ccf4fe89afad92b26eecf822ce1f24c78cd12928dd3464b1898b99beab57",
+    "9e556d9696a0b23aa8cc60e3614bc9d0ffde68713bfa4ea555bafddb950d4ddf",
+    "9f2be705cb8ce943398bb4ea0727f20434078f5a9a87806dedf15b2236e82967",
+    "9f311007e13e4ce2f34f2eda87f4b3cc702958075c665e3b9d68026d10a67b99",
+    "9f37b1cf3dd11d47f60549c7e582ea2cd0a0625322142461f8178995142b12f1",
+    "9fcba1047e076866c843b7131cf3aa97c79a1ff7ba4dd96811977a37e9d8f084",
+    "a1a61cd25c1c1ccf59ffdfdc5e365f7583b2a465d65d0687fe0f1b78060a2817",
+    "a407ee479fcb119f4966f98815340463a294d41232baf80154f5ed296a0a87b9",
+    "a54850c11c9b6d7085af24cfd0a02a49125bd39de8c47a291b178dd45bd59e8c",
+    "a583dc8ebb2303aad0ec27b8bf4b634760f15d6befa6e2388ab38f5b296deac0",
+    "a643b97fc10f5d47449a6ed18b11e4ead03fcb6c205529a9e373f980a95fc35d",
+    "a7adadd768c5c3f564f6823a0649b1ec7491931d16455b97f455049bb9ce8a2d",
+    "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+    "a84a5da5ecd8415a82ffaf688f260146ebf857c44d0d2cf7f0f20e6454bdea3d",
+    "a9c638507684673ae6fd227307a4e4f8239b276d879e7f80fb2127a9c653ccbd",
+    "aa2c2c03d8b873da1f690a1100381fc0461c50fe15fadca0356815259ce265d1",
+    "aa56e22b80cb28bf2976df11e3dfe0d21e61f1b7d2fe3b583bb924b8e6b08300",
+    "aabea30f15b532e15662f76013a6fa0ded736a04aa4f394be43d51e441013025",
+    "ab3eb8bfc98a649207113e75e0f61e072c97e7ce97fb170e498c11bf4d78964c",
+    "ac49732efb275d01829844318b4e12d0232c3eeb755f0427879f1f17f30a4195",
+    "acc71a84b419356d57c1f01b86f44cb7a47168bbb655d96765a79089c85f3f91",
+    "ace7d88a005979c6f0680f9417fa9929e29d2f99e96c0d55c3996f8ecff0ccad",
+    "ae4bba924ac85f7a71fe372d66826bca55395567c484f6a1f0544ef5e7f736cc",
+    "ae8a1c6e1f4c665ce99c242cb5b84bc4a975fe5c4703f8c2675dd6bd1d134404",
+    "af23535641b4c8e6c1d2d235b352244c1fb9409533fc4abaf8c22ccad603f7e6",
+    "b0947979deb62ca039992da3cb9d6e3bb27eb035b7175c2da634c45eec9480b2",
+    "b2670ed5877f8575e0513ad4a9061cbba50eadb2c2846eb6953fb4bfaae5cd5d",
+    "b4026f1b29bea16c309112e6dde648e49c2521674ef375f38720842421277b6b",
+    "b48169598b853fe78c300cbc972a315e2572a4706368bc7b047336f08ad8c1cd",
+    "b4f5329ac0ff6146f1a5a7d8ae4a927f0075f887e1bbee1ab7104f804767d419",
+    "b6256db08926bed3947e063938bbaf6ebcf54a190a9afa2f0890e5e9731e95be",
+    "b6d9d4cabe96682edc923eb834349c602df16093b91c8f2f745236d9aa89ef61",
+    "b757bd07d59b31d3e7d5f2eb2b7ae6da9f6897e4fbb84cdf30e1ad8f6abf6d61",
+    "b9fb0452ce28ab2dc985639f1c9312fcd33ddfd4f63f3e2006e22a8b2e54887c",
+    "ba78449fd1059db415e32c7799c0ea05ede05d16dc24a61f4beb27cb61564c49",
+    "bafdda2a051a8079f19f704b266586994c4501cf228d11bc0ae9af387364ca83",
+    "bb00be16324caf6306fc067d7571e205d00f3c7dc8d2ca28766ed884c2acc78c",
+    "bc20d743d312d3c1556010092ee91f4c1351ee112db5be4eb65395ae997b538c",
+    "bd11f9ebe542ee02a0f41ff5a1a236f96225c50f7d0d1925ed7ea258a5f8dfb1",
+    "bd92dbe4ab39cc537a9ce0eb3d7dafa3d8919afb161ca7b9791a0d93622e21ec",
+    "bdb0cf5a78a9628cf01c80939f951a1a1dfb34788ec239db56d3279988443a9b",
+    "bde056fa22e2234592e2565641f56ca9b9cd571c8fb63048324587aba1d40995",
+    "bfd67c372e5a983740690fe29a9b433dc7bf55764907a598af9b8261ff8f3fdd",
+    "c034627ebdd2f8ef4b9e68741795077d24a312d9a3e7faffed9259d5ae6b2c3e",
+    "c198b4cc1532a683d9c0abc4f46e280ba8f56ab5eb63011f373e1327c8c2f236",
+    "c3009e35b30d2e7aec228335e85420a922b31f6b908f241921069b422ad9e1a3",
+    "c322b16b067848c881bec6a1f8db798e5c7490addf761ffba75efe7cbfd2bb54",
+    "c3dfdb3f4f9ec8ea033886ebb08304a845470f571ba267310b99ba4a3cd8f77a",
+    "c6737067dc904376253ca5af5c5b8ec07dc41f565599a76383c90b42dfaee4ee",
+    "c8930d5d59565cac4005f7f8b6356d2bb8438e224cce8671104d80fa54572fea",
+    "c8a9fc29ae7629155e903f4cb42d4825cd2c377147371bca6522dace92344879",
+    "c8e52803688a832b870f42988b3a4779ee9eaf45c4cb5c489b5822635222190e",
+    "cbb8163f49a28b0a96e27860d2d2bfe01ed38a046bdb67de986d76e8428e2581",
+    "cc0f1d4ae4812cb70c17b077cb2a380182d737c1ac493c375699dcbd0a0f6a48",
+    "cd74904a0d658040f8d8348e1d505338e902a89de9bbd03ee50fad03741d628d",
+    "cd903000136ae249f24eabc7c32a763ff2c26cd5b7dacb996fbc7dd00010e218",
+    "ce54cf5055f8bb1b35e18ab368c2c5b4ad10f9f70b436c5232317889aa215b81",
+    "ce6a5ea1806c563c1b0af40e6766ba7549116b0a34ee39fd587257fd0c4e752a",
+    "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+    "cfbb07afa5913674a762251b7e61382e85b9ac77b7efc9787dce9320955faedf",
+    "d0236781d56bab7b8b2bd06d5e8f3a6c723a477cfddba72fee7589d3470cce51",
+    "d029579afaf3b26461734fb82220029bd86b90ba43e040c4bf29f6da35b6a006",
+    "d2c613a21d6032a2c3e1db7335b646ea0ed63f93ca2ee6d9d0fd756c534b88e8",
+    "d448fe3ee1f9ede3d86cd38b7bbed8772a760372d82d000df116e53d3cb44d67",
+    "d5720e0dca9eb4c601ab2c6ee83e526cd69f71592b15d78b0fff16a79d61fb68",
+    "d8c9a1cff127af14be4a753a255df4dae6ce86dcc6bf2563d9ba97e0916a0591",
+    "d9254a6f251ce9bf01124c35cc89e23435cc546a29a22066ed9b877638a914a8",
+    "d932da4a9148f3a4bfb60f768322e03c848dd3c66d63152a392c5fae0a98fbfe",
+    "da67117723f91d0cb87e95c7eff1be16d67ea4d02615dea4053fa7218f9e7dfc",
+    "dbfc4342fccc61f27ae96b60274550efb3c7a34e9ac98932bd5366d879a0fb2d",
+    "dd07f10ff74c611872851987e2dd7dce7ba05ae4b5732b64686aadfbc277eb5e",
+    "dd59996076477600edee0f34cbce963c8e787d4bc016cf8f8f57e91db0ca6e48",
+    "df3d996a7b7bce5c5f77582945e566ba14726172e60739780af3dca60399dbd7",
+    "e01f8f49056bbe8d3484086eee7645f07d70269c3dd12e8a032a931e73d92cc2",
+    "e06187c6440f0f1d811767540271eee1798037b74c66aefb5965d1ad6e4031ea",
+    "e101db594f6a2bf393934d43ef60204626642208c9799f45741c66fd5bf84441",
+    "e2312e61a2b6b5e4df9bccde425626eb3373ab11a3c74b92872d828bfb7b7e51",
+    "e24f05c84aee4e3bf3cb2c946647ce046eea7d2fdecaaa51b6abdac21126c9f4",
+    "e29484211dde0d3680ef651b95a74070fdc6ae423862ccb81fda255c921e475e",
+    "e41e118b0b7ea8f9e866e364362bfa27d59fe0951e2a486476c2b20dd6a366b9",
+    "e46e6b298c4cd17f8bbde26c468910a1b33124b643f2b596c62d6200cddeb669",
+    "e5561056059d0f359c1fb6dc0a01455b4614d5fcb32182625e6349e6b466f1f9",
+    "e6c07b5532d2b474f6dbce2fceb56cca8f31251353b094d317d0c6d00afa2dae",
+    "e7c45d7d59b26b0d4825625197f518522848c3aa191b5adbb4aaff0442385450",
+    "e8d892358de4b66064e6f9bb4d43f35779cc487eb94be2995807c3fde2d79b24",
+    "ea7558d4eaecbd6a4e219fe9128f1abadb2530101fb278f589d9532f7c825ee5",
+    "eaa5e4b17ef167971ad13482d92031504fa4967bc6772af12c2ca47ddc9962b3",
+    "ece80ab3a9c0f740ba27b783e35789b57eb9c272b05fa090724f433987f446f4",
+    "edb802b1368b5533c62f385d5cb129a4d8d424d09e556d4a88ceb7532af18b7a",
+    "ef11da6be625ded9c0f921d3ed47c98b2834b58aef0d2a07f8b602a74ff1e365",
+    "ef810164f6fd93b4015e475555c02888075c39ff1ff662aedb1ca667dba5d5d9",
+    "f098bcf28492fffda20e20e9a174768c37358ac7343fda29d7484b1528c617e0",
+    "f0cf7dc2cd685aad8a8c40599c07b5f30ccd77688609af7723045f9a57f09888",
+    "f16ee80d1a132352a6396c0c9c881ed1f6f51c1cbbf28c4e416a7c3f852de3da",
+    "f2f053fb5fd4b1c622c23f1d272301051ecbc9aa22775869dc1eacccec2dfc08",
+    "f35297718027048c8d77f7fd39c8628fa3a1d25d7550c8ec3fcd559a849e7411",
+    "f3d3fecf85af32c78230ef9d1a3c0ec87411c33ae0a26522e80655acb8a286bb",
+    "f412c8ba796c5697033241dcdfaee6691b1c46d886eba965d695c4a4bf7ef51d",
+    "f4a4074c5471300216e552d4db8c63d57125d60dfc0e4c608f4b89873ecdf5f8",
+    "f62c2d12513de7a3a46440bd79072580b37082efc7821fa59de8591641bb6b9e",
+    "f73881fba3b6e67890eb345e860b45934debb5d4a2a4490f4bd5ebdab4ecd79c",
+    "f828920753fd65f0e75f40300f2d68a43eb56e510a9648ba1d37634f88d66529",
+    "f9e53d95e0e3c9e49793d104c7f90ddc9f031c351c98e4f37c601f3a998da54e",
+    "f9fd6cdadf2824ef6cde5a083a83bd8c64f9c0e43907c107851e8fc99c80ba59",
+    "fa0a6f94a518e5027aedd73cdca68bc03373b805b1999686c39e6adb70b3910d",
+    "fac4e2a1cb002240fa991753d6d60ca723ccec60b16edcf08d26a27bcecbf7f5",
+    "fad59bd0a0e9a0d2d0aaa0901b9bfc55dab1413b274bdd703db86e2f4477f881",
+    "fbeaad198670f5da8e9f35ea96c3116b5928fcbceab77b54a2907d3864c20719",
+    "fbed92d7273e5f64446c9fdd6f88bec1ed857a46269ab7bae25778ef453419cb",
+    "fc590760c41b2e2be804b374d317ee72990c3e777d1a19ab28f6e485c0602fff",
+    "fc96c16e4d99c4d185e16729828c976af12b08919ead9e1427e45415250e94e2",
+    "fcefe0f500d1982393d325d595560efa469b222fdeb9a965eb6a14c24aa77432",
+    "fd0c6d47e1b18ffbf706683ea2652d3038e4b8fda39eca6594c97c42b61be37f",
+    "fee6c66a2dd67cb97eb998352eaef082c23846eb7f706f809a2d135a7ebddf22",
+    "ffacc0d308e49c047d2e546d3b39210545f2fff064bc562994951a9083e7e10a"
+  ],
+  "scope": "visually_confirmed_subset",
+  "human_approval": false
+}

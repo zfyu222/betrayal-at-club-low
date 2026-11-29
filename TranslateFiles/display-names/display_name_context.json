@@ -1,0 +1,1640 @@
+{
+  "1": {
+    "resource": "sharedassets1.assets#1568/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "这顿饭还算过得去。"
+  },
+  "2": {
+    "resource": "sharedassets1.assets#1356/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "3": {
+    "resource": "sharedassets1.assets#1584/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "4": {
+    "resource": "sharedassets1.assets#1742/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "5": {
+    "resource": "sharedassets1.assets#1565/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "莫对你的打碟技术印象深刻。"
+  },
+  "6": {
+    "resource": "sharedassets1.assets#1567/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "莫坚持要你尝一大勺，说那可好吃了。"
+  },
+  "7": {
+    "resource": "sharedassets1.assets#1741/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "8": {
+    "resource": "sharedassets1.assets#1566/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "莫硬逼你尝一大勺难吃的东西。"
+  },
+  "9": {
+    "resource": "sharedassets1.assets#1358/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "10": {
+    "resource": "sharedassets1.assets#1357/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "11": {
+    "resource": "sharedassets1.assets#1449/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "12": {
+    "resource": "sharedassets1.assets#1573/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "等不及喝汤了！"
+  },
+  "13": {
+    "resource": "sharedassets0.assets#2923/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "初始对话。"
+  },
+  "14": {
+    "resource": "sharedassets0.assets#2924/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "初始对话。"
+  },
+  "15": {
+    "resource": "sharedassets1.assets#1775/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "排队或站在队伍外时可以采取的所有行动。"
+  },
+  "16": {
+    "resource": "sharedassets0.assets#2925/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "莫知道你的存在，但并非因为有什么特别的事。"
+  },
+  "17": {
+    "resource": "sharedassets1.assets#1783/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "旅程的最后一站。"
+  },
+  "18": {
+    "resource": "sharedassets1.assets#1460/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "19": {
+    "resource": "sharedassets1.assets#1899/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "刚才那是什么？"
+  },
+  "20": {
+    "resource": "sharedassets1.assets#1761/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "21": {
+    "resource": "sharedassets1.assets#1440/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "守卫真的被你逗乐了。"
+  },
+  "22": {
+    "resource": "sharedassets0.assets#2979/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "技能名",
+    "note": "适用于任意技能"
+  },
+  "23": {
+    "resource": "sharedassets1.assets#1869/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "24": {
+    "resource": "sharedassets1.assets#1917/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "这玩意儿有说明书吗？"
+  },
+  "25": {
+    "resource": "sharedassets1.assets#1817/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "26": {
+    "resource": "sharedassets1.assets#1601/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "27": {
+    "resource": "level1#15214/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "28": {
+    "resource": "sharedassets1.assets#1450/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "29": {
+    "resource": "sharedassets0.assets#2963/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "所以……"
+  },
+  "30": {
+    "resource": "sharedassets0.assets#2910/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "可以帮你摆脱查德·布鲁普林特。\n会对你的DJ表现产生负面影响。"
+  },
+  "31": {
+    "resource": "sharedassets1.assets#1173/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "披萨小费倍率×0"
+  },
+  "32": {
+    "resource": "sharedassets1.assets#1930/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "你说不清那是什么，只能<i>感觉</i>得到。"
+  },
+  "33": {
+    "resource": "sharedassets1.assets#1896/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "34": {
+    "resource": "sharedassets0.assets#2907/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "35": {
+    "resource": "sharedassets1.assets#1340/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "36": {
+    "resource": "level1#14895/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "37": {
+    "resource": "sharedassets1.assets#1174/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "披萨小费倍率×2"
+  },
+  "38": {
+    "resource": "sharedassets1.assets#1392/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "你这招在技巧上确实算作弊，但谁会发现呢？"
+  },
+  "39": {
+    "resource": "sharedassets1.assets#1857/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "40": {
+    "resource": "sharedassets1.assets#1175/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "披萨小费倍率×3"
+  },
+  "41": {
+    "resource": "sharedassets0.assets#2744/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "看起来什么也没发生。"
+  },
+  "42": {
+    "resource": "sharedassets1.assets#1164/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "获得4美元披萨小费"
+  },
+  "43": {
+    "resource": "sharedassets1.assets#1576/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "莫注意到了你，但没特别在意什么。"
+  },
+  "44": {
+    "resource": "sharedassets1.assets#1859/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "45": {
+    "resource": "sharedassets1.assets#1897/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "46": {
+    "resource": "level1#15632/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "47": {
+    "resource": "sharedassets1.assets#1176/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "披萨小费倍率 ×4"
+  },
+  "48": {
+    "resource": "sharedassets1.assets#1931/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "我有主意了……"
+  },
+  "49": {
+    "resource": "level1#14190/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "50": {
+    "resource": "sharedassets0.assets#2927/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "初始对话——如果你在俱乐部做了什么让大莫对你感兴趣的事。主要是指，在舞池里大出风头。"
+  },
+  "51": {
+    "resource": "sharedassets0.assets#2928/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "初始对话——如果你在俱乐部做了什么让大莫对你感兴趣的事。主要是指，在舞池里大出风头。"
+  },
+  "52": {
+    "resource": "sharedassets0.assets#2951/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "53": {
+    "resource": "sharedassets1.assets#1901/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "你听不懂……"
+  },
+  "54": {
+    "resource": "sharedassets0.assets#2965/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "啊？"
+  },
+  "55": {
+    "resource": "sharedassets0.assets#2909/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "56": {
+    "resource": "sharedassets1.assets#1932/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "烤箱只是个开始。"
+  },
+  "57": {
+    "resource": "sharedassets1.assets#1819/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "58": {
+    "resource": "sharedassets1.assets#1956/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "你的身体状况岌岌可危。"
+  },
+  "59": {
+    "resource": "level1#15389/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "60": {
+    "resource": "sharedassets1.assets#1902/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "你的魅力失灵了。"
+  },
+  "61": {
+    "resource": "sharedassets1.assets#1170/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "给披萨师傅的一张白纸。"
+  },
+  "62": {
+    "resource": "level1#15682/coreDice/3/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "63": {
+    "resource": "level1#15682/coreDice/4/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "64": {
+    "resource": "level1#15682/coreDice/5/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "65": {
+    "resource": "sharedassets0.assets#2829/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "66": {
+    "resource": "sharedassets1.assets#1821/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "67": {
+    "resource": "sharedassets1.assets#1910/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "你真得使出吃奶的劲。"
+  },
+  "68": {
+    "resource": "sharedassets1.assets#1895/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "69": {
+    "resource": "sharedassets1.assets#1823/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "70": {
+    "resource": "sharedassets1.assets#1933/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "你知道一切皆有可能，心里也踏实了。"
+  },
+  "71": {
+    "resource": "sharedassets1.assets#1903/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "他们为什么要这么做？"
+  },
+  "72": {
+    "resource": "sharedassets0.assets#2966/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "<i>“你什么事都能做，随时都能做。对吧？”</i>"
+  },
+  "73": {
+    "resource": "sharedassets1.assets#1934/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "刚才……到底发生了什么？"
+  },
+  "74": {
+    "resource": "sharedassets1.assets#1898/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "他们完全没察觉……"
+  },
+  "75": {
+    "resource": "sharedassets1.assets#1713/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "76": {
+    "resource": "sharedassets1.assets#1661/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "实际情况就跟听起来一样糟。"
+  },
+  "77": {
+    "resource": "level1#15132/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "78": {
+    "resource": "sharedassets0.assets#2930/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "初始对话——如果你在俱乐部做了什么让大莫对你感兴趣的事。主要是指，在舞池里大出风头。"
+  },
+  "79": {
+    "resource": "sharedassets0.assets#2932/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "初始对话——如果你在俱乐部做了什么让大莫对你感兴趣的事。主要是指，在舞池里大出风头。"
+  },
+  "80": {
+    "resource": "sharedassets1.assets#1585/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "这名守卫尤其讨厌插队的人。"
+  },
+  "81": {
+    "resource": "sharedassets1.assets#1718/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "82": {
+    "resource": "level1#15767/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "83": {
+    "resource": "level1#15774/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "84": {
+    "resource": "level1#15781/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "85": {
+    "resource": "level1#15771/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "86": {
+    "resource": "level1#15761/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "87": {
+    "resource": "sharedassets1.assets#1863/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "88": {
+    "resource": "level1#14800/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "89": {
+    "resource": "sharedassets0.assets#2967/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "真希望我没那么做……"
+  },
+  "90": {
+    "resource": "sharedassets1.assets#1861/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "91": {
+    "resource": "sharedassets1.assets#1583/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "正向鼓励。"
+  },
+  "92": {
+    "resource": "sharedassets1.assets#1825/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "93": {
+    "resource": "sharedassets1.assets#1865/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "94": {
+    "resource": "sharedassets1.assets#1827/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "95": {
+    "resource": "sharedassets1.assets#1915/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "你得拼尽全力才行。"
+  },
+  "96": {
+    "resource": "sharedassets1.assets#1904/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "你得费不少劲才行。"
+  },
+  "97": {
+    "resource": "sharedassets1.assets#1829/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "98": {
+    "resource": "sharedassets1.assets#1163/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "获得2美元披萨小费"
+  },
+  "99": {
+    "resource": "sharedassets1.assets#1935/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "你明知不该这么做，却侥幸蒙混过关。"
+  },
+  "100": {
+    "resource": "sharedassets1.assets#1936/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "你感到自己的头脑变得更加灵光。"
+  },
+  "101": {
+    "resource": "level1#14724/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "102": {
+    "resource": "sharedassets1.assets#1831/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "103": {
+    "resource": "sharedassets1.assets#1937/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "准备开干。"
+  },
+  "104": {
+    "resource": "sharedassets1.assets#1592/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "105": {
+    "resource": "level1#15593/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "106": {
+    "resource": "sharedassets1.assets#1938/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "你也不知道为什么，就是不行。"
+  },
+  "107": {
+    "resource": "sharedassets1.assets#1167/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "恢复2点生命值，生命值已满时除外。"
+  },
+  "108": {
+    "resource": "sharedassets1.assets#1166/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "恢复1点生命值，生命值已满时除外。"
+  },
+  "109": {
+    "resource": "sharedassets0.assets#2968/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "唉，真扫兴。"
+  },
+  "110": {
+    "resource": "sharedassets1.assets#1905/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "你知道得太多了。"
+  },
+  "111": {
+    "resource": "sharedassets1.assets#1959/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "这话不太妙。"
+  },
+  "112": {
+    "resource": "sharedassets1.assets#1939/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "出岔子了……"
+  },
+  "113": {
+    "resource": "sharedassets0.assets#2911/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "当你打碟或跳舞时，会对你和舞者们的互动产生积极影响。"
+  },
+  "114": {
+    "resource": "sharedassets1.assets#1867/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "115": {
+    "resource": "level1#14288/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "116": {
+    "resource": "sharedassets1.assets#1152/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "恢复1点生命值，生命值已满时除外。"
+  },
+  "117": {
+    "resource": "sharedassets1.assets#1153/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "恢复2点生命值，生命值已满时除外。"
+  },
+  "118": {
+    "resource": "sharedassets0.assets#2745/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "失去1点生命值"
+  },
+  "119": {
+    "resource": "sharedassets0.assets#2746/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "失去2点生命值"
+  },
+  "120": {
+    "resource": "sharedassets1.assets#1149/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "失去2点生命值和1点精神"
+  },
+  "121": {
+    "resource": "sharedassets1.assets#1150/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "失去3点生命值"
+  },
+  "122": {
+    "resource": "sharedassets1.assets#1151/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "失去4点生命值"
+  },
+  "123": {
+    "resource": "sharedassets1.assets#1900/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "这里显然有猫腻。"
+  },
+  "124": {
+    "resource": "sharedassets1.assets#1940/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "连叹口气都疼。"
+  },
+  "125": {
+    "resource": "sharedassets1.assets#1906/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "话到嘴边又咽下。"
+  },
+  "126": {
+    "resource": "sharedassets1.assets#1731/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "127": {
+    "resource": "sharedassets1.assets#1732/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "128": {
+    "resource": "level1#14874/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "129": {
+    "resource": "sharedassets1.assets#1941/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "你再也撑不了多久了。"
+  },
+  "130": {
+    "resource": "sharedassets1.assets#1618/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "131": {
+    "resource": "sharedassets1.assets#1833/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "132": {
+    "resource": "sharedassets0.assets#2969/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "谁来拿个冰袋。"
+  },
+  "133": {
+    "resource": "sharedassets1.assets#1942/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "一切尽收眼底。"
+  },
+  "134": {
+    "resource": "sharedassets1.assets#1944/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "太过分了！"
+  },
+  "135": {
+    "resource": "sharedassets1.assets#1908/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "136": {
+    "resource": "level3#1468/coreDiceData/diceID",
+    "group": "运行时显示名称",
+    "text_type": "检定骰名／状态名",
+    "note": "你还指望我操作这玩意儿？"
+  },
+  "137": {
+    "resource": "sharedassets1.assets#1835/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "138": {
+    "resource": "sharedassets0.assets#2900/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "139": {
+    "resource": "sharedassets0.assets#2883/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "140": {
+    "resource": "level1#15377/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "141": {
+    "resource": "sharedassets1.assets#1717/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "142": {
+    "resource": "sharedassets1.assets#1714/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "143": {
+    "resource": "sharedassets1.assets#1673/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "144": {
+    "resource": "sharedassets1.assets#1891/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "没什么大不了的。"
+  },
+  "145": {
+    "resource": "sharedassets1.assets#1495/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "146": {
+    "resource": "level1#15485/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "147": {
+    "resource": "level1#15099/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "148": {
+    "resource": "level1#15624/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "149": {
+    "resource": "sharedassets1.assets#1945/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "针灸都没这么舒服。"
+  },
+  "150": {
+    "resource": "level1#14449/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "151": {
+    "resource": "sharedassets0.assets#2747/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "掷骰结果减1。此骰面不能重掷。"
+  },
+  "152": {
+    "resource": "sharedassets0.assets#2748/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "掷骰结果减2。此骰面不能重掷。；掷骰结果减2。此结果不能重掷。"
+  },
+  "153": {
+    "resource": "sharedassets1.assets#1587/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "154": {
+    "resource": "sharedassets1.assets#1921/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "155": {
+    "resource": "level1#15300/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "156": {
+    "resource": "sharedassets1.assets#1946/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "这舞步！"
+  },
+  "157": {
+    "resource": "sharedassets0.assets#2942/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "初始对话——如果你做了什么让大莫对你感兴趣的事。主要是指，给他端上了一顿精致美味的大餐。"
+  },
+  "158": {
+    "resource": "sharedassets0.assets#2944/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "初始对话——如果你做了什么让大莫对你感兴趣的事。主要是指，给他端上了一顿精致美味的大餐。"
+  },
+  "159": {
+    "resource": "sharedassets0.assets#2946/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "莫知道你的存在，但并非因为有什么特别的事。"
+  },
+  "160": {
+    "resource": "sharedassets1.assets#1909/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "幼稚归幼稚，还是挺扎心的。"
+  },
+  "161": {
+    "resource": "sharedassets1.assets#1871/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "162": {
+    "resource": "sharedassets1.assets#1389/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "163": {
+    "resource": "sharedassets1.assets#1155/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "失去2点神经值，掷骰结果减2"
+  },
+  "164": {
+    "resource": "sharedassets0.assets#2753/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "掷骰结果减1"
+  },
+  "165": {
+    "resource": "sharedassets0.assets#2754/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "掷骰结果减2"
+  },
+  "166": {
+    "resource": "sharedassets0.assets#2755/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "掷骰结果减3"
+  },
+  "167": {
+    "resource": "sharedassets0.assets#2756/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "掷骰结果减4"
+  },
+  "168": {
+    "resource": "sharedassets0.assets#2908/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "169": {
+    "resource": "sharedassets1.assets#1574/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "莫注意到了你，但没特别在意什么。"
+  },
+  "170": {
+    "resource": "sharedassets1.assets#1575/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "莫注意到了你，但没特别在意什么。"
+  },
+  "171": {
+    "resource": "sharedassets1.assets#1577/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "莫注意到了你，但没特别在意什么。"
+  },
+  "172": {
+    "resource": "sharedassets1.assets#1572/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "莫注意到了你，但没特别在意什么。"
+  },
+  "173": {
+    "resource": "sharedassets1.assets#1873/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "174": {
+    "resource": "sharedassets1.assets#1947/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "说真的，你宁愿去干别的任何事。"
+  },
+  "175": {
+    "resource": "level0#28815/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "176": {
+    "resource": "sharedassets1.assets#1916/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "你的音乐才华快把人听烦了。"
+  },
+  "177": {
+    "resource": "sharedassets1.assets#1355/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "178": {
+    "resource": "sharedassets0.assets#2751/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "恢复1点神经值，神经值已满时除外"
+  },
+  "179": {
+    "resource": "sharedassets0.assets#2752/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "恢复2点神经值，神经值已满时除外"
+  },
+  "180": {
+    "resource": "sharedassets0.assets#2749/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "失去1点神经值"
+  },
+  "181": {
+    "resource": "sharedassets0.assets#2750/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "失去2点神经值"
+  },
+  "182": {
+    "resource": "sharedassets1.assets#1157/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "失去4点神经值"
+  },
+  "183": {
+    "resource": "sharedassets1.assets#1892/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "特殊覆盖项，确保没有任何状态"
+  },
+  "184": {
+    "resource": "sharedassets0.assets#2962/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "仅限实用功能"
+  },
+  "185": {
+    "resource": "sharedassets1.assets#1735/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "186": {
+    "resource": "sharedassets1.assets#1943/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "你还没放下这事。"
+  },
+  "187": {
+    "resource": "sharedassets1.assets#1837/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "188": {
+    "resource": "sharedassets1.assets#1168/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "恢复1点神经值，神经值已满时除外。"
+  },
+  "189": {
+    "resource": "sharedassets1.assets#1839/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "190": {
+    "resource": "sharedassets1.assets#1948/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "你永远不知道什么事会让你措手不及。"
+  },
+  "191": {
+    "resource": "sharedassets1.assets#1655/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "你遇到的守卫都会格外提防你。"
+  },
+  "192": {
+    "resource": "sharedassets0.assets#2961/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "你到底为什么在这里？"
+  },
+  "193": {
+    "resource": "sharedassets1.assets#1841/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "194": {
+    "resource": "sharedassets1.assets#1653/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "这家俱乐部的守卫勉强容得下你……真的只是勉强。"
+  },
+  "195": {
+    "resource": "sharedassets1.assets#1843/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "196": {
+    "resource": "sharedassets1.assets#1949/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "你完全可以耐心等下去。"
+  },
+  "197": {
+    "resource": "sharedassets1.assets#1165/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "获得8美元披萨小费"
+  },
+  "198": {
+    "resource": "sharedassets0.assets#2757/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "掷骰结果加1"
+  },
+  "199": {
+    "resource": "sharedassets0.assets#2758/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "掷骰结果加2"
+  },
+  "200": {
+    "resource": "sharedassets0.assets#2759/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "掷骰结果加3"
+  },
+  "201": {
+    "resource": "sharedassets1.assets#1158/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "掷骰结果加4"
+  },
+  "202": {
+    "resource": "sharedassets1.assets#1744/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "203": {
+    "resource": "sharedassets1.assets#1922/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "别人能闻到你呼吸里雨水的味道。"
+  },
+  "204": {
+    "resource": "sharedassets1.assets#1950/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "酸痛挥之不去。"
+  },
+  "205": {
+    "resource": "sharedassets1.assets#1754/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "206": {
+    "resource": "level1#14821/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "207": {
+    "resource": "sharedassets1.assets#1875/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "208": {
+    "resource": "sharedassets1.assets#1911/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "毫无克制的强烈冲动与态度。"
+  },
+  "209": {
+    "resource": "sharedassets1.assets#1877/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "210": {
+    "resource": "sharedassets0.assets#2964/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "专心做任务……"
+  },
+  "211": {
+    "resource": "sharedassets1.assets#1879/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "212": {
+    "resource": "sharedassets1.assets#1951/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "干劲十足！"
+  },
+  "213": {
+    "resource": "sharedassets1.assets#1709/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "214": {
+    "resource": "sharedassets1.assets#1952/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "好险。"
+  },
+  "215": {
+    "resource": "sharedassets1.assets#1762/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "216": {
+    "resource": "sharedassets1.assets#1845/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "217": {
+    "resource": "level1#15530/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "218": {
+    "resource": "sharedassets1.assets#1893/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "<size=80%><i>永久效果。</i></size><br>你能看穿别人真正想要的东西。"
+  },
+  "219": {
+    "resource": "sharedassets1.assets#1881/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "220": {
+    "resource": "sharedassets1.assets#1953/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "某人或某事让你明白，自己拥有无限潜能。保持清醒，前路自会宽广。"
+  },
+  "221": {
+    "resource": "sharedassets1.assets#1954/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "一切皆有可能，你心知肚明。"
+  },
+  "222": {
+    "resource": "sharedassets1.assets#1955/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "你对自己的缺点了如指掌。"
+  },
+  "223": {
+    "resource": "sharedassets1.assets#1770/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "224": {
+    "resource": "sharedassets1.assets#1847/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "225": {
+    "resource": "sharedassets1.assets#1957/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "226": {
+    "resource": "sharedassets1.assets#1849/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "227": {
+    "resource": "sharedassets1.assets#1958/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "你已经和自己做的饭融为一体。"
+  },
+  "228": {
+    "resource": "sharedassets1.assets#1929/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "<i>“人如其居。”</i>"
+  },
+  "229": {
+    "resource": "sharedassets1.assets#1606/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "230": {
+    "resource": "sharedassets1.assets#1883/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "231": {
+    "resource": "sharedassets1.assets#1171/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "掷出此面时，将你的技能骰与对手的骰子互换。"
+  },
+  "232": {
+    "resource": "sharedassets1.assets#1912/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "没能把门一拳打破时……"
+  },
+  "233": {
+    "resource": "sharedassets1.assets#1885/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "234": {
+    "resource": "sharedassets1.assets#1169/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "恢复2点神经值，神经值已满时除外。"
+  },
+  "235": {
+    "resource": "sharedassets1.assets#1960/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "近在咫尺，却又遥不可及。"
+  },
+  "236": {
+    "resource": "sharedassets1.assets#1961/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "那种感觉仍残留在你身体里。"
+  },
+  "237": {
+    "resource": "level1#15328/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "238": {
+    "resource": "level0#28956/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "239": {
+    "resource": "sharedassets1.assets#1391/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "时间不等人。"
+  },
+  "240": {
+    "resource": "level0#28906/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "241": {
+    "resource": "level1#15422/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "242": {
+    "resource": "level1#15682/coreDice/2/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": "情怀之选。"
+  },
+  "243": {
+    "resource": "level1#15682/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": "标准款。"
+  },
+  "244": {
+    "resource": "level1#15682/coreDice/1/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": "另一种做法。"
+  },
+  "245": {
+    "resource": "sharedassets1.assets#1662/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "246": {
+    "resource": "sharedassets0.assets#2970/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "“真没想到会这样。”"
+  },
+  "247": {
+    "resource": "sharedassets0.assets#2971/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "你得喘口气。"
+  },
+  "248": {
+    "resource": "sharedassets0.assets#2972/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "你有点得意忘形了。"
+  },
+  "249": {
+    "resource": "sharedassets1.assets#1623/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "250": {
+    "resource": "sharedassets1.assets#1531/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "251": {
+    "resource": "sharedassets1.assets#1630/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "252": {
+    "resource": "sharedassets1.assets#1660/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "253": {
+    "resource": "sharedassets1.assets#1172/sideName",
+    "group": "运行时显示名称",
+    "text_type": "骰面名",
+    "note": "你可以重掷对手的骰子，每掷出一个真话胡椒面就能重掷一次。<br>不影响最后一次掷骰。<br>"
+  },
+  "254": {
+    "resource": "sharedassets0.assets#2973/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "你脸上写满了真相。"
+  },
+  "255": {
+    "resource": "sharedassets1.assets#1743/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "256": {
+    "resource": "sharedassets0.assets#2881/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "257": {
+    "resource": "sharedassets1.assets#1887/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "258": {
+    "resource": "sharedassets1.assets#1914/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "你端上来的东西不合他们胃口。"
+  },
+  "259": {
+    "resource": "sharedassets1.assets#1564/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "莫觉得你在DJ台里犯了罪。"
+  },
+  "260": {
+    "resource": "sharedassets1.assets#1472/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "261": {
+    "resource": "sharedassets1.assets#1663/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "262": {
+    "resource": "sharedassets1.assets#1851/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "263": {
+    "resource": "sharedassets0.assets#2974/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "有点过于谨慎了。"
+  },
+  "264": {
+    "resource": "level1#14260/coreDice/0/diceID",
+    "group": "运行时显示名称",
+    "text_type": "对手或披萨骰名",
+    "note": ""
+  },
+  "265": {
+    "resource": "sharedassets1.assets#1388/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "266": {
+    "resource": "sharedassets1.assets#1853/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "267": {
+    "resource": "sharedassets1.assets#1726/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "268": {
+    "resource": "sharedassets1.assets#1894/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "<size=80%><i>永久效果。</i></size><br>戴上面具，凶猛野兽的力量便在你体内奔涌。"
+  },
+  "269": {
+    "resource": "sharedassets1.assets#1924/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "大多数人天生就不喜欢这种感觉。"
+  },
+  "270": {
+    "resource": "sharedassets1.assets#1889/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "271": {
+    "resource": "sharedassets1.assets#1855/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": ""
+  },
+  "272": {
+    "resource": "sharedassets1.assets#1578/m_Name",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "就是现在。如果这条出现在莫的公开状态列表里，你就得和他来场正面对决。大场面！"
+  },
+  "273": {
+    "resource": "sharedassets1.assets#1962/fullName",
+    "group": "运行时显示名称",
+    "text_type": "状态名",
+    "note": "感知力短暂地提升了。"
+  }
+}

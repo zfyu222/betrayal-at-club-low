@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "source_sha256": "2d64a85d8806b1a864a34c050a2b758773cfc0b256ce8b80118583822be4a379",
+  "records": [
+    {
+      "ordinal": 1,
+      "resource": "level2#8974/_data/_json/unnamed-character",
+      "source_sha256": "49332b77dffc814f1dac936b55c1476ac6e6549fc74745999144f577288388f4"
+    },
+    {
+      "ordinal": 2,
+      "resource": "level1#15354/characterName",
+      "source_sha256": "61e536aea081cbcfce13ce9f9b98e437c5e1a214e0035e63e63ac5258dc709c8"
+    },
+    {
+      "ordinal": 3,
+      "resource": "level1#15192/characterName",
+      "source_sha256": "ebe6e1836215567526356a0de4315a0f94af850fd28f9a31cfa2ca2e929eac2a"
+    },
+    {
+      "ordinal": 4,
+      "resource": "level1#14821/characterName",
+      "source_sha256": "0119803da011816a0e8df75b39a299f5a74666e82accdf89ae6208eb5601a3a7"
+    },
+    {
+      "ordinal": 5,
+      "resource": "level1#15593/characterName",
+      "source_sha256": "482785cea1eef3bf118649e783b800db91e4b0a31ac10e79e2889efd91292de4"
+    },
+    {
+      "ordinal": 6,
+      "resource": "level1#14190/characterName",
+      "source_sha256": "1f8d5357507a3d5f50d993773d7c9cc947620d942b91d734093257e0b8d4229c"
+    },
+    {
+      "ordinal": 7,
+      "resource": "level1#15851/characterName",
+      "source_sha256": "a4c1d9ea93f4c7acdc111c2e97550c93b0dfcb5dd7133154da836507654c0a09"
+    },
+    {
+      "ordinal": 8,
+      "resource": "level1#15781/characterName",
+      "source_sha256": "529f611be33f5f676226c4d328692432800d81e429de4a405d8b1c65dc94db54"
+    },
+    {
+      "ordinal": 9,
+      "resource": "level1#15730/characterName",
+      "source_sha256": "418c015061580f7a262db67f168f63572ac35acfa1ba8e7df9e1d94b0380d554"
+    },
+    {
+      "ordinal": 10,
+      "resource": "level1#14449/characterName",
+      "source_sha256": "612074308b35ba40d5621fac0de4c611b7f54b96447a7fd75992976bdd70cd60"
+    },
+    {
+      "ordinal": 11,
+      "resource": "level1#14288/characterName",
+      "source_sha256": "76bec5b1ff45126c05d71ca3404a00d13c0c6ed8f130b5b67e56ab37fda26d4b"
+    },
+    {
+      "ordinal": 12,
+      "resource": "level1#15682/characterName",
+      "source_sha256": "72a9345fb29494a4e9667d7bd68f37e8fe1df384270553f17b4c4a06b1f2b5e0"
+    },
+    {
+      "ordinal": 13,
+      "resource": "level1#15422/characterName",
+      "source_sha256": "bb4289c8467f8df457eebf860eb1b65df4b2d91c9d0151250c75432e15eaf065"
+    },
+    {
+      "ordinal": 14,
+      "resource": "level1#15377/characterName",
+      "source_sha256": "efc29d7e6dc6e7b22ce6a48cfc46b605c794f87c7220370c9c40c61214213e86"
+    },
+    {
+      "ordinal": 15,
+      "resource": "level1#14171/characterName",
+      "source_sha256": "d58da6fd68be9ecb33f32eb7857881ff7f0846c12351db7fafeff2ec92bdb7a6"
+    },
+    {
+      "ordinal": 16,
+      "resource": "level1#14779/characterName",
+      "source_sha256": "6a7e396a0480f7bd1de400cd61e21bbf334e1760b4662f36125424259d80e94e"
+    },
+    {
+      "ordinal": 17,
+      "resource": "level1#14549/characterName",
+      "source_sha256": "a51ed6e51c2f70698b99cdb971c98a720a0888e0ef4c5aa0a68f6daa8ac99ee4"
+    },
+    {
+      "ordinal": 18,
+      "resource": "level0#28815/characterName",
+      "source_sha256": "5c4915d5ffcea7bca0a88a1832ec7ed1f399f236e2e95b87be25706fffad1ba0"
+    },
+    {
+      "ordinal": 19,
+      "resource": "level2#9005/characterName",
+      "source_sha256": "c1e0307316ca6ee84314c362770cc8bf27b60426026c88f84668666fbb28b413"
+    },
+    {
+      "ordinal": 20,
+      "resource": "level1#15389/characterName",
+      "source_sha256": "c1ffafd666f3c883703a52c53eecd55b739b855f13b8db070e6416b5fd07bfe4"
+    },
+    {
+      "ordinal": 21,
+      "resource": "level1#14513/characterName",
+      "source_sha256": "d0af1df9ff08d13ab507cf836f2ff8809a028429ba39f1449345ac2c958ab9c3"
+    },
+    {
+      "ordinal": 22,
+      "resource": "level1#15207/characterName",
+      "source_sha256": "2f696fda0749ba327293edbf48900e7df4a801ad317ac356b93d8ff3c1b47685"
+    },
+    {
+      "ordinal": 23,
+      "resource": "level1#15761/characterName",
+      "source_sha256": "3ed49fb3f9edebfe7afd77ccf112ed7088074918e733117b5654c69320d8c20e"
+    },
+    {
+      "ordinal": 24,
+      "resource": "level1#14764/characterName",
+      "source_sha256": "46bf93b7fdc4369c6972cf99761220ed56286a5d6eb1291f0c3f0c7842ccefd0"
+    },
+    {
+      "ordinal": 25,
+      "resource": "level1#14895/characterName",
+      "source_sha256": "8fede4053ef93a4b9aa6cc261e1a297949c9824302423776535e0cced8b57412"
+    },
+    {
+      "ordinal": 26,
+      "resource": "level1#15632/characterName",
+      "source_sha256": "f604b96e044191049e1c8ef83ad52710312c886bd54127dbca211b676ed51ec5"
+    },
+    {
+      "ordinal": 27,
+      "resource": "level1#15045/characterName",
+      "source_sha256": "e7bff3cdb82570f82943c50db111f5b4a77df54ed347b2ae763de1319da2eadc"
+    },
+    {
+      "ordinal": 28,
+      "resource": "level1#15485/characterName",
+      "source_sha256": "e52817818a06d588d6ba37f52bd9309c61d68dcf08d81b9295a0926c8725c392"
+    },
+    {
+      "ordinal": 29,
+      "resource": "Assembly-CSharp.dll#System.String SelectionMan::TargetName()/27",
+      "source_sha256": "978354db0c00fc78c3a5524f462a73bc425df3fb2767e51a5f46352ae26ae6f9"
+    },
+    {
+      "ordinal": 30,
+      "resource": "Assembly-CSharp.dll#System.String ActionButtonController::GetTargetStat(ActionSO,System.Collections.Generic.List`1<CoreDice>)/34",
+      "source_sha256": "27cf1792f7bb4da955117bb4a15cb33f4e4705984cacfac9055a2884b061e4e1"
+    },
+    {
+      "ordinal": 31,
+      "resource": "Assembly-CSharp.dll#System.String ConditionRewardPreview::DiceTextFromCondition(ConditionSO,ConditionRewardPreview/ConditionSource)/91",
+      "source_sha256": "f787bd79fe857ad85f7627fcc1d7e8579634f7c7f59309be40b9c1ba7e52f192"
+    },
+    {
+      "ordinal": 32,
+      "resource": "Assembly-CSharp.dll#System.String ConditionRewardPreview::GainOrMaintain(ConditionSO)/20",
+      "source_sha256": "91bb720d0df350055e59adcea2c1095597660a97e1ffa2a728fe873621acda1f"
+    },
+    {
+      "ordinal": 33,
+      "resource": "Assembly-CSharp.dll#System.String ConditionRewardPreview::GainOrMaintain(ConditionSO)/26",
+      "source_sha256": "66dd231befc8120d323edb448b16f7151ac1cd8d1048b4f89a0b2f00f82ac0a8"
+    },
+    {
+      "ordinal": 34,
+      "resource": "Assembly-CSharp.dll#System.Void UIConditionDisplayMessage::ConditionTimeGainedWithCountdownDisplay(Condition)/167",
+      "source_sha256": "c61ebc1976b792d3163686ed2a560ddb8ee9d0785d078c6fbaa729e7e3d16884"
+    },
+    {
+      "ordinal": 35,
+      "resource": "Assembly-CSharp.dll#System.Void UIConditionDisplayMessage::ConditionTimeGainedWithCountdownDisplay(Condition)/189",
+      "source_sha256": "f26d6348dcadb8c6158746432475f049ed4c8f69068f9dcd5d82dfe357159e41"
+    },
+    {
+      "ordinal": 36,
+      "resource": "Assembly-CSharp.dll#System.Void UIConditionDisplayMessage::ConditionTimeGainedWithCountdownDisplay(Condition)/365",
+      "source_sha256": "b584ea2f6cb8d7561c0ce46ead57aa635863fe0b60469c807ac381dd10fd14ce"
+    },
+    {
+      "ordinal": 37,
+      "resource": "Assembly-CSharp.dll#System.String UIConditionDisplayMessage::TieCheck(SkillResult)/4",
+      "source_sha256": "b5b3ba92509406965e1b8d00ff540c9185e71e95c5489f41ee1723b7a641e0cb"
+    },
+    {
+      "ordinal": 38,
+      "resource": "Assembly-CSharp.dll#System.Void UIItemDisplay::.ctor()/9",
+      "source_sha256": "f0908f22e3e8bb50d7fab1009c5e6359dba951596c63eee621fb5e6cd9a7cdd6"
+    },
+    {
+      "ordinal": 39,
+      "resource": "Assembly-CSharp.dll#System.Void UIItemDisplay::.ctor()/20",
+      "source_sha256": "fd80f34cbcc2293cbe3ce3888426cec90f433375170afe81ac955ff3ffff2ee9"
+    },
+    {
+      "ordinal": 40,
+      "resource": "Assembly-CSharp.dll#System.Void UIItemDisplay::.ctor()/31",
+      "source_sha256": "c1c4575f230885a12d09ad173846fe92ab5f90fcba8b4a4893d8851d9382d52d"
+    }
+  ]
+}

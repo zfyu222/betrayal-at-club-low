@@ -1,0 +1,147 @@
+{
+  "46036ac3a65ac363f66f0ab311c13f413802101adeb32560f29a6ce361e04c0b": {
+    "ink": "light",
+    "erase_outline": false,
+    "inpaint": "grain",
+    "max_font_size": 23
+  },
+  "9b93658b4adf5ecbfb877f56d7086810a1c3c701b8724e5532e7ed62a6827a4f": {
+    "ink": "dark",
+    "inpaint": "grain",
+    "clear_transparent_bg": false
+  },
+  "0c3b7a22663868ca0e308008a8a58140f09e5ed5970c0030bfb8e52ff3d8d173": {
+    "ink": "dark",
+    "inpaint": "grain",
+    "clear_transparent_bg": false
+  },
+  "adc2e25e2796269e205d4f851ccdc3dc5a9699c0f86d3640274392220577abd0": {
+    "ink": "light",
+    "inpaint": "flat",
+    "clear_transparent_bg": false,
+    "flat_rgba": [
+      0,
+      0,
+      0,
+      255
+    ]
+  },
+  "9efe5280c5b3dcb9adf558bb15d8364ffdb61350d5bef77583be3f9e3d69dd34": {
+    "clear_transparent_bg": true
+  },
+  "e2312e61a2b6b5e4df9bccde425626eb3373ab11a3c74b92872d828bfb7b7e51": {
+    "clear_transparent_bg": true
+  },
+  "5ebcdcacd8df54346962767e0afa86cc3620953cbf1b669f1cf40f06f1d982eb": {
+    "clear_transparent_bg": false,
+    "ink": "light",
+    "inpaint": "flat",
+    "flat_rgba": [
+      0,
+      0,
+      0,
+      255
+    ]
+  },
+  "23c3e3e9e5f5ffe82d236f63de796fdcf4d4b71a1ea1b2be96fa1c8b929e522a": {
+    "clear_transparent_bg": false,
+    "ink": "dark",
+    "inpaint": "grain",
+    "angle": 180
+  },
+  "a7f8d5c9ac21f02eb9c84f306f137a2a6adac800da4dc4faa409c6dfa3b2891e": {
+    "ink": "light",
+    "inpaint": "grain",
+    "angle": -90
+  },
+  "06d3675b88064b9f68bbeac0b91bf6dbdb8160ec1355dc61eb778ab8cac032d9": {
+    "ink": "dark",
+    "inpaint": "flat",
+    "angle": 180
+  },
+  "8fd7a627c1dca0557f18d225e1c405980a8ecd7486e01f5b8bef8d46274fc314": {
+    "clear_transparent_bg": false,
+    "inpaint": "grain",
+    "rows": {
+      "6": {
+        "ink": "dark",
+        "erase_outline": false
+      },
+      "7": {
+        "ink": "light",
+        "erase_outline": false
+      },
+      "8": {
+        "ink": "light",
+        "erase_outline": false
+      },
+      "9": {
+        "ink": "light",
+        "erase_outline": false
+      },
+      "10": {
+        "ink": "dark",
+        "erase_outline": false
+      },
+      "11": {
+        "ink": "dark",
+        "erase_outline": false
+      },
+      "12": {
+        "ink": "dark",
+        "erase_outline": false
+      },
+      "13": {
+        "ink": "dark",
+        "erase_outline": false
+      },
+      "14": {
+        "ink": "light",
+        "erase_outline": false
+      }
+    }
+  },
+  "9043d063cae97c0a5523f3503ca8ad0f9ee6143bc4ab85a0863201d4628bd8ec": {
+    "rows": {
+      "29": {
+        "ink": "light",
+        "inpaint": "flat"
+      },
+      "30": {
+        "ink": "dark",
+        "inpaint": "flat"
+      }
+    }
+  },
+  "7fdea8bb3505753325de0c4eedf7fbcf3fea59da1e42593ae8db8985985ed468": {
+    "ink": "dark",
+    "inpaint": "flat"
+  },
+  "33437b246e40639b2b95bac574825f33e5f6c866ebd91cfd5a3f7aa57221a343": {
+    "inpaint": "grain",
+    "rows": {
+      "23": {
+        "ink": "light"
+      },
+      "24": {
+        "ink": "light",
+        "erase_inks": [
+          [
+            234,
+            31,
+            6
+          ],
+          [
+            246,
+            215,
+            21
+          ]
+        ],
+        "erase_padding": 4
+      },
+      "25": {
+        "ink": "light"
+      }
+    }
+  }
+}

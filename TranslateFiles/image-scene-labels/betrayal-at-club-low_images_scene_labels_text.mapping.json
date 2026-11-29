@@ -1,0 +1,748 @@
+{
+  "schema": 2,
+  "csv_sha256": "711e042c35c629bbc7ed4a80723cb830f1de79c2063d97cbdbf1b4999eff4097",
+  "records": 4,
+  "regions": [
+    {
+      "csv_row": 1,
+      "image_id": "7434f8b5d29b11402c7d8f2f8ec33ad88940e762ce9f75c3daf5c463ed05ef6e",
+      "region_id": "confirmed-7434f8b5d29b1140-0",
+      "box": [
+        28.672,
+        1638.4,
+        108.544,
+        1734.656
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_1069.png",
+          "file_sha256": "f2d1bd505c02c5158f3cd0d11312195b015116fa2c8ab6cc770546c80ba18451",
+          "image_id": "7434f8b5d29b11402c7d8f2f8ec33ad88940e762ce9f75c3daf5c463ed05ef6e",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 1069,
+            "name": "mk2_font"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "唱盘实际网格采样电源及变速文字，商标、型号、数字和指示线保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\b96d4e183da6c86a0e5dcf803f6b3d8de5590ef2c95d81969ab6684a43870763\\30.png",
+        "package_hash": "177683a0abca7714b9f227bfc5a47a0d44ecf6af2818c8a81be021e020d4f182"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+      "region_id": "confirmed-a801f08f82e49b9d-0",
+      "box": [
+        460.8,
+        217.088,
+        475.136,
+        249.856
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_560.png",
+          "file_sha256": "96cb179ad3c5311d8a58baf1fe4f8e90ecf849ed7d8d03b6790f22b0f45ea828",
+          "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 560,
+            "name": "menus"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐个放大翻转 UV 实际用到的菜单题头；深色阴影内剩余内容读不清。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\9b7761d580b80e464fb464c917f82a5da98bd137985f078e6e9d064b035f5807\\46.png",
+        "package_hash": "7d2ccb5aaa2a5ba8af8ff0c77aab292ef0380b31dc09cf29ba0071b0afce7fbc"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+      "region_id": "confirmed-a801f08f82e49b9d-1",
+      "box": [
+        460.8,
+        303.104,
+        475.136,
+        335.872
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_560.png",
+          "file_sha256": "96cb179ad3c5311d8a58baf1fe4f8e90ecf849ed7d8d03b6790f22b0f45ea828",
+          "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 560,
+            "name": "menus"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐个放大翻转 UV 实际用到的菜单题头；深色阴影内剩余内容读不清。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\9b7761d580b80e464fb464c917f82a5da98bd137985f078e6e9d064b035f5807\\46.png",
+        "package_hash": "7d2ccb5aaa2a5ba8af8ff0c77aab292ef0380b31dc09cf29ba0071b0afce7fbc"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+      "region_id": "confirmed-a801f08f82e49b9d-2",
+      "box": [
+        232.448,
+        388.096,
+        245.76,
+        420.864
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_560.png",
+          "file_sha256": "96cb179ad3c5311d8a58baf1fe4f8e90ecf849ed7d8d03b6790f22b0f45ea828",
+          "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 560,
+            "name": "menus"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐个放大翻转 UV 实际用到的菜单题头；深色阴影内剩余内容读不清。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\9b7761d580b80e464fb464c917f82a5da98bd137985f078e6e9d064b035f5807\\46.png",
+        "package_hash": "7d2ccb5aaa2a5ba8af8ff0c77aab292ef0380b31dc09cf29ba0071b0afce7fbc"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+      "region_id": "confirmed-a801f08f82e49b9d-3",
+      "box": [
+        575.488,
+        388.096,
+        588.8,
+        420.864
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_560.png",
+          "file_sha256": "96cb179ad3c5311d8a58baf1fe4f8e90ecf849ed7d8d03b6790f22b0f45ea828",
+          "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 560,
+            "name": "menus"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐个放大翻转 UV 实际用到的菜单题头；深色阴影内剩余内容读不清。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\9b7761d580b80e464fb464c917f82a5da98bd137985f078e6e9d064b035f5807\\46.png",
+        "package_hash": "7d2ccb5aaa2a5ba8af8ff0c77aab292ef0380b31dc09cf29ba0071b0afce7fbc"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+      "region_id": "confirmed-a801f08f82e49b9d-4",
+      "box": [
+        2.048,
+        473.088,
+        16.384,
+        505.856
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_560.png",
+          "file_sha256": "96cb179ad3c5311d8a58baf1fe4f8e90ecf849ed7d8d03b6790f22b0f45ea828",
+          "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 560,
+            "name": "menus"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐个放大翻转 UV 实际用到的菜单题头；深色阴影内剩余内容读不清。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\9b7761d580b80e464fb464c917f82a5da98bd137985f078e6e9d064b035f5807\\46.png",
+        "package_hash": "7d2ccb5aaa2a5ba8af8ff0c77aab292ef0380b31dc09cf29ba0071b0afce7fbc"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+      "region_id": "confirmed-a801f08f82e49b9d-5",
+      "box": [
+        116.736,
+        473.088,
+        131.072,
+        505.856
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_560.png",
+          "file_sha256": "96cb179ad3c5311d8a58baf1fe4f8e90ecf849ed7d8d03b6790f22b0f45ea828",
+          "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 560,
+            "name": "menus"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐个放大翻转 UV 实际用到的菜单题头；深色阴影内剩余内容读不清。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\9b7761d580b80e464fb464c917f82a5da98bd137985f078e6e9d064b035f5807\\46.png",
+        "package_hash": "7d2ccb5aaa2a5ba8af8ff0c77aab292ef0380b31dc09cf29ba0071b0afce7fbc"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+      "region_id": "confirmed-a801f08f82e49b9d-6",
+      "box": [
+        232.448,
+        473.088,
+        245.76,
+        505.856
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_560.png",
+          "file_sha256": "96cb179ad3c5311d8a58baf1fe4f8e90ecf849ed7d8d03b6790f22b0f45ea828",
+          "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 560,
+            "name": "menus"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐个放大翻转 UV 实际用到的菜单题头；深色阴影内剩余内容读不清。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\9b7761d580b80e464fb464c917f82a5da98bd137985f078e6e9d064b035f5807\\46.png",
+        "package_hash": "7d2ccb5aaa2a5ba8af8ff0c77aab292ef0380b31dc09cf29ba0071b0afce7fbc"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+      "region_id": "confirmed-a801f08f82e49b9d-7",
+      "box": [
+        575.488,
+        473.088,
+        588.8,
+        505.856
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_560.png",
+          "file_sha256": "96cb179ad3c5311d8a58baf1fe4f8e90ecf849ed7d8d03b6790f22b0f45ea828",
+          "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 560,
+            "name": "menus"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐个放大翻转 UV 实际用到的菜单题头；深色阴影内剩余内容读不清。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\9b7761d580b80e464fb464c917f82a5da98bd137985f078e6e9d064b035f5807\\46.png",
+        "package_hash": "7d2ccb5aaa2a5ba8af8ff0c77aab292ef0380b31dc09cf29ba0071b0afce7fbc"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+      "region_id": "confirmed-a801f08f82e49b9d-8",
+      "box": [
+        3.072,
+        645.12,
+        17.408,
+        677.888
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_560.png",
+          "file_sha256": "96cb179ad3c5311d8a58baf1fe4f8e90ecf849ed7d8d03b6790f22b0f45ea828",
+          "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 560,
+            "name": "menus"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐个放大翻转 UV 实际用到的菜单题头；深色阴影内剩余内容读不清。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\9b7761d580b80e464fb464c917f82a5da98bd137985f078e6e9d064b035f5807\\46.png",
+        "package_hash": "7d2ccb5aaa2a5ba8af8ff0c77aab292ef0380b31dc09cf29ba0071b0afce7fbc"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+      "region_id": "confirmed-a801f08f82e49b9d-9",
+      "box": [
+        116.736,
+        645.12,
+        131.072,
+        677.888
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_560.png",
+          "file_sha256": "96cb179ad3c5311d8a58baf1fe4f8e90ecf849ed7d8d03b6790f22b0f45ea828",
+          "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 560,
+            "name": "menus"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐个放大翻转 UV 实际用到的菜单题头；深色阴影内剩余内容读不清。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\9b7761d580b80e464fb464c917f82a5da98bd137985f078e6e9d064b035f5807\\46.png",
+        "package_hash": "7d2ccb5aaa2a5ba8af8ff0c77aab292ef0380b31dc09cf29ba0071b0afce7fbc"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+      "region_id": "confirmed-a801f08f82e49b9d-10",
+      "box": [
+        345.088,
+        645.12,
+        359.424,
+        677.888
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_560.png",
+          "file_sha256": "96cb179ad3c5311d8a58baf1fe4f8e90ecf849ed7d8d03b6790f22b0f45ea828",
+          "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 560,
+            "name": "menus"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐个放大翻转 UV 实际用到的菜单题头；深色阴影内剩余内容读不清。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\9b7761d580b80e464fb464c917f82a5da98bd137985f078e6e9d064b035f5807\\46.png",
+        "package_hash": "7d2ccb5aaa2a5ba8af8ff0c77aab292ef0380b31dc09cf29ba0071b0afce7fbc"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+      "region_id": "confirmed-a801f08f82e49b9d-11",
+      "box": [
+        459.776,
+        645.12,
+        474.112,
+        677.888
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_560.png",
+          "file_sha256": "96cb179ad3c5311d8a58baf1fe4f8e90ecf849ed7d8d03b6790f22b0f45ea828",
+          "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 560,
+            "name": "menus"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐个放大翻转 UV 实际用到的菜单题头；深色阴影内剩余内容读不清。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\9b7761d580b80e464fb464c917f82a5da98bd137985f078e6e9d064b035f5807\\46.png",
+        "package_hash": "7d2ccb5aaa2a5ba8af8ff0c77aab292ef0380b31dc09cf29ba0071b0afce7fbc"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+      "region_id": "confirmed-a801f08f82e49b9d-12",
+      "box": [
+        4.096,
+        815.104,
+        18.432,
+        847.872
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_560.png",
+          "file_sha256": "96cb179ad3c5311d8a58baf1fe4f8e90ecf849ed7d8d03b6790f22b0f45ea828",
+          "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 560,
+            "name": "menus"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐个放大翻转 UV 实际用到的菜单题头；深色阴影内剩余内容读不清。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\9b7761d580b80e464fb464c917f82a5da98bd137985f078e6e9d064b035f5807\\46.png",
+        "package_hash": "7d2ccb5aaa2a5ba8af8ff0c77aab292ef0380b31dc09cf29ba0071b0afce7fbc"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+      "region_id": "confirmed-a801f08f82e49b9d-13",
+      "box": [
+        231.424,
+        815.104,
+        244.736,
+        847.872
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_560.png",
+          "file_sha256": "96cb179ad3c5311d8a58baf1fe4f8e90ecf849ed7d8d03b6790f22b0f45ea828",
+          "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 560,
+            "name": "menus"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐个放大翻转 UV 实际用到的菜单题头；深色阴影内剩余内容读不清。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\9b7761d580b80e464fb464c917f82a5da98bd137985f078e6e9d064b035f5807\\46.png",
+        "package_hash": "7d2ccb5aaa2a5ba8af8ff0c77aab292ef0380b31dc09cf29ba0071b0afce7fbc"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+      "region_id": "confirmed-a801f08f82e49b9d-14",
+      "box": [
+        346.112,
+        815.104,
+        360.448,
+        847.872
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_560.png",
+          "file_sha256": "96cb179ad3c5311d8a58baf1fe4f8e90ecf849ed7d8d03b6790f22b0f45ea828",
+          "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 560,
+            "name": "menus"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐个放大翻转 UV 实际用到的菜单题头；深色阴影内剩余内容读不清。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\9b7761d580b80e464fb464c917f82a5da98bd137985f078e6e9d064b035f5807\\46.png",
+        "package_hash": "7d2ccb5aaa2a5ba8af8ff0c77aab292ef0380b31dc09cf29ba0071b0afce7fbc"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+      "region_id": "confirmed-a801f08f82e49b9d-15",
+      "box": [
+        459.776,
+        815.104,
+        474.112,
+        847.872
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_560.png",
+          "file_sha256": "96cb179ad3c5311d8a58baf1fe4f8e90ecf849ed7d8d03b6790f22b0f45ea828",
+          "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 560,
+            "name": "menus"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐个放大翻转 UV 实际用到的菜单题头；深色阴影内剩余内容读不清。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\9b7761d580b80e464fb464c917f82a5da98bd137985f078e6e9d064b035f5807\\46.png",
+        "package_hash": "7d2ccb5aaa2a5ba8af8ff0c77aab292ef0380b31dc09cf29ba0071b0afce7fbc"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+      "region_id": "confirmed-a801f08f82e49b9d-16",
+      "box": [
+        573.44,
+        815.104,
+        586.752,
+        847.872
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_560.png",
+          "file_sha256": "96cb179ad3c5311d8a58baf1fe4f8e90ecf849ed7d8d03b6790f22b0f45ea828",
+          "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 560,
+            "name": "menus"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐个放大翻转 UV 实际用到的菜单题头；深色阴影内剩余内容读不清。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\9b7761d580b80e464fb464c917f82a5da98bd137985f078e6e9d064b035f5807\\46.png",
+        "package_hash": "7d2ccb5aaa2a5ba8af8ff0c77aab292ef0380b31dc09cf29ba0071b0afce7fbc"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+      "region_id": "confirmed-a801f08f82e49b9d-17",
+      "box": [
+        116.736,
+        987.136,
+        131.072,
+        1019.904
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_560.png",
+          "file_sha256": "96cb179ad3c5311d8a58baf1fe4f8e90ecf849ed7d8d03b6790f22b0f45ea828",
+          "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 560,
+            "name": "menus"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐个放大翻转 UV 实际用到的菜单题头；深色阴影内剩余内容读不清。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\9b7761d580b80e464fb464c917f82a5da98bd137985f078e6e9d064b035f5807\\46.png",
+        "package_hash": "7d2ccb5aaa2a5ba8af8ff0c77aab292ef0380b31dc09cf29ba0071b0afce7fbc"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+      "region_id": "confirmed-a801f08f82e49b9d-18",
+      "box": [
+        458.752,
+        987.136,
+        473.088,
+        1019.904
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_560.png",
+          "file_sha256": "96cb179ad3c5311d8a58baf1fe4f8e90ecf849ed7d8d03b6790f22b0f45ea828",
+          "image_id": "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 560,
+            "name": "menus"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "逐个放大翻转 UV 实际用到的菜单题头；深色阴影内剩余内容读不清。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\9b7761d580b80e464fb464c917f82a5da98bd137985f078e6e9d064b035f5807\\46.png",
+        "package_hash": "7d2ccb5aaa2a5ba8af8ff0c77aab292ef0380b31dc09cf29ba0071b0afce7fbc"
+      }
+    },
+    {
+      "csv_row": 3,
+      "image_id": "41f33c23351cb0c99fc22e4e44b2554c5beac6133bce8049fd91f4cfd83fbe1e",
+      "region_id": "confirmed-41f33c23351cb0c9-0",
+      "box": [
+        2.048,
+        62.464,
+        1012.736,
+        983.04
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_871.png",
+          "file_sha256": "f254b8658dcdebcfb3699055043ac7ac1d0cf860b410084a85ea415af87cf8dd",
+          "image_id": "41f33c23351cb0c99fc22e4e44b2554c5beac6133bce8049fd91f4cfd83fbe1e",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 871,
+            "name": "neons_B"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "复用当前材质 UV 和真实网格，生成正面正交预览，确认由分散的文字网格拼为 COCKTAILS。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\9b7761d580b80e464fb464c917f82a5da98bd137985f078e6e9d064b035f5807\\13.png",
+        "package_hash": "7d2ccb5aaa2a5ba8af8ff0c77aab292ef0380b31dc09cf29ba0071b0afce7fbc"
+      }
+    },
+    {
+      "csv_row": 4,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-30",
+      "box": [
+        688.128,
+        694.272,
+        858.112,
+        733.184
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。 鹿群海报借同一图集更完整的变体确认英文标题，当前渲染采样遮挡了大部分标题。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    }
+  ],
+  "evidence": [
+    {
+      "scope": "work",
+      "source_sha256": "d53a52ebc643f74616288114e1375b13eafd5c8e3b6c39d8424437fde659039c",
+      "mapping_sha256": "ac73c5288367d8a3e7b948c8cb1a67ac2a505a0c3b94107edd4c83ac5a5fe2ba"
+    },
+    {
+      "scope": "full",
+      "source_sha256": "044d0e1e3fc8cd2c4e98a2ef80f6d32f5246224d2b00dd54326b622d9b0ac98b",
+      "mapping_sha256": "42178f4461a89740130adc442ad340a0f82c5b35f1fbfc85457298252a508fd6"
+    }
+  ],
+  "deliberate_contextual_retranslation": [
+    "Power"
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "1": {
+    "group": "界面补译",
+    "text_type": "graph",
+    "resource": "level2#8974/_data/_json/unnamed-character",
+    "note": "未填写角色名的红色警告，保留富文本颜色标注"
+  },
+  "2": {
+    "group": "界面补译",
+    "text_type": "display_label",
+    "resource": "level1#15354/characterName",
+    "note": "对象名称，在状态通知和目标信息中显示；内部资源名与存档保留"
+  },
+  "3": {
+    "group": "界面补译",
+    "text_type": "display_label",
+    "resource": "level1#15192/characterName",
+    "note": "对象名称，在状态通知和目标信息中显示；内部资源名与存档保留"
+  },
+  "4": {
+    "group": "界面补译",
+    "text_type": "display_label",
+    "resource": "level1#14821/characterName",
+    "note": "对象名称，在状态通知和目标信息中显示；内部资源名与存档保留"
+  },
+  "5": {
+    "group": "界面补译",
+    "text_type": "display_label",
+    "resource": "level1#15593/characterName",
+    "note": "对象名称，在状态通知和目标信息中显示；内部资源名与存档保留"
+  },
+  "6": {
+    "group": "界面补译",
+    "text_type": "display_label",
+    "resource": "level1#14190/characterName",
+    "note": "对象名称，在状态通知和目标信息中显示；内部资源名与存档保留"
+  },
+  "7": {
+    "group": "界面补译",
+    "text_type": "display_label",
+    "resource": "level1#15851/characterName",
+    "note": "对象名称，在状态通知和目标信息中显示；内部资源名与存档保留"
+  },
+  "8": {
+    "group": "界面补译",
+    "text_type": "display_label",
+    "resource": "level1#15781/characterName",
+    "note": "对象名称，在状态通知和目标信息中显示；内部资源名与存档保留"
+  },
+  "9": {
+    "group": "界面补译",
+    "text_type": "display_label",
+    "resource": "level1#15730/characterName",
+    "note": "对象名称，在状态通知和目标信息中显示；内部资源名与存档保留"
+  },
+  "10": {
+    "group": "界面补译",
+    "text_type": "display_label",
+    "resource": "level1#14449/characterName",
+    "note": "对象名称，在状态通知和目标信息中显示；内部资源名与存档保留"
+  },
+  "11": {
+    "group": "界面补译",
+    "text_type": "display_label",
+    "resource": "level1#14288/characterName",
+    "note": "对象名称，在状态通知和目标信息中显示；内部资源名与存档保留"
+  },
+  "12": {
+    "group": "界面补译",
+    "text_type": "display_label",
+    "resource": "level1#15682/characterName",
+    "note": "对象名称，在状态通知和目标信息中显示；内部资源名与存档保留"
+  },
+  "13": {
+    "group": "界面补译",
+    "text_type": "display_label",
+    "resource": "level1#15422/characterName",
+    "note": "对象名称，在状态通知和目标信息中显示；内部资源名与存档保留"
+  },
+  "14": {
+    "group": "界面补译",
+    "text_type": "display_label",
+    "resource": "level1#15377/characterName",
+    "note": "对象名称，在状态通知和目标信息中显示；内部资源名与存档保留"
+  },
+  "15": {
+    "group": "界面补译",
+    "text_type": "display_label",
+    "resource": "level1#14171/characterName",
+    "note": "对象名称，在状态通知和目标信息中显示；内部资源名与存档保留"
+  },
+  "16": {
+    "group": "界面补译",
+    "text_type": "display_label",
+    "resource": "level1#14779/characterName",
+    "note": "对象名称，在状态通知和目标信息中显示；内部资源名与存档保留"
+  },
+  "17": {
+    "group": "界面补译",
+    "text_type": "display_label",
+    "resource": "level1#14549/characterName",
+    "note": "对象名称，在状态通知和目标信息中显示；内部资源名与存档保留"
+  },
+  "18": {
+    "group": "界面补译",
+    "text_type": "display_label",
+    "resource": "level0#28815/characterName",
+    "note": "对象名称，在状态通知和目标信息中显示；内部资源名与存档保留"
+  },
+  "19": {
+    "group": "界面补译",
+    "text_type": "display_label",
+    "resource": "level2#9005/characterName",
+    "note": "对象名称，在状态通知和目标信息中显示；内部资源名与存档保留"
+  },
+  "20": {
+    "group": "界面补译",
+    "text_type": "display_label",
+    "resource": "level1#15389/characterName",
+    "note": "对象名称，在状态通知和目标信息中显示；内部资源名与存档保留"
+  },
+  "21": {
+    "group": "界面补译",
+    "text_type": "display_label",
+    "resource": "level1#14513/characterName",
+    "note": "对象名称，在状态通知和目标信息中显示；内部资源名与存档保留"
+  },
+  "22": {
+    "group": "界面补译",
+    "text_type": "display_label",
+    "resource": "level1#15207/characterName",
+    "note": "对象名称，在状态通知和目标信息中显示；内部资源名与存档保留"
+  },
+  "23": {
+    "group": "界面补译",
+    "text_type": "display_label",
+    "resource": "level1#15761/characterName",
+    "note": "对象名称，在状态通知和目标信息中显示；内部资源名与存档保留"
+  },
+  "24": {
+    "group": "界面补译",
+    "text_type": "display_label",
+    "resource": "level1#14764/characterName",
+    "note": "对象名称，在状态通知和目标信息中显示；内部资源名与存档保留"
+  },
+  "25": {
+    "group": "界面补译",
+    "text_type": "display_label",
+    "resource": "level1#14895/characterName",
+    "note": "对象名称，在状态通知和目标信息中显示；内部资源名与存档保留"
+  },
+  "26": {
+    "group": "界面补译",
+    "text_type": "display_label",
+    "resource": "level1#15632/characterName",
+    "note": "对象名称，在状态通知和目标信息中显示；内部资源名与存档保留"
+  },
+  "27": {
+    "group": "界面补译",
+    "text_type": "display_label",
+    "resource": "level1#15045/characterName",
+    "note": "对象名称，在状态通知和目标信息中显示；内部资源名与存档保留"
+  },
+  "28": {
+    "group": "界面补译",
+    "text_type": "display_label",
+    "resource": "level1#15485/characterName",
+    "note": "对象名称，在状态通知和目标信息中显示；内部资源名与存档保留"
+  },
+  "29": {
+    "group": "界面补译",
+    "text_type": "il",
+    "resource": "Assembly-CSharp.dll#System.String SelectionMan::TargetName()/27",
+    "note": "没有选中目标名称时的缺省标签"
+  },
+  "30": {
+    "group": "界面补译",
+    "text_type": "il",
+    "resource": "Assembly-CSharp.dll#System.String ActionButtonController::GetTargetStat(ActionSO,System.Collections.Generic.List`1<CoreDice>)/34",
+    "note": "检定没有对手名称时的默认挑战标签"
+  },
+  "31": {
+    "group": "界面补译",
+    "text_type": "il",
+    "resource": "Assembly-CSharp.dll#System.String ConditionRewardPreview::DiceTextFromCondition(ConditionSO,ConditionRewardPreview/ConditionSource)/91",
+    "note": "玩家状态通知的主语；后接获得或保持、冒号和状态名"
+  },
+  "32": {
+    "group": "界面补译",
+    "text_type": "il",
+    "resource": "Assembly-CSharp.dll#System.String ConditionRewardPreview::GainOrMaintain(ConditionSO)/20",
+    "note": "接在 You 之后，表示保持状态"
+  },
+  "33": {
+    "group": "界面补译",
+    "text_type": "il",
+    "resource": "Assembly-CSharp.dll#System.String ConditionRewardPreview::GainOrMaintain(ConditionSO)/26",
+    "note": "接在 You 之后，表示获得状态"
+  },
+  "34": {
+    "group": "界面补译",
+    "text_type": "il",
+    "resource": "Assembly-CSharp.dll#System.Void UIConditionDisplayMessage::ConditionTimeGainedWithCountdownDisplay(Condition)/167",
+    "note": "新增回合的固定前缀。原样保留已包含的富文本标签，后接数字及回合单位"
+  },
+  "35": {
+    "group": "界面补译",
+    "text_type": "il",
+    "resource": "Assembly-CSharp.dll#System.Void UIConditionDisplayMessage::ConditionTimeGainedWithCountdownDisplay(Condition)/189",
+    "note": "持续时间单位，前接数字，中文没有复数差别"
+  },
+  "36": {
+    "group": "界面补译",
+    "text_type": "il",
+    "resource": "Assembly-CSharp.dll#System.Void UIConditionDisplayMessage::ConditionTimeGainedWithCountdownDisplay(Condition)/365",
+    "note": "新增回合的固定前缀。原样保留已包含的富文本标签，后接数字及回合单位"
+  },
+  "37": {
+    "group": "界面补译",
+    "text_type": "il",
+    "resource": "Assembly-CSharp.dll#System.String UIConditionDisplayMessage::TieCheck(SkillResult)/4",
+    "note": "状态消息中的平局提示"
+  },
+  "38": {
+    "group": "界面补译",
+    "text_type": "il",
+    "resource": "Assembly-CSharp.dll#System.Void UIItemDisplay::.ctor()/9",
+    "note": "物品获取提示前缀"
+  },
+  "39": {
+    "group": "界面补译",
+    "text_type": "il",
+    "resource": "Assembly-CSharp.dll#System.Void UIItemDisplay::.ctor()/20",
+    "note": "物品丢失提示前缀"
+  },
+  "40": {
+    "group": "界面补译",
+    "text_type": "il",
+    "resource": "Assembly-CSharp.dll#System.Void UIItemDisplay::.ctor()/31",
+    "note": "使用物品提示前缀"
+  }
+}

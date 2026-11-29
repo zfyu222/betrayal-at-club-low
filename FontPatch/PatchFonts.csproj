@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputType>Exe</OutputType>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="PatchFonts.cs" />
+    <Reference Include="Mono.Cecil" HintPath="../../../Tools/BepInEx/bin/Unity.Mono/Mono.Cecil.dll" />
+  </ItemGroup>
+</Project>
+

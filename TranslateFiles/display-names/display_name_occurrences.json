@@ -1,0 +1,1756 @@
+[
+  {
+    "ordinal": 1,
+    "resources": [
+      "sharedassets1.assets#1568/fullName"
+    ]
+  },
+  {
+    "ordinal": 2,
+    "resources": [
+      "sharedassets1.assets#1356/fullName"
+    ]
+  },
+  {
+    "ordinal": 3,
+    "resources": [
+      "sharedassets1.assets#1584/fullName",
+      "sharedassets1.assets#1586/fullName"
+    ]
+  },
+  {
+    "ordinal": 4,
+    "resources": [
+      "sharedassets1.assets#1742/fullName"
+    ]
+  },
+  {
+    "ordinal": 5,
+    "resources": [
+      "sharedassets1.assets#1565/fullName"
+    ]
+  },
+  {
+    "ordinal": 6,
+    "resources": [
+      "sharedassets1.assets#1567/fullName"
+    ]
+  },
+  {
+    "ordinal": 7,
+    "resources": [
+      "sharedassets1.assets#1741/fullName"
+    ]
+  },
+  {
+    "ordinal": 8,
+    "resources": [
+      "sharedassets1.assets#1566/fullName"
+    ]
+  },
+  {
+    "ordinal": 9,
+    "resources": [
+      "sharedassets1.assets#1358/fullName"
+    ]
+  },
+  {
+    "ordinal": 10,
+    "resources": [
+      "sharedassets1.assets#1357/fullName"
+    ]
+  },
+  {
+    "ordinal": 11,
+    "resources": [
+      "sharedassets1.assets#1449/fullName"
+    ]
+  },
+  {
+    "ordinal": 12,
+    "resources": [
+      "sharedassets1.assets#1573/fullName"
+    ]
+  },
+  {
+    "ordinal": 13,
+    "resources": [
+      "sharedassets0.assets#2923/m_Name"
+    ]
+  },
+  {
+    "ordinal": 14,
+    "resources": [
+      "sharedassets0.assets#2924/m_Name"
+    ]
+  },
+  {
+    "ordinal": 15,
+    "resources": [
+      "sharedassets1.assets#1775/m_Name"
+    ]
+  },
+  {
+    "ordinal": 16,
+    "resources": [
+      "sharedassets0.assets#2925/m_Name"
+    ]
+  },
+  {
+    "ordinal": 17,
+    "resources": [
+      "sharedassets1.assets#1783/m_Name"
+    ]
+  },
+  {
+    "ordinal": 18,
+    "resources": [
+      "sharedassets1.assets#1460/fullName"
+    ]
+  },
+  {
+    "ordinal": 19,
+    "resources": [
+      "sharedassets1.assets#1899/fullName"
+    ]
+  },
+  {
+    "ordinal": 20,
+    "resources": [
+      "sharedassets1.assets#1761/fullName"
+    ]
+  },
+  {
+    "ordinal": 21,
+    "resources": [
+      "sharedassets1.assets#1440/fullName",
+      "sharedassets1.assets#1516/fullName",
+      "sharedassets1.assets#1605/fullName"
+    ]
+  },
+  {
+    "ordinal": 22,
+    "resources": [
+      "sharedassets0.assets#2979/m_Name"
+    ]
+  },
+  {
+    "ordinal": 23,
+    "resources": [
+      "sharedassets1.assets#1869/fullName"
+    ]
+  },
+  {
+    "ordinal": 24,
+    "resources": [
+      "sharedassets1.assets#1917/fullName"
+    ]
+  },
+  {
+    "ordinal": 25,
+    "resources": [
+      "sharedassets1.assets#1817/m_Name"
+    ]
+  },
+  {
+    "ordinal": 26,
+    "resources": [
+      "sharedassets1.assets#1601/fullName"
+    ]
+  },
+  {
+    "ordinal": 27,
+    "resources": [
+      "level1#15214/coreDice/0/diceID"
+    ]
+  },
+  {
+    "ordinal": 28,
+    "resources": [
+      "sharedassets1.assets#1450/fullName"
+    ]
+  },
+  {
+    "ordinal": 29,
+    "resources": [
+      "sharedassets0.assets#2963/fullName"
+    ]
+  },
+  {
+    "ordinal": 30,
+    "resources": [
+      "sharedassets0.assets#2910/fullName"
+    ]
+  },
+  {
+    "ordinal": 31,
+    "resources": [
+      "sharedassets1.assets#1173/sideName"
+    ]
+  },
+  {
+    "ordinal": 32,
+    "resources": [
+      "sharedassets1.assets#1930/fullName"
+    ]
+  },
+  {
+    "ordinal": 33,
+    "resources": [
+      "sharedassets1.assets#1896/fullName"
+    ]
+  },
+  {
+    "ordinal": 34,
+    "resources": [
+      "sharedassets0.assets#2907/fullName"
+    ]
+  },
+  {
+    "ordinal": 35,
+    "resources": [
+      "sharedassets1.assets#1340/m_Name"
+    ]
+  },
+  {
+    "ordinal": 36,
+    "resources": [
+      "level1#14895/coreDice/0/diceID"
+    ]
+  },
+  {
+    "ordinal": 37,
+    "resources": [
+      "sharedassets1.assets#1174/sideName"
+    ]
+  },
+  {
+    "ordinal": 38,
+    "resources": [
+      "sharedassets1.assets#1392/fullName"
+    ]
+  },
+  {
+    "ordinal": 39,
+    "resources": [
+      "sharedassets1.assets#1857/m_Name"
+    ]
+  },
+  {
+    "ordinal": 40,
+    "resources": [
+      "sharedassets1.assets#1175/sideName"
+    ]
+  },
+  {
+    "source": "Big Mo",
+    "resources": [
+      "level1#15192/coreDice/0/diceID"
+    ],
+    "approved_ordinal": 633,
+    "target": "大莫"
+  },
+  {
+    "ordinal": 41,
+    "resources": [
+      "sharedassets0.assets#2744/sideName"
+    ]
+  },
+  {
+    "ordinal": 42,
+    "resources": [
+      "sharedassets1.assets#1164/sideName"
+    ]
+  },
+  {
+    "ordinal": 43,
+    "resources": [
+      "sharedassets1.assets#1576/m_Name"
+    ]
+  },
+  {
+    "ordinal": 44,
+    "resources": [
+      "sharedassets1.assets#1859/m_Name"
+    ]
+  },
+  {
+    "ordinal": 45,
+    "resources": [
+      "sharedassets1.assets#1897/fullName"
+    ]
+  },
+  {
+    "ordinal": 46,
+    "resources": [
+      "level1#15632/coreDice/0/diceID"
+    ]
+  },
+  {
+    "ordinal": 47,
+    "resources": [
+      "sharedassets1.assets#1176/sideName"
+    ]
+  },
+  {
+    "ordinal": 48,
+    "resources": [
+      "sharedassets1.assets#1931/fullName"
+    ]
+  },
+  {
+    "ordinal": 49,
+    "resources": [
+      "level1#14190/coreDice/0/diceID",
+      "level1#15354/coreDice/0/diceID"
+    ]
+  },
+  {
+    "ordinal": 50,
+    "resources": [
+      "sharedassets0.assets#2927/m_Name"
+    ]
+  },
+  {
+    "ordinal": 51,
+    "resources": [
+      "sharedassets0.assets#2928/m_Name"
+    ]
+  },
+  {
+    "ordinal": 52,
+    "resources": [
+      "sharedassets0.assets#2951/fullName"
+    ]
+  },
+  {
+    "ordinal": 53,
+    "resources": [
+      "sharedassets1.assets#1901/fullName"
+    ]
+  },
+  {
+    "ordinal": 54,
+    "resources": [
+      "sharedassets0.assets#2965/fullName"
+    ]
+  },
+  {
+    "ordinal": 55,
+    "resources": [
+      "sharedassets0.assets#2909/fullName"
+    ]
+  },
+  {
+    "source": "Cooking",
+    "resources": [
+      "sharedassets0.assets#2980/m_Name"
+    ],
+    "approved_ordinal": 604,
+    "target": "烹饪"
+  },
+  {
+    "ordinal": 56,
+    "resources": [
+      "sharedassets1.assets#1932/fullName"
+    ]
+  },
+  {
+    "ordinal": 57,
+    "resources": [
+      "sharedassets1.assets#1819/m_Name"
+    ]
+  },
+  {
+    "ordinal": 58,
+    "resources": [
+      "sharedassets1.assets#1956/fullName"
+    ]
+  },
+  {
+    "ordinal": 59,
+    "resources": [
+      "level1#15389/coreDice/0/diceID"
+    ]
+  },
+  {
+    "ordinal": 60,
+    "resources": [
+      "sharedassets1.assets#1902/fullName"
+    ]
+  },
+  {
+    "ordinal": 61,
+    "resources": [
+      "sharedassets1.assets#1170/sideName"
+    ]
+  },
+  {
+    "ordinal": 62,
+    "resources": [
+      "level1#15682/coreDice/3/diceID"
+    ]
+  },
+  {
+    "ordinal": 63,
+    "resources": [
+      "level1#15682/coreDice/4/diceID"
+    ]
+  },
+  {
+    "ordinal": 64,
+    "resources": [
+      "level1#15682/coreDice/5/diceID"
+    ]
+  },
+  {
+    "ordinal": 65,
+    "resources": [
+      "sharedassets0.assets#2829/fullName"
+    ]
+  },
+  {
+    "ordinal": 66,
+    "resources": [
+      "sharedassets1.assets#1821/m_Name"
+    ]
+  },
+  {
+    "ordinal": 67,
+    "resources": [
+      "sharedassets1.assets#1910/fullName"
+    ]
+  },
+  {
+    "ordinal": 68,
+    "resources": [
+      "sharedassets1.assets#1895/fullName"
+    ]
+  },
+  {
+    "source": "Deception",
+    "resources": [
+      "sharedassets0.assets#2981/m_Name"
+    ],
+    "approved_ordinal": 606,
+    "target": "欺诈"
+  },
+  {
+    "ordinal": 69,
+    "resources": [
+      "sharedassets1.assets#1823/m_Name"
+    ]
+  },
+  {
+    "ordinal": 70,
+    "resources": [
+      "sharedassets1.assets#1933/fullName"
+    ]
+  },
+  {
+    "ordinal": 71,
+    "resources": [
+      "sharedassets1.assets#1903/fullName"
+    ]
+  },
+  {
+    "ordinal": 72,
+    "resources": [
+      "sharedassets0.assets#2966/fullName"
+    ]
+  },
+  {
+    "ordinal": 73,
+    "resources": [
+      "sharedassets1.assets#1934/fullName"
+    ]
+  },
+  {
+    "ordinal": 74,
+    "resources": [
+      "sharedassets1.assets#1898/fullName",
+      "sharedassets1.assets#1920/fullName"
+    ]
+  },
+  {
+    "ordinal": 75,
+    "resources": [
+      "sharedassets1.assets#1713/fullName"
+    ]
+  },
+  {
+    "ordinal": 76,
+    "resources": [
+      "sharedassets1.assets#1661/fullName"
+    ]
+  },
+  {
+    "ordinal": 77,
+    "resources": [
+      "level1#15132/coreDice/0/diceID"
+    ]
+  },
+  {
+    "ordinal": 78,
+    "resources": [
+      "sharedassets0.assets#2930/m_Name"
+    ]
+  },
+  {
+    "ordinal": 79,
+    "resources": [
+      "sharedassets0.assets#2932/m_Name"
+    ]
+  },
+  {
+    "ordinal": 80,
+    "resources": [
+      "sharedassets1.assets#1585/fullName"
+    ]
+  },
+  {
+    "ordinal": 81,
+    "resources": [
+      "sharedassets1.assets#1718/fullName"
+    ]
+  },
+  {
+    "ordinal": 82,
+    "resources": [
+      "level1#15767/coreDice/0/diceID"
+    ]
+  },
+  {
+    "ordinal": 83,
+    "resources": [
+      "level1#15774/coreDice/0/diceID"
+    ]
+  },
+  {
+    "ordinal": 84,
+    "resources": [
+      "level1#15781/coreDice/0/diceID",
+      "level1#15851/coreDice/0/diceID"
+    ]
+  },
+  {
+    "ordinal": 85,
+    "resources": [
+      "level1#15771/coreDice/0/diceID"
+    ]
+  },
+  {
+    "ordinal": 86,
+    "resources": [
+      "level1#15761/coreDice/0/diceID"
+    ]
+  },
+  {
+    "ordinal": 87,
+    "resources": [
+      "sharedassets1.assets#1863/m_Name"
+    ]
+  },
+  {
+    "ordinal": 88,
+    "resources": [
+      "level1#14800/coreDice/0/diceID"
+    ]
+  },
+  {
+    "ordinal": 89,
+    "resources": [
+      "sharedassets0.assets#2967/fullName"
+    ]
+  },
+  {
+    "ordinal": 90,
+    "resources": [
+      "sharedassets1.assets#1861/fullName"
+    ]
+  },
+  {
+    "ordinal": 91,
+    "resources": [
+      "sharedassets1.assets#1583/fullName"
+    ]
+  },
+  {
+    "ordinal": 92,
+    "resources": [
+      "sharedassets1.assets#1825/m_Name"
+    ]
+  },
+  {
+    "ordinal": 93,
+    "resources": [
+      "sharedassets1.assets#1865/m_Name"
+    ]
+  },
+  {
+    "ordinal": 94,
+    "resources": [
+      "sharedassets1.assets#1827/m_Name"
+    ]
+  },
+  {
+    "ordinal": 95,
+    "resources": [
+      "sharedassets1.assets#1915/fullName"
+    ]
+  },
+  {
+    "ordinal": 96,
+    "resources": [
+      "sharedassets1.assets#1904/fullName"
+    ]
+  },
+  {
+    "ordinal": 97,
+    "resources": [
+      "sharedassets1.assets#1829/m_Name"
+    ]
+  },
+  {
+    "ordinal": 98,
+    "resources": [
+      "sharedassets1.assets#1163/sideName"
+    ]
+  },
+  {
+    "ordinal": 99,
+    "resources": [
+      "sharedassets1.assets#1935/fullName"
+    ]
+  },
+  {
+    "ordinal": 100,
+    "resources": [
+      "sharedassets1.assets#1936/fullName"
+    ]
+  },
+  {
+    "ordinal": 101,
+    "resources": [
+      "level1#14724/coreDice/0/diceID"
+    ]
+  },
+  {
+    "ordinal": 102,
+    "resources": [
+      "sharedassets1.assets#1831/m_Name"
+    ]
+  },
+  {
+    "ordinal": 103,
+    "resources": [
+      "sharedassets1.assets#1937/fullName"
+    ]
+  },
+  {
+    "ordinal": 104,
+    "resources": [
+      "sharedassets1.assets#1592/fullName"
+    ]
+  },
+  {
+    "ordinal": 105,
+    "resources": [
+      "level1#15593/coreDice/0/diceID"
+    ]
+  },
+  {
+    "ordinal": 106,
+    "resources": [
+      "sharedassets1.assets#1938/fullName"
+    ]
+  },
+  {
+    "ordinal": 107,
+    "resources": [
+      "sharedassets1.assets#1167/sideName"
+    ]
+  },
+  {
+    "ordinal": 108,
+    "resources": [
+      "sharedassets1.assets#1166/sideName"
+    ]
+  },
+  {
+    "ordinal": 109,
+    "resources": [
+      "sharedassets0.assets#2968/fullName"
+    ]
+  },
+  {
+    "ordinal": 110,
+    "resources": [
+      "sharedassets1.assets#1905/fullName"
+    ]
+  },
+  {
+    "ordinal": 111,
+    "resources": [
+      "sharedassets1.assets#1959/fullName"
+    ]
+  },
+  {
+    "ordinal": 112,
+    "resources": [
+      "sharedassets1.assets#1939/fullName"
+    ]
+  },
+  {
+    "ordinal": 113,
+    "resources": [
+      "sharedassets0.assets#2911/fullName"
+    ]
+  },
+  {
+    "ordinal": 114,
+    "resources": [
+      "sharedassets1.assets#1867/m_Name"
+    ]
+  },
+  {
+    "ordinal": 115,
+    "resources": [
+      "level1#14288/coreDice/0/diceID",
+      "level1#14764/coreDice/0/diceID",
+      "level1#14779/coreDice/0/diceID",
+      "level1#14863/coreDice/0/diceID",
+      "level1#15730/coreDice/0/diceID"
+    ]
+  },
+  {
+    "ordinal": 116,
+    "resources": [
+      "sharedassets1.assets#1152/sideName"
+    ]
+  },
+  {
+    "ordinal": 117,
+    "resources": [
+      "sharedassets1.assets#1153/sideName"
+    ]
+  },
+  {
+    "ordinal": 118,
+    "resources": [
+      "sharedassets0.assets#2745/sideName"
+    ]
+  },
+  {
+    "ordinal": 119,
+    "resources": [
+      "sharedassets0.assets#2746/sideName"
+    ]
+  },
+  {
+    "ordinal": 120,
+    "resources": [
+      "sharedassets1.assets#1149/sideName"
+    ]
+  },
+  {
+    "ordinal": 121,
+    "resources": [
+      "sharedassets1.assets#1150/sideName"
+    ]
+  },
+  {
+    "ordinal": 122,
+    "resources": [
+      "sharedassets1.assets#1151/sideName"
+    ]
+  },
+  {
+    "ordinal": 123,
+    "resources": [
+      "sharedassets1.assets#1900/fullName"
+    ]
+  },
+  {
+    "ordinal": 124,
+    "resources": [
+      "sharedassets1.assets#1940/fullName"
+    ]
+  },
+  {
+    "ordinal": 125,
+    "resources": [
+      "sharedassets1.assets#1906/fullName"
+    ]
+  },
+  {
+    "ordinal": 126,
+    "resources": [
+      "sharedassets1.assets#1731/fullName"
+    ]
+  },
+  {
+    "ordinal": 127,
+    "resources": [
+      "sharedassets1.assets#1732/fullName"
+    ]
+  },
+  {
+    "ordinal": 128,
+    "resources": [
+      "level1#14874/coreDice/0/diceID"
+    ]
+  },
+  {
+    "ordinal": 129,
+    "resources": [
+      "sharedassets1.assets#1941/fullName"
+    ]
+  },
+  {
+    "ordinal": 130,
+    "resources": [
+      "sharedassets1.assets#1618/fullName"
+    ]
+  },
+  {
+    "ordinal": 131,
+    "resources": [
+      "sharedassets1.assets#1833/m_Name"
+    ]
+  },
+  {
+    "ordinal": 132,
+    "resources": [
+      "sharedassets0.assets#2969/fullName"
+    ]
+  },
+  {
+    "ordinal": 133,
+    "resources": [
+      "sharedassets1.assets#1942/fullName"
+    ]
+  },
+  {
+    "ordinal": 134,
+    "resources": [
+      "sharedassets1.assets#1944/fullName"
+    ]
+  },
+  {
+    "ordinal": 135,
+    "resources": [
+      "sharedassets1.assets#1908/fullName"
+    ]
+  },
+  {
+    "ordinal": 136,
+    "resources": [
+      "level3#1468/coreDiceData/diceID",
+      "level3#1485/coreDiceData/diceID",
+      "level3#1519/coreDiceData/diceID",
+      "level3#1554/coreDiceData/diceID",
+      "level3#1567/coreDiceData/diceID",
+      "level3#1592/coreDiceData/diceID",
+      "level7#1458/coreDiceData/diceID",
+      "level7#1475/coreDiceData/diceID",
+      "level7#1519/coreDiceData/diceID",
+      "level7#1557/coreDiceData/diceID",
+      "level7#1565/coreDiceData/diceID",
+      "level7#1589/coreDiceData/diceID",
+      "sharedassets1.assets#1475/fullName",
+      "sharedassets1.assets#1493/fullName",
+      "sharedassets1.assets#1907/fullName"
+    ]
+  },
+  {
+    "ordinal": 137,
+    "resources": [
+      "sharedassets1.assets#1835/m_Name"
+    ]
+  },
+  {
+    "ordinal": 138,
+    "resources": [
+      "sharedassets0.assets#2900/fullName"
+    ]
+  },
+  {
+    "ordinal": 139,
+    "resources": [
+      "sharedassets0.assets#2883/fullName"
+    ]
+  },
+  {
+    "ordinal": 140,
+    "resources": [
+      "level1#15377/coreDice/0/diceID"
+    ]
+  },
+  {
+    "ordinal": 141,
+    "resources": [
+      "sharedassets1.assets#1717/fullName"
+    ]
+  },
+  {
+    "ordinal": 142,
+    "resources": [
+      "sharedassets1.assets#1714/fullName"
+    ]
+  },
+  {
+    "ordinal": 143,
+    "resources": [
+      "sharedassets1.assets#1673/fullName"
+    ]
+  },
+  {
+    "ordinal": 144,
+    "resources": [
+      "sharedassets1.assets#1891/fullName"
+    ]
+  },
+  {
+    "ordinal": 145,
+    "resources": [
+      "sharedassets1.assets#1495/fullName"
+    ]
+  },
+  {
+    "ordinal": 146,
+    "resources": [
+      "level1#15485/coreDice/0/diceID"
+    ]
+  },
+  {
+    "ordinal": 147,
+    "resources": [
+      "level1#15099/coreDice/0/diceID"
+    ]
+  },
+  {
+    "ordinal": 148,
+    "resources": [
+      "level1#15624/coreDice/0/diceID"
+    ]
+  },
+  {
+    "ordinal": 149,
+    "resources": [
+      "sharedassets1.assets#1945/fullName"
+    ]
+  },
+  {
+    "ordinal": 150,
+    "resources": [
+      "level1#14449/coreDice/0/diceID"
+    ]
+  },
+  {
+    "ordinal": 151,
+    "resources": [
+      "sharedassets0.assets#2747/sideName"
+    ]
+  },
+  {
+    "ordinal": 152,
+    "resources": [
+      "sharedassets0.assets#2748/sideName",
+      "sharedassets1.assets#1154/sideName"
+    ]
+  },
+  {
+    "ordinal": 153,
+    "resources": [
+      "sharedassets1.assets#1587/fullName"
+    ]
+  },
+  {
+    "ordinal": 154,
+    "resources": [
+      "sharedassets1.assets#1921/fullName"
+    ]
+  },
+  {
+    "ordinal": 155,
+    "resources": [
+      "level1#15300/coreDice/0/diceID"
+    ]
+  },
+  {
+    "ordinal": 156,
+    "resources": [
+      "sharedassets1.assets#1946/fullName"
+    ]
+  },
+  {
+    "ordinal": 157,
+    "resources": [
+      "sharedassets0.assets#2942/m_Name"
+    ]
+  },
+  {
+    "ordinal": 158,
+    "resources": [
+      "sharedassets0.assets#2944/m_Name"
+    ]
+  },
+  {
+    "ordinal": 159,
+    "resources": [
+      "sharedassets0.assets#2946/m_Name"
+    ]
+  },
+  {
+    "ordinal": 160,
+    "resources": [
+      "sharedassets1.assets#1909/fullName"
+    ]
+  },
+  {
+    "ordinal": 161,
+    "resources": [
+      "sharedassets1.assets#1871/m_Name"
+    ]
+  },
+  {
+    "ordinal": 162,
+    "resources": [
+      "sharedassets1.assets#1389/fullName"
+    ]
+  },
+  {
+    "ordinal": 163,
+    "resources": [
+      "sharedassets1.assets#1155/sideName",
+      "sharedassets1.assets#1156/sideName"
+    ]
+  },
+  {
+    "ordinal": 164,
+    "resources": [
+      "sharedassets0.assets#2753/sideName"
+    ]
+  },
+  {
+    "ordinal": 165,
+    "resources": [
+      "sharedassets0.assets#2754/sideName"
+    ]
+  },
+  {
+    "ordinal": 166,
+    "resources": [
+      "sharedassets0.assets#2755/sideName"
+    ]
+  },
+  {
+    "ordinal": 167,
+    "resources": [
+      "sharedassets0.assets#2756/sideName"
+    ]
+  },
+  {
+    "ordinal": 168,
+    "resources": [
+      "sharedassets0.assets#2908/fullName"
+    ]
+  },
+  {
+    "ordinal": 169,
+    "resources": [
+      "sharedassets1.assets#1574/fullName"
+    ]
+  },
+  {
+    "ordinal": 170,
+    "resources": [
+      "sharedassets1.assets#1575/fullName"
+    ]
+  },
+  {
+    "ordinal": 171,
+    "resources": [
+      "sharedassets1.assets#1577/fullName"
+    ]
+  },
+  {
+    "ordinal": 172,
+    "resources": [
+      "sharedassets1.assets#1572/m_Name"
+    ]
+  },
+  {
+    "ordinal": 173,
+    "resources": [
+      "sharedassets1.assets#1873/m_Name"
+    ]
+  },
+  {
+    "ordinal": 174,
+    "resources": [
+      "sharedassets1.assets#1947/fullName"
+    ]
+  },
+  {
+    "ordinal": 175,
+    "resources": [
+      "level0#28815/coreDice/0/diceID",
+      "level1#14549/coreDice/0/diceID"
+    ]
+  },
+  {
+    "source": "Music",
+    "resources": [
+      "sharedassets0.assets#2982/m_Name"
+    ],
+    "approved_ordinal": 603,
+    "target": "音乐"
+  },
+  {
+    "ordinal": 176,
+    "resources": [
+      "sharedassets1.assets#1916/fullName"
+    ]
+  },
+  {
+    "ordinal": 177,
+    "resources": [
+      "sharedassets1.assets#1355/fullName"
+    ]
+  },
+  {
+    "ordinal": 178,
+    "resources": [
+      "sharedassets0.assets#2751/sideName"
+    ]
+  },
+  {
+    "ordinal": 179,
+    "resources": [
+      "sharedassets0.assets#2752/sideName"
+    ]
+  },
+  {
+    "ordinal": 180,
+    "resources": [
+      "sharedassets0.assets#2749/sideName"
+    ]
+  },
+  {
+    "ordinal": 181,
+    "resources": [
+      "sharedassets0.assets#2750/sideName"
+    ]
+  },
+  {
+    "ordinal": 182,
+    "resources": [
+      "sharedassets1.assets#1157/sideName"
+    ]
+  },
+  {
+    "ordinal": 183,
+    "resources": [
+      "sharedassets1.assets#1892/m_Name"
+    ]
+  },
+  {
+    "ordinal": 184,
+    "resources": [
+      "sharedassets0.assets#2962/m_Name"
+    ]
+  },
+  {
+    "ordinal": 185,
+    "resources": [
+      "sharedassets1.assets#1735/fullName"
+    ]
+  },
+  {
+    "source": "Observation",
+    "resources": [
+      "sharedassets0.assets#2983/m_Name"
+    ],
+    "approved_ordinal": 609,
+    "target": "观察"
+  },
+  {
+    "ordinal": 186,
+    "resources": [
+      "sharedassets1.assets#1943/fullName"
+    ]
+  },
+  {
+    "ordinal": 187,
+    "resources": [
+      "sharedassets1.assets#1837/m_Name"
+    ]
+  },
+  {
+    "ordinal": 188,
+    "resources": [
+      "sharedassets1.assets#1168/sideName"
+    ]
+  },
+  {
+    "ordinal": 189,
+    "resources": [
+      "sharedassets1.assets#1839/m_Name"
+    ]
+  },
+  {
+    "ordinal": 190,
+    "resources": [
+      "sharedassets1.assets#1948/fullName"
+    ]
+  },
+  {
+    "ordinal": 191,
+    "resources": [
+      "sharedassets1.assets#1655/fullName"
+    ]
+  },
+  {
+    "ordinal": 192,
+    "resources": [
+      "sharedassets0.assets#2961/fullName"
+    ]
+  },
+  {
+    "ordinal": 193,
+    "resources": [
+      "sharedassets1.assets#1841/m_Name"
+    ]
+  },
+  {
+    "ordinal": 194,
+    "resources": [
+      "sharedassets1.assets#1653/fullName"
+    ]
+  },
+  {
+    "ordinal": 195,
+    "resources": [
+      "sharedassets1.assets#1843/m_Name"
+    ]
+  },
+  {
+    "ordinal": 196,
+    "resources": [
+      "sharedassets1.assets#1949/fullName"
+    ]
+  },
+  {
+    "ordinal": 197,
+    "resources": [
+      "sharedassets1.assets#1165/sideName"
+    ]
+  },
+  {
+    "source": "Physique",
+    "resources": [
+      "sharedassets0.assets#2984/m_Name"
+    ],
+    "approved_ordinal": 608,
+    "target": "体格"
+  },
+  {
+    "ordinal": 198,
+    "resources": [
+      "sharedassets0.assets#2757/sideName"
+    ]
+  },
+  {
+    "ordinal": 199,
+    "resources": [
+      "sharedassets0.assets#2758/sideName"
+    ]
+  },
+  {
+    "ordinal": 200,
+    "resources": [
+      "sharedassets0.assets#2759/sideName"
+    ]
+  },
+  {
+    "ordinal": 201,
+    "resources": [
+      "sharedassets1.assets#1158/sideName"
+    ]
+  },
+  {
+    "ordinal": 202,
+    "resources": [
+      "sharedassets1.assets#1744/fullName"
+    ]
+  },
+  {
+    "ordinal": 203,
+    "resources": [
+      "sharedassets1.assets#1922/fullName"
+    ]
+  },
+  {
+    "ordinal": 204,
+    "resources": [
+      "sharedassets1.assets#1950/fullName"
+    ]
+  },
+  {
+    "source": "Punch the laser with your fists.",
+    "resources": [
+      "level3#1499/coreDiceData/diceID",
+      "level3#1534/coreDiceData/diceID",
+      "level3#1538/coreDiceData/diceID",
+      "level7#1494/coreDiceData/diceID",
+      "level7#1533/coreDiceData/diceID",
+      "level7#1537/coreDiceData/diceID"
+    ],
+    "approved_ordinal": 3111,
+    "target": "用拳头揍激光。"
+  },
+  {
+    "ordinal": 205,
+    "resources": [
+      "sharedassets1.assets#1754/fullName"
+    ]
+  },
+  {
+    "ordinal": 206,
+    "resources": [
+      "level1#14821/coreDice/0/diceID",
+      "level1#15207/coreDice/0/diceID"
+    ]
+  },
+  {
+    "ordinal": 207,
+    "resources": [
+      "sharedassets1.assets#1875/m_Name"
+    ]
+  },
+  {
+    "ordinal": 208,
+    "resources": [
+      "sharedassets1.assets#1911/fullName"
+    ]
+  },
+  {
+    "ordinal": 209,
+    "resources": [
+      "sharedassets1.assets#1877/m_Name"
+    ]
+  },
+  {
+    "ordinal": 210,
+    "resources": [
+      "sharedassets0.assets#2964/fullName"
+    ]
+  },
+  {
+    "ordinal": 211,
+    "resources": [
+      "sharedassets1.assets#1879/m_Name"
+    ]
+  },
+  {
+    "ordinal": 212,
+    "resources": [
+      "sharedassets1.assets#1951/fullName"
+    ]
+  },
+  {
+    "ordinal": 213,
+    "resources": [
+      "sharedassets1.assets#1709/fullName"
+    ]
+  },
+  {
+    "ordinal": 214,
+    "resources": [
+      "sharedassets1.assets#1952/fullName"
+    ]
+  },
+  {
+    "ordinal": 215,
+    "resources": [
+      "sharedassets1.assets#1762/fullName"
+    ]
+  },
+  {
+    "ordinal": 216,
+    "resources": [
+      "sharedassets1.assets#1845/m_Name"
+    ]
+  },
+  {
+    "ordinal": 217,
+    "resources": [
+      "level1#15530/coreDice/0/diceID"
+    ]
+  },
+  {
+    "ordinal": 218,
+    "resources": [
+      "sharedassets1.assets#1893/fullName"
+    ]
+  },
+  {
+    "ordinal": 219,
+    "resources": [
+      "sharedassets1.assets#1881/m_Name"
+    ]
+  },
+  {
+    "ordinal": 220,
+    "resources": [
+      "sharedassets1.assets#1953/fullName"
+    ]
+  },
+  {
+    "ordinal": 221,
+    "resources": [
+      "sharedassets1.assets#1954/fullName"
+    ]
+  },
+  {
+    "ordinal": 222,
+    "resources": [
+      "sharedassets1.assets#1955/fullName"
+    ]
+  },
+  {
+    "ordinal": 223,
+    "resources": [
+      "sharedassets1.assets#1770/fullName"
+    ]
+  },
+  {
+    "ordinal": 224,
+    "resources": [
+      "sharedassets1.assets#1847/m_Name"
+    ]
+  },
+  {
+    "ordinal": 225,
+    "resources": [
+      "sharedassets1.assets#1957/fullName"
+    ]
+  },
+  {
+    "ordinal": 226,
+    "resources": [
+      "sharedassets1.assets#1849/m_Name"
+    ]
+  },
+  {
+    "ordinal": 227,
+    "resources": [
+      "sharedassets1.assets#1958/fullName"
+    ]
+  },
+  {
+    "ordinal": 228,
+    "resources": [
+      "sharedassets1.assets#1929/fullName"
+    ]
+  },
+  {
+    "ordinal": 229,
+    "resources": [
+      "sharedassets1.assets#1606/fullName"
+    ]
+  },
+  {
+    "ordinal": 230,
+    "resources": [
+      "sharedassets1.assets#1883/m_Name"
+    ]
+  },
+  {
+    "ordinal": 231,
+    "resources": [
+      "sharedassets1.assets#1171/sideName"
+    ]
+  },
+  {
+    "ordinal": 232,
+    "resources": [
+      "sharedassets1.assets#1912/fullName"
+    ]
+  },
+  {
+    "ordinal": 233,
+    "resources": [
+      "sharedassets1.assets#1885/m_Name"
+    ]
+  },
+  {
+    "ordinal": 234,
+    "resources": [
+      "sharedassets1.assets#1169/sideName"
+    ]
+  },
+  {
+    "ordinal": 235,
+    "resources": [
+      "sharedassets1.assets#1960/fullName"
+    ]
+  },
+  {
+    "ordinal": 236,
+    "resources": [
+      "sharedassets1.assets#1961/fullName"
+    ]
+  },
+  {
+    "ordinal": 237,
+    "resources": [
+      "level1#15328/coreDice/0/diceID"
+    ]
+  },
+  {
+    "ordinal": 238,
+    "resources": [
+      "level0#28956/coreDice/0/diceID",
+      "level1#15045/coreDice/0/diceID"
+    ]
+  },
+  {
+    "ordinal": 239,
+    "resources": [
+      "sharedassets1.assets#1391/fullName"
+    ]
+  },
+  {
+    "ordinal": 240,
+    "resources": [
+      "level0#28906/coreDice/0/diceID"
+    ]
+  },
+  {
+    "ordinal": 241,
+    "resources": [
+      "level1#15422/coreDice/0/diceID"
+    ]
+  },
+  {
+    "ordinal": 242,
+    "resources": [
+      "level1#15682/coreDice/2/diceID"
+    ]
+  },
+  {
+    "ordinal": 243,
+    "resources": [
+      "level1#15682/coreDice/0/diceID"
+    ]
+  },
+  {
+    "ordinal": 244,
+    "resources": [
+      "level1#15682/coreDice/1/diceID"
+    ]
+  },
+  {
+    "ordinal": 245,
+    "resources": [
+      "sharedassets1.assets#1662/fullName"
+    ]
+  },
+  {
+    "ordinal": 246,
+    "resources": [
+      "sharedassets0.assets#2970/fullName"
+    ]
+  },
+  {
+    "ordinal": 247,
+    "resources": [
+      "sharedassets0.assets#2971/fullName"
+    ]
+  },
+  {
+    "ordinal": 248,
+    "resources": [
+      "sharedassets0.assets#2972/fullName"
+    ]
+  },
+  {
+    "ordinal": 249,
+    "resources": [
+      "sharedassets1.assets#1623/fullName",
+      "sharedassets1.assets#1624/fullName"
+    ]
+  },
+  {
+    "ordinal": 250,
+    "resources": [
+      "sharedassets1.assets#1531/fullName",
+      "sharedassets1.assets#1533/fullName"
+    ]
+  },
+  {
+    "ordinal": 251,
+    "resources": [
+      "sharedassets1.assets#1630/m_Name"
+    ]
+  },
+  {
+    "ordinal": 252,
+    "resources": [
+      "sharedassets1.assets#1660/fullName"
+    ]
+  },
+  {
+    "ordinal": 253,
+    "resources": [
+      "sharedassets1.assets#1172/sideName"
+    ]
+  },
+  {
+    "ordinal": 254,
+    "resources": [
+      "sharedassets0.assets#2973/fullName"
+    ]
+  },
+  {
+    "source": "Unamused",
+    "resources": [
+      "sharedassets1.assets#1913/fullName"
+    ],
+    "approved_ordinal": 432,
+    "target": "不悦"
+  },
+  {
+    "ordinal": 255,
+    "resources": [
+      "sharedassets1.assets#1743/fullName"
+    ]
+  },
+  {
+    "ordinal": 256,
+    "resources": [
+      "sharedassets0.assets#2881/fullName"
+    ]
+  },
+  {
+    "ordinal": 257,
+    "resources": [
+      "sharedassets1.assets#1887/m_Name"
+    ]
+  },
+  {
+    "ordinal": 258,
+    "resources": [
+      "sharedassets1.assets#1914/fullName"
+    ]
+  },
+  {
+    "ordinal": 259,
+    "resources": [
+      "sharedassets1.assets#1564/fullName"
+    ]
+  },
+  {
+    "ordinal": 260,
+    "resources": [
+      "sharedassets1.assets#1472/fullName"
+    ]
+  },
+  {
+    "ordinal": 261,
+    "resources": [
+      "sharedassets1.assets#1663/fullName"
+    ]
+  },
+  {
+    "ordinal": 262,
+    "resources": [
+      "sharedassets1.assets#1851/m_Name"
+    ]
+  },
+  {
+    "ordinal": 263,
+    "resources": [
+      "sharedassets0.assets#2974/fullName"
+    ]
+  },
+  {
+    "ordinal": 264,
+    "resources": [
+      "level1#14260/coreDice/0/diceID"
+    ]
+  },
+  {
+    "ordinal": 265,
+    "resources": [
+      "sharedassets1.assets#1388/fullName"
+    ]
+  },
+  {
+    "ordinal": 266,
+    "resources": [
+      "sharedassets1.assets#1853/m_Name"
+    ]
+  },
+  {
+    "ordinal": 267,
+    "resources": [
+      "sharedassets1.assets#1726/fullName"
+    ]
+  },
+  {
+    "ordinal": 268,
+    "resources": [
+      "sharedassets1.assets#1894/fullName"
+    ]
+  },
+  {
+    "ordinal": 269,
+    "resources": [
+      "sharedassets1.assets#1924/fullName"
+    ]
+  },
+  {
+    "ordinal": 270,
+    "resources": [
+      "sharedassets1.assets#1889/m_Name"
+    ]
+  },
+  {
+    "source": "Wisdom",
+    "resources": [
+      "sharedassets0.assets#2985/m_Name"
+    ],
+    "approved_ordinal": 607,
+    "target": "智慧"
+  },
+  {
+    "source": "Wit",
+    "resources": [
+      "sharedassets0.assets#2986/m_Name"
+    ],
+    "approved_ordinal": 605,
+    "target": "机智"
+  },
+  {
+    "ordinal": 271,
+    "resources": [
+      "sharedassets1.assets#1855/m_Name"
+    ]
+  },
+  {
+    "ordinal": 272,
+    "resources": [
+      "sharedassets1.assets#1578/m_Name"
+    ]
+  },
+  {
+    "ordinal": 273,
+    "resources": [
+      "sharedassets1.assets#1962/fullName"
+    ]
+  }
+]

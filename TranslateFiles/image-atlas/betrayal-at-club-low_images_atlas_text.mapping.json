@@ -1,0 +1,2323 @@
+{
+  "schema": 2,
+  "csv_sha256": "76b141186f0cdfadd8e3fabe51cc9ad9f3b0c31d092a6ab66c4fbe8deacd6e59",
+  "records": 44,
+  "regions": [
+    {
+      "csv_row": 1,
+      "image_id": "6253db983c3465c2070084d2b5b4a7685ee58db8c85a0e9dfc65ba61b9c46192",
+      "region_id": "confirmed-6253db983c3465c2-2",
+      "box": [
+        585.871,
+        3407.872,
+        864.467,
+        3465.216
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_1059.png",
+          "file_sha256": "e9dbace041964012103a0c39842752bdc3cd2b56575fcca810e4c872457dfb91",
+          "image_id": "6253db983c3465c2070084d2b5b4a7685ee58db8c85a0e9dfc65ba61b9c46192",
+          "width": 4097,
+          "height": 4096,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 1059,
+            "name": "kz_freight_and_hazard_decals_4k sprite"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "仅转写被 22 处 SpriteRenderer 引用覆盖的安全标牌；条码、编号、危险类别代号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\27.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "6253db983c3465c2070084d2b5b4a7685ee58db8c85a0e9dfc65ba61b9c46192",
+      "region_id": "confirmed-6253db983c3465c2-3",
+      "box": [
+        1614.218,
+        3633.152,
+        1774.001,
+        3665.92
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_1059.png",
+          "file_sha256": "e9dbace041964012103a0c39842752bdc3cd2b56575fcca810e4c872457dfb91",
+          "image_id": "6253db983c3465c2070084d2b5b4a7685ee58db8c85a0e9dfc65ba61b9c46192",
+          "width": 4097,
+          "height": 4096,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 1059,
+            "name": "kz_freight_and_hazard_decals_4k sprite"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "仅转写被 22 处 SpriteRenderer 引用覆盖的安全标牌；条码、编号、危险类别代号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\27.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 3,
+      "image_id": "6253db983c3465c2070084d2b5b4a7685ee58db8c85a0e9dfc65ba61b9c46192",
+      "region_id": "confirmed-6253db983c3465c2-4",
+      "box": [
+        2552.431,
+        3776.512,
+        3023.586,
+        3887.104
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_1059.png",
+          "file_sha256": "e9dbace041964012103a0c39842752bdc3cd2b56575fcca810e4c872457dfb91",
+          "image_id": "6253db983c3465c2070084d2b5b4a7685ee58db8c85a0e9dfc65ba61b9c46192",
+          "width": 4097,
+          "height": 4096,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 1059,
+            "name": "kz_freight_and_hazard_decals_4k sprite"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "仅转写被 22 处 SpriteRenderer 引用覆盖的安全标牌；条码、编号、危险类别代号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\27.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 4,
+      "image_id": "6253db983c3465c2070084d2b5b4a7685ee58db8c85a0e9dfc65ba61b9c46192",
+      "region_id": "confirmed-6253db983c3465c2-5",
+      "box": [
+        2519.655,
+        3903.488,
+        3039.974,
+        3981.312
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_1059.png",
+          "file_sha256": "e9dbace041964012103a0c39842752bdc3cd2b56575fcca810e4c872457dfb91",
+          "image_id": "6253db983c3465c2070084d2b5b4a7685ee58db8c85a0e9dfc65ba61b9c46192",
+          "width": 4097,
+          "height": 4096,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 1059,
+            "name": "kz_freight_and_hazard_decals_4k sprite"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "仅转写被 22 处 SpriteRenderer 引用覆盖的安全标牌；条码、编号、危险类别代号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\27.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 5,
+      "image_id": "6253db983c3465c2070084d2b5b4a7685ee58db8c85a0e9dfc65ba61b9c46192",
+      "region_id": "confirmed-6253db983c3465c2-6",
+      "box": [
+        3797.919,
+        3465.216,
+        3945.411,
+        3579.904
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_1059.png",
+          "file_sha256": "e9dbace041964012103a0c39842752bdc3cd2b56575fcca810e4c872457dfb91",
+          "image_id": "6253db983c3465c2070084d2b5b4a7685ee58db8c85a0e9dfc65ba61b9c46192",
+          "width": 4097,
+          "height": 4096,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 1059,
+            "name": "kz_freight_and_hazard_decals_4k sprite"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "仅转写被 22 处 SpriteRenderer 引用覆盖的安全标牌；条码、编号、危险类别代号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\27.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 6,
+      "image_id": "6253db983c3465c2070084d2b5b4a7685ee58db8c85a0e9dfc65ba61b9c46192",
+      "region_id": "confirmed-6253db983c3465c2-7",
+      "box": [
+        139.298,
+        3899.392,
+        393.312,
+        3936.256
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_1059.png",
+          "file_sha256": "e9dbace041964012103a0c39842752bdc3cd2b56575fcca810e4c872457dfb91",
+          "image_id": "6253db983c3465c2070084d2b5b4a7685ee58db8c85a0e9dfc65ba61b9c46192",
+          "width": 4097,
+          "height": 4096,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 1059,
+            "name": "kz_freight_and_hazard_decals_4k sprite"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "仅转写被 22 处 SpriteRenderer 引用覆盖的安全标牌；条码、编号、危险类别代号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\27.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 7,
+      "image_id": "6253db983c3465c2070084d2b5b4a7685ee58db8c85a0e9dfc65ba61b9c46192",
+      "region_id": "confirmed-6253db983c3465c2-8",
+      "box": [
+        102.425,
+        671.744,
+        381.021,
+        765.952
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_1059.png",
+          "file_sha256": "e9dbace041964012103a0c39842752bdc3cd2b56575fcca810e4c872457dfb91",
+          "image_id": "6253db983c3465c2070084d2b5b4a7685ee58db8c85a0e9dfc65ba61b9c46192",
+          "width": 4097,
+          "height": 4096,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 1059,
+            "name": "kz_freight_and_hazard_decals_4k sprite"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "仅转写被 22 处 SpriteRenderer 引用覆盖的安全标牌；条码、编号、危险类别代号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\27.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 8,
+      "image_id": "6253db983c3465c2070084d2b5b4a7685ee58db8c85a0e9dfc65ba61b9c46192",
+      "region_id": "confirmed-6253db983c3465c2-9",
+      "box": [
+        3408.704,
+        770.048,
+        3638.136,
+        892.928
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_1059.png",
+          "file_sha256": "e9dbace041964012103a0c39842752bdc3cd2b56575fcca810e4c872457dfb91",
+          "image_id": "6253db983c3465c2070084d2b5b4a7685ee58db8c85a0e9dfc65ba61b9c46192",
+          "width": 4097,
+          "height": 4096,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 1059,
+            "name": "kz_freight_and_hazard_decals_4k sprite"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "仅转写被 22 处 SpriteRenderer 引用覆盖的安全标牌；条码、编号、危险类别代号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\27.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 9,
+      "image_id": "4b63a005367e3e2b705f1fc74d66853adc0c3fe187af823d8da2da958f638e49",
+      "region_id": "confirmed-4b63a005367e3e2b-0",
+      "box": [
+        256.0,
+        21.504,
+        755.712,
+        48.128
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_656.png",
+          "file_sha256": "c828984ec2af427ec06c5fce85f6d2083ebdbe621a020f2a66ac1f323b8821a9",
+          "image_id": "4b63a005367e3e2b705f1fc74d66853adc0c3fe187af823d8da2da958f638e49",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 656,
+            "name": "one dollar bill r1"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "场景狗肖像一美元道具的文字。票面编辑和失真区域照原始证据记录，防伪图案、签名及序号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\23.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 10,
+      "image_id": "4b63a005367e3e2b705f1fc74d66853adc0c3fe187af823d8da2da958f638e49",
+      "region_id": "confirmed-4b63a005367e3e2b-1",
+      "box": [
+        197.632,
+        118.784,
+        393.216,
+        150.528
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_656.png",
+          "file_sha256": "c828984ec2af427ec06c5fce85f6d2083ebdbe621a020f2a66ac1f323b8821a9",
+          "image_id": "4b63a005367e3e2b705f1fc74d66853adc0c3fe187af823d8da2da958f638e49",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 656,
+            "name": "one dollar bill r1"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "场景狗肖像一美元道具的文字。票面编辑和失真区域照原始证据记录，防伪图案、签名及序号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\23.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 11,
+      "image_id": "4b63a005367e3e2b705f1fc74d66853adc0c3fe187af823d8da2da958f638e49",
+      "region_id": "confirmed-4b63a005367e3e2b-2",
+      "box": [
+        324.608,
+        442.368,
+        695.296,
+        476.16
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_656.png",
+          "file_sha256": "c828984ec2af427ec06c5fce85f6d2083ebdbe621a020f2a66ac1f323b8821a9",
+          "image_id": "4b63a005367e3e2b705f1fc74d66853adc0c3fe187af823d8da2da958f638e49",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 656,
+            "name": "one dollar bill r1"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "场景狗肖像一美元道具的文字。票面编辑和失真区域照原始证据记录，防伪图案、签名及序号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\23.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 11,
+      "image_id": "4b63a005367e3e2b705f1fc74d66853adc0c3fe187af823d8da2da958f638e49",
+      "region_id": "confirmed-4b63a005367e3e2b-5",
+      "box": [
+        212.992,
+        925.696,
+        809.984,
+        968.704
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_656.png",
+          "file_sha256": "c828984ec2af427ec06c5fce85f6d2083ebdbe621a020f2a66ac1f323b8821a9",
+          "image_id": "4b63a005367e3e2b705f1fc74d66853adc0c3fe187af823d8da2da958f638e49",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 656,
+            "name": "one dollar bill r1"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "场景狗肖像一美元道具的文字。票面编辑和失真区域照原始证据记录，防伪图案、签名及序号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\23.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 12,
+      "image_id": "4b63a005367e3e2b705f1fc74d66853adc0c3fe187af823d8da2da958f638e49",
+      "region_id": "confirmed-4b63a005367e3e2b-3",
+      "box": [
+        160.768,
+        557.056,
+        857.088,
+        594.944
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_656.png",
+          "file_sha256": "c828984ec2af427ec06c5fce85f6d2083ebdbe621a020f2a66ac1f323b8821a9",
+          "image_id": "4b63a005367e3e2b705f1fc74d66853adc0c3fe187af823d8da2da958f638e49",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 656,
+            "name": "one dollar bill r1"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "场景狗肖像一美元道具的文字。票面编辑和失真区域照原始证据记录，防伪图案、签名及序号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\23.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 13,
+      "image_id": "4b63a005367e3e2b705f1fc74d66853adc0c3fe187af823d8da2da958f638e49",
+      "region_id": "confirmed-4b63a005367e3e2b-4",
+      "box": [
+        342.016,
+        698.368,
+        671.744,
+        844.8
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_656.png",
+          "file_sha256": "c828984ec2af427ec06c5fce85f6d2083ebdbe621a020f2a66ac1f323b8821a9",
+          "image_id": "4b63a005367e3e2b705f1fc74d66853adc0c3fe187af823d8da2da958f638e49",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 656,
+            "name": "one dollar bill r1"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "场景狗肖像一美元道具的文字。票面编辑和失真区域照原始证据记录，防伪图案、签名及序号保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\23.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 14,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-0",
+      "box": [
+        884.736,
+        223.232,
+        1007.616,
+        264.192
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 14,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-1",
+      "box": [
+        1763.328,
+        460.8,
+        1888.256,
+        501.76
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 14,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-2",
+      "box": [
+        1763.328,
+        700.416,
+        1886.208,
+        741.376
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 14,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-3",
+      "box": [
+        1763.328,
+        944.128,
+        1888.256,
+        985.088
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 14,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-4",
+      "box": [
+        1804.288,
+        1656.832,
+        1929.216,
+        1697.792
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 15,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-5",
+      "box": [
+        702.464,
+        475.136,
+        790.528,
+        497.664
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 15,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-7",
+      "box": [
+        1085.44,
+        475.136,
+        1171.456,
+        497.664
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 15,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-9",
+      "box": [
+        1464.32,
+        475.136,
+        1552.384,
+        497.664
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 15,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-11",
+      "box": [
+        1619.968,
+        475.136,
+        1703.936,
+        497.664
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 15,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-13",
+      "box": [
+        1490.944,
+        1650.688,
+        1574.912,
+        1673.216
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 16,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-6",
+      "box": [
+        690.176,
+        448.512,
+        825.344,
+        466.944
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 16,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-8",
+      "box": [
+        1071.104,
+        448.512,
+        1206.272,
+        466.944
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 16,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-10",
+      "box": [
+        1449.984,
+        448.512,
+        1587.2,
+        466.944
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 16,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-12",
+      "box": [
+        1605.632,
+        448.512,
+        1740.8,
+        466.944
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 16,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-14",
+      "box": [
+        1476.608,
+        1622.016,
+        1611.776,
+        1640.448
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 17,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-15",
+      "box": [
+        6.144,
+        1089.536,
+        182.272,
+        1148.928
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 17,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-18",
+      "box": [
+        460.8,
+        1089.536,
+        634.88,
+        1148.928
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 17,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-21",
+      "box": [
+        882.688,
+        1314.816,
+        1058.816,
+        1374.208
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 17,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-24",
+      "box": [
+        915.456,
+        1759.232,
+        1089.536,
+        1818.624
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 17,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-27",
+      "box": [
+        1103.872,
+        1759.232,
+        1275.904,
+        1818.624
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 18,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-16",
+      "box": [
+        26.624,
+        1093.632,
+        57.344,
+        1118.208
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 18,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-19",
+      "box": [
+        481.28,
+        1093.632,
+        509.952,
+        1118.208
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 18,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-22",
+      "box": [
+        903.168,
+        1318.912,
+        931.84,
+        1343.488
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 18,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-25",
+      "box": [
+        935.936,
+        1763.328,
+        964.608,
+        1785.856
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 18,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-28",
+      "box": [
+        1124.352,
+        1763.328,
+        1153.024,
+        1785.856
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 19,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-17",
+      "box": [
+        43.008,
+        978.944,
+        81.92,
+        989.184
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 19,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-20",
+      "box": [
+        495.616,
+        978.944,
+        536.576,
+        989.184
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 19,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-23",
+      "box": [
+        917.504,
+        1204.224,
+        958.464,
+        1214.464
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 19,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-26",
+      "box": [
+        950.272,
+        1646.592,
+        989.184,
+        1658.88
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 19,
+      "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+      "region_id": "confirmed-161f9f45f4fb8225-29",
+      "box": [
+        1140.736,
+        1646.592,
+        1179.648,
+        1658.88
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_763.png",
+          "file_sha256": "65fb6432f69818712f96f222aba7b62b574df471f7ac271d7e4a5e2c19ae2e06",
+          "image_id": "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 763,
+            "name": "photos"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "在场景实际引用的照片图集中确认三个海报及其五份重复。逃生梯和酒驾海报由美国国会图书馆档案和原贴图对证。蓝色鹿海报只见图形和模糊字形。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\6.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 20,
+      "image_id": "1c9d8b0d5e71b0774ff3232a0c0b8c5b51dca4cd9ff0da81c839a9579993a811",
+      "region_id": "confirmed-1c9d8b0d5e71b077-0",
+      "box": [
+        231.424,
+        408.576,
+        427.008,
+        454.656
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_767.png",
+          "file_sha256": "9742bd55f78c7f549ecf5f821a2bcaab983f1117f13a8b538fbc3c544ea4a5bc",
+          "image_id": "1c9d8b0d5e71b0774ff3232a0c0b8c5b51dca4cd9ff0da81c839a9579993a811",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 767,
+            "name": "11306_shop01_AlbedoTransparency"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "用实际 Unity 网格 UV 和纵向翻转预览确认招牌朝向、文字及位置。菜单、账单及包装品牌部分小字未决。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\b115c10c513d12fb79a614043208663d36e53688ee1d4f3ceba52f68dc326bb9\\7.png",
+        "package_hash": "aad76383acee44b79cebbcf61fe784cbbca50c2525abba299769df959e62b5db"
+      }
+    },
+    {
+      "csv_row": 21,
+      "image_id": "1c9d8b0d5e71b0774ff3232a0c0b8c5b51dca4cd9ff0da81c839a9579993a811",
+      "region_id": "confirmed-1c9d8b0d5e71b077-1",
+      "box": [
+        379.904,
+        994.304,
+        451.584,
+        1009.664
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_767.png",
+          "file_sha256": "9742bd55f78c7f549ecf5f821a2bcaab983f1117f13a8b538fbc3c544ea4a5bc",
+          "image_id": "1c9d8b0d5e71b0774ff3232a0c0b8c5b51dca4cd9ff0da81c839a9579993a811",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 767,
+            "name": "11306_shop01_AlbedoTransparency"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "用实际 Unity 网格 UV 和纵向翻转预览确认招牌朝向、文字及位置。菜单、账单及包装品牌部分小字未决。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\b115c10c513d12fb79a614043208663d36e53688ee1d4f3ceba52f68dc326bb9\\7.png",
+        "package_hash": "aad76383acee44b79cebbcf61fe784cbbca50c2525abba299769df959e62b5db"
+      }
+    },
+    {
+      "csv_row": 22,
+      "image_id": "1c9d8b0d5e71b0774ff3232a0c0b8c5b51dca4cd9ff0da81c839a9579993a811",
+      "region_id": "confirmed-1c9d8b0d5e71b077-2",
+      "box": [
+        388.096,
+        960.512,
+        445.44,
+        983.04
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_767.png",
+          "file_sha256": "9742bd55f78c7f549ecf5f821a2bcaab983f1117f13a8b538fbc3c544ea4a5bc",
+          "image_id": "1c9d8b0d5e71b0774ff3232a0c0b8c5b51dca4cd9ff0da81c839a9579993a811",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 767,
+            "name": "11306_shop01_AlbedoTransparency"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "用实际 Unity 网格 UV 和纵向翻转预览确认招牌朝向、文字及位置。菜单、账单及包装品牌部分小字未决。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\b115c10c513d12fb79a614043208663d36e53688ee1d4f3ceba52f68dc326bb9\\7.png",
+        "package_hash": "aad76383acee44b79cebbcf61fe784cbbca50c2525abba299769df959e62b5db"
+      }
+    },
+    {
+      "csv_row": 23,
+      "image_id": "1c9d8b0d5e71b0774ff3232a0c0b8c5b51dca4cd9ff0da81c839a9579993a811",
+      "region_id": "confirmed-1c9d8b0d5e71b077-3",
+      "box": [
+        679.936,
+        394.24,
+        704.512,
+        452.608
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_767.png",
+          "file_sha256": "9742bd55f78c7f549ecf5f821a2bcaab983f1117f13a8b538fbc3c544ea4a5bc",
+          "image_id": "1c9d8b0d5e71b0774ff3232a0c0b8c5b51dca4cd9ff0da81c839a9579993a811",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 767,
+            "name": "11306_shop01_AlbedoTransparency"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "用实际 Unity 网格 UV 和纵向翻转预览确认招牌朝向、文字及位置。菜单、账单及包装品牌部分小字未决。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\b115c10c513d12fb79a614043208663d36e53688ee1d4f3ceba52f68dc326bb9\\7.png",
+        "package_hash": "aad76383acee44b79cebbcf61fe784cbbca50c2525abba299769df959e62b5db"
+      }
+    },
+    {
+      "csv_row": 24,
+      "image_id": "1c9d8b0d5e71b0774ff3232a0c0b8c5b51dca4cd9ff0da81c839a9579993a811",
+      "region_id": "confirmed-1c9d8b0d5e71b077-4",
+      "box": [
+        683.008,
+        322.56,
+        695.296,
+        359.424
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_767.png",
+          "file_sha256": "9742bd55f78c7f549ecf5f821a2bcaab983f1117f13a8b538fbc3c544ea4a5bc",
+          "image_id": "1c9d8b0d5e71b0774ff3232a0c0b8c5b51dca4cd9ff0da81c839a9579993a811",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 767,
+            "name": "11306_shop01_AlbedoTransparency"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "用实际 Unity 网格 UV 和纵向翻转预览确认招牌朝向、文字及位置。菜单、账单及包装品牌部分小字未决。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\b115c10c513d12fb79a614043208663d36e53688ee1d4f3ceba52f68dc326bb9\\7.png",
+        "package_hash": "aad76383acee44b79cebbcf61fe784cbbca50c2525abba299769df959e62b5db"
+      }
+    },
+    {
+      "csv_row": 25,
+      "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+      "region_id": "confirmed-235b0e7d88faef1d-0",
+      "box": [
+        56.32,
+        181.248,
+        178.176,
+        241.664
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_149.png",
+          "file_sha256": "9d82820420c5a2f735bf574df5172beba7172f04ab2d4708357f29132b7f6d9d",
+          "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 149,
+            "name": "bottle_1"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "网格 UV 覆盖酒吧瓶罐标签。转写产品和识别说明，保留商标、专色、原插图和规格。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\10.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 26,
+      "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+      "region_id": "confirmed-235b0e7d88faef1d-1",
+      "box": [
+        361.472,
+        158.72,
+        450.56,
+        182.272
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_149.png",
+          "file_sha256": "9d82820420c5a2f735bf574df5172beba7172f04ab2d4708357f29132b7f6d9d",
+          "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 149,
+            "name": "bottle_1"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "网格 UV 覆盖酒吧瓶罐标签。转写产品和识别说明，保留商标、专色、原插图和规格。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\10.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 27,
+      "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+      "region_id": "confirmed-235b0e7d88faef1d-2",
+      "box": [
+        347.136,
+        181.248,
+        448.512,
+        192.512
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_149.png",
+          "file_sha256": "9d82820420c5a2f735bf574df5172beba7172f04ab2d4708357f29132b7f6d9d",
+          "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 149,
+            "name": "bottle_1"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "网格 UV 覆盖酒吧瓶罐标签。转写产品和识别说明，保留商标、专色、原插图和规格。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\10.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 28,
+      "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+      "region_id": "confirmed-235b0e7d88faef1d-3",
+      "box": [
+        329.728,
+        581.632,
+        425.984,
+        589.824
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_149.png",
+          "file_sha256": "9d82820420c5a2f735bf574df5172beba7172f04ab2d4708357f29132b7f6d9d",
+          "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 149,
+            "name": "bottle_1"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "网格 UV 覆盖酒吧瓶罐标签。转写产品和识别说明，保留商标、专色、原插图和规格。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\10.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 29,
+      "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+      "region_id": "confirmed-235b0e7d88faef1d-4",
+      "box": [
+        347.136,
+        586.752,
+        406.528,
+        603.136
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_149.png",
+          "file_sha256": "9d82820420c5a2f735bf574df5172beba7172f04ab2d4708357f29132b7f6d9d",
+          "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 149,
+            "name": "bottle_1"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "网格 UV 覆盖酒吧瓶罐标签。转写产品和识别说明，保留商标、专色、原插图和规格。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\10.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 30,
+      "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+      "region_id": "confirmed-235b0e7d88faef1d-5",
+      "box": [
+        599.04,
+        483.328,
+        680.96,
+        499.712
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_149.png",
+          "file_sha256": "9d82820420c5a2f735bf574df5172beba7172f04ab2d4708357f29132b7f6d9d",
+          "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 149,
+            "name": "bottle_1"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "网格 UV 覆盖酒吧瓶罐标签。转写产品和识别说明，保留商标、专色、原插图和规格。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\10.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 31,
+      "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+      "region_id": "confirmed-235b0e7d88faef1d-6",
+      "box": [
+        607.232,
+        510.976,
+        693.248,
+        545.792
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_149.png",
+          "file_sha256": "9d82820420c5a2f735bf574df5172beba7172f04ab2d4708357f29132b7f6d9d",
+          "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 149,
+            "name": "bottle_1"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "网格 UV 覆盖酒吧瓶罐标签。转写产品和识别说明，保留商标、专色、原插图和规格。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\10.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 32,
+      "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+      "region_id": "confirmed-235b0e7d88faef1d-7",
+      "box": [
+        588.8,
+        590.848,
+        689.152,
+        608.256
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_149.png",
+          "file_sha256": "9d82820420c5a2f735bf574df5172beba7172f04ab2d4708357f29132b7f6d9d",
+          "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 149,
+            "name": "bottle_1"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "网格 UV 覆盖酒吧瓶罐标签。转写产品和识别说明，保留商标、专色、原插图和规格。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\10.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 33,
+      "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+      "region_id": "confirmed-235b0e7d88faef1d-8",
+      "box": [
+        883.712,
+        448.512,
+        934.912,
+        485.376
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_149.png",
+          "file_sha256": "9d82820420c5a2f735bf574df5172beba7172f04ab2d4708357f29132b7f6d9d",
+          "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 149,
+            "name": "bottle_1"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "网格 UV 覆盖酒吧瓶罐标签。转写产品和识别说明，保留商标、专色、原插图和规格。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\10.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 34,
+      "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+      "region_id": "confirmed-235b0e7d88faef1d-9",
+      "box": [
+        68.608,
+        884.736,
+        179.2,
+        910.336
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_149.png",
+          "file_sha256": "9d82820420c5a2f735bf574df5172beba7172f04ab2d4708357f29132b7f6d9d",
+          "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 149,
+            "name": "bottle_1"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "网格 UV 覆盖酒吧瓶罐标签。转写产品和识别说明，保留商标、专色、原插图和规格。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\10.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 35,
+      "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+      "region_id": "confirmed-235b0e7d88faef1d-10",
+      "box": [
+        89.088,
+        921.6,
+        158.72,
+        943.104
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_149.png",
+          "file_sha256": "9d82820420c5a2f735bf574df5172beba7172f04ab2d4708357f29132b7f6d9d",
+          "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 149,
+            "name": "bottle_1"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "网格 UV 覆盖酒吧瓶罐标签。转写产品和识别说明，保留商标、专色、原插图和规格。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\10.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 36,
+      "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+      "region_id": "confirmed-235b0e7d88faef1d-11",
+      "box": [
+        318.464,
+        879.616,
+        345.088,
+        896.0
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_149.png",
+          "file_sha256": "9d82820420c5a2f735bf574df5172beba7172f04ab2d4708357f29132b7f6d9d",
+          "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 149,
+            "name": "bottle_1"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "网格 UV 覆盖酒吧瓶罐标签。转写产品和识别说明，保留商标、专色、原插图和规格。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\10.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 37,
+      "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+      "region_id": "confirmed-235b0e7d88faef1d-12",
+      "box": [
+        398.336,
+        879.616,
+        433.152,
+        893.952
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_149.png",
+          "file_sha256": "9d82820420c5a2f735bf574df5172beba7172f04ab2d4708357f29132b7f6d9d",
+          "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 149,
+            "name": "bottle_1"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "网格 UV 覆盖酒吧瓶罐标签。转写产品和识别说明，保留商标、专色、原插图和规格。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\10.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 38,
+      "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+      "region_id": "confirmed-235b0e7d88faef1d-13",
+      "box": [
+        340.992,
+        904.192,
+        410.624,
+        919.552
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_149.png",
+          "file_sha256": "9d82820420c5a2f735bf574df5172beba7172f04ab2d4708357f29132b7f6d9d",
+          "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 149,
+            "name": "bottle_1"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "网格 UV 覆盖酒吧瓶罐标签。转写产品和识别说明，保留商标、专色、原插图和规格。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\10.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 39,
+      "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+      "region_id": "confirmed-235b0e7d88faef1d-14",
+      "box": [
+        595.968,
+        900.096,
+        686.08,
+        915.456
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_149.png",
+          "file_sha256": "9d82820420c5a2f735bf574df5172beba7172f04ab2d4708357f29132b7f6d9d",
+          "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 149,
+            "name": "bottle_1"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "网格 UV 覆盖酒吧瓶罐标签。转写产品和识别说明，保留商标、专色、原插图和规格。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\10.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 40,
+      "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+      "region_id": "confirmed-235b0e7d88faef1d-15",
+      "box": [
+        850.944,
+        901.12,
+        924.672,
+        923.648
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_149.png",
+          "file_sha256": "9d82820420c5a2f735bf574df5172beba7172f04ab2d4708357f29132b7f6d9d",
+          "image_id": "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 149,
+            "name": "bottle_1"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "网格 UV 覆盖酒吧瓶罐标签。转写产品和识别说明，保留商标、专色、原插图和规格。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\e425e3e11ef0a2bd6268d1921afe9c96792cb45544e644de512b02f6967e3a9a\\10.png",
+        "package_hash": "9c412b7921d367968ac95221dd594d98d6b45a037126637984b6ddb5155ed762"
+      }
+    },
+    {
+      "csv_row": 41,
+      "image_id": "7434f8b5d29b11402c7d8f2f8ec33ad88940e762ce9f75c3daf5c463ed05ef6e",
+      "region_id": "confirmed-7434f8b5d29b1140-1",
+      "box": [
+        45.056,
+        1646.592,
+        86.016,
+        1675.264
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_1069.png",
+          "file_sha256": "f2d1bd505c02c5158f3cd0d11312195b015116fa2c8ab6cc770546c80ba18451",
+          "image_id": "7434f8b5d29b11402c7d8f2f8ec33ad88940e762ce9f75c3daf5c463ed05ef6e",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 1069,
+            "name": "mk2_font"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "唱盘实际网格采样电源及变速文字，商标、型号、数字和指示线保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\b96d4e183da6c86a0e5dcf803f6b3d8de5590ef2c95d81969ab6684a43870763\\30.png",
+        "package_hash": "177683a0abca7714b9f227bfc5a47a0d44ecf6af2818c8a81be021e020d4f182"
+      }
+    },
+    {
+      "csv_row": 42,
+      "image_id": "7434f8b5d29b11402c7d8f2f8ec33ad88940e762ce9f75c3daf5c463ed05ef6e",
+      "region_id": "confirmed-7434f8b5d29b1140-2",
+      "box": [
+        106.496,
+        1669.12,
+        147.456,
+        1714.176
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_1069.png",
+          "file_sha256": "f2d1bd505c02c5158f3cd0d11312195b015116fa2c8ab6cc770546c80ba18451",
+          "image_id": "7434f8b5d29b11402c7d8f2f8ec33ad88940e762ce9f75c3daf5c463ed05ef6e",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 1069,
+            "name": "mk2_font"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "唱盘实际网格采样电源及变速文字，商标、型号、数字和指示线保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\b96d4e183da6c86a0e5dcf803f6b3d8de5590ef2c95d81969ab6684a43870763\\30.png",
+        "package_hash": "177683a0abca7714b9f227bfc5a47a0d44ecf6af2818c8a81be021e020d4f182"
+      }
+    },
+    {
+      "csv_row": 43,
+      "image_id": "7434f8b5d29b11402c7d8f2f8ec33ad88940e762ce9f75c3daf5c463ed05ef6e",
+      "region_id": "confirmed-7434f8b5d29b1140-3",
+      "box": [
+        1839.104,
+        1845.248,
+        1898.496,
+        1869.824
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_1069.png",
+          "file_sha256": "f2d1bd505c02c5158f3cd0d11312195b015116fa2c8ab6cc770546c80ba18451",
+          "image_id": "7434f8b5d29b11402c7d8f2f8ec33ad88940e762ce9f75c3daf5c463ed05ef6e",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 1069,
+            "name": "mk2_font"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "唱盘实际网格采样电源及变速文字，商标、型号、数字和指示线保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\b96d4e183da6c86a0e5dcf803f6b3d8de5590ef2c95d81969ab6684a43870763\\30.png",
+        "package_hash": "177683a0abca7714b9f227bfc5a47a0d44ecf6af2818c8a81be021e020d4f182"
+      }
+    },
+    {
+      "csv_row": 44,
+      "image_id": "7434f8b5d29b11402c7d8f2f8ec33ad88940e762ce9f75c3daf5c463ed05ef6e",
+      "region_id": "confirmed-7434f8b5d29b1140-4",
+      "box": [
+        1345.536,
+        1914.88,
+        1624.064,
+        1939.456
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_1069.png",
+          "file_sha256": "f2d1bd505c02c5158f3cd0d11312195b015116fa2c8ab6cc770546c80ba18451",
+          "image_id": "7434f8b5d29b11402c7d8f2f8ec33ad88940e762ce9f75c3daf5c463ed05ef6e",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 1069,
+            "name": "mk2_font"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "唱盘实际网格采样电源及变速文字，商标、型号、数字和指示线保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\b96d4e183da6c86a0e5dcf803f6b3d8de5590ef2c95d81969ab6684a43870763\\30.png",
+        "package_hash": "177683a0abca7714b9f227bfc5a47a0d44ecf6af2818c8a81be021e020d4f182"
+      }
+    }
+  ],
+  "scan_hash": "39cf7c6e102d196e74814d861bbba01ed3b40d534d760a8870cb55bc2188a0d4",
+  "plan_hash": "986113a319c2970dd5dd25630a63c458e245fd7be104d1e67c87eb2cbfb2b3bc",
+  "unresolved_image_ids": [
+    "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+    "1c9d8b0d5e71b0774ff3232a0c0b8c5b51dca4cd9ff0da81c839a9579993a811",
+    "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+    "2777ee25cf295b8fb1549a52c528c77374aebd49d5d321fc53c02f6c7d0293f8",
+    "453168a44a0d24e9172066b4ae97c866d6744fb7ec8e043d330cc013458617e7",
+    "4a2fc9e3c9cf1c6a01a13e8e07abf502d82c33854cf95a660743518dad05690b",
+    "4b63a005367e3e2b705f1fc74d66853adc0c3fe187af823d8da2da958f638e49",
+    "4dd7a8363b236a732b2b775253bf33d1fa9ed267fc5523e496b78acc9f423001",
+    "5c674670ca572faa2eca0b59bd623a40f6fd36a13e4dc7f229b7b816308ad128",
+    "63c2eb8e52f691d51016a4efb504e82ecd249d844e659256f8a13e6704d9929c",
+    "714d3f3e6f9aec623312a8a696d0ff95d476b18c9295c6f07579763cffaf900a",
+    "814415e101f1275dd17174ce354779e6c170562a25fe24e4ab013820829f5745",
+    "b60ec5cf463d9f3ab48947fe24d78d9b460ca3eba9c32a21726580a841b678b7",
+    "bb0fc180c9a6954025fa650bbf038f42e1700bcf57460567ea99220f04132931",
+    "c1e9110cfcebc5a4c4ecafad1d06ea0e68861f45ff173343b325209e4c2e92c4",
+    "c35b664d2d4f594dbac96edbb71f10eafe958fec27c4c1f3b2b2698a557fde42",
+    "cf374cb06eff13b22f6925f3fd743d78a065fe8a6c5dfa48a47fe1dee56a4c16",
+    "d04c8494a8079a6b2a6c25279fde726d8996fe7e51a6f94adc9a39d180e207d4",
+    "e5cc004347716bd0896c7eecd00375cdf9f17e7c1a7858cb43a3fb44a72f0e11",
+    "f9772f700014ee2ac107f95018c479aeeb2d5a107a8bcd49f7fd7b43020fcdf2",
+    "fc5e56f1e25317e5f02af1c7cf088038addb7674a23553ac3d2aa2913054f44f"
+  ],
+  "scope": "visually_confirmed_subset",
+  "human_approval": false,
+  "source_snapshots": [
+    {
+      "work": "full-audit",
+      "source_sha256": "1478de045c6efa83df42615d1665d092b1de28a7af89ecc3c9de406ff4508376",
+      "mapping_sha256": "877294f3495ae635adeeb212b715cc3229820585a86142fb7b96a36ee1604299"
+    },
+    {
+      "work": "work",
+      "source_sha256": "e9f0d5cfaeb660fdf8acc1ddb05c2bc26cf3fe97659ad2ac0f8163ffba03b9f4",
+      "mapping_sha256": "697dad4af18899f0efc708f323b3ec83856a48ca8c9c3ac7434babc3f9529352"
+    }
+  ]
+}

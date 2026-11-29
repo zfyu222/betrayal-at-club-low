@@ -1,0 +1,14 @@
+{
+  "workflow": "custom",
+  "backend": "api",
+  "escalation_backend": "api",
+  "source_language": "en",
+  "target_language": "zh-CN",
+  "style": "现代简体中文。保留超现实夜店氛围、角色口吻及冷幽默，短界面标签简洁直接。准确区分技能、骰面、动作选项、线索和检定结果。保留语句在原场景的身份和指向。按游戏原标签和行结构保留排版。游戏会把 Grosso 和 $Name 替换成玩家名，原样保留。对话和说明中的专名以术语审校为准。",
+  "exclusions": [
+    {
+      "regex": "\\[\\[[^\\]]+\\]\\]|\\[/?(?:q[0-9]*|f|s|ms|d[0-9]*|c|CLUE|-)\\]|\\$Name|\\bGrosso\\b",
+      "info": "Club Low 对话标记、动作图标和玩家姓名替换"
+    }
+  ]
+}

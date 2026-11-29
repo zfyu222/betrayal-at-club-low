@@ -1,0 +1,10 @@
+{
+  "workflow": "custom",
+  "backend": "api",
+  "escalation_backend": "api",
+  "source_language": "auto",
+  "target_language": "zh-CN",
+  "game_background": "## 游戏信息\n- 原名：Betrayal At Club Low\n- 中文名：低调俱乐部的背叛（工作译名）\n- 开发与发行：Cosmo D Studios\n- 发行平台：Steam（Windows），2022 年 9 月 9 日发售\n- 本机 Steam Build ID：10850944\n- 引擎：Unity 2021.2.14f1 Mono\n- 原语言：英语界面及字幕\n\n## 游戏简介\n\n你扮成披萨外送员，混进由棺材工厂改建的夜店，营救一名险些暴露身份的同伴。七项技能通过可逐面升级的骰子检定，选择与掷骰结果共同决定行动和结局。[Steam 商店](https://store.steampowered.com/app/1885750/Betrayal_At_Club_Low/)\n\n## 汉化目标\n- 范围：剧情、界面、检定、场景文字及可辨认的图片文字\n- 目标语言：简体中文\n- 图片文字翻译：启用",
+  "glossary_review_batch_records": 12,
+  "style": "英、拉丁混合古手稿和舞台道具铭文，翻成简体中文。拉丁文分别对应《格林多后书》1:3-4 和《罗马书》11:33 的残行，语气庄重，按可见原文翻译，不续写残缺句。Sabbato per annum. Capitulum. 指常年期星期六的短读经。Benedictus Deus 此处用天主教语境“天主”，与后面同一段一致。Final words 是可互动道具的手写磁带标签，应简练。The Daily 是虚构报纸名，译成简明报头。DJ 混音器 MIC 麦克风、PHONES 耳机、MASTER 主输出、BOOTH 监听输出、PFL 推子前监听、CUE 耳机预听此通道、REVERSE 交叉推子反向、CF CURVE 交叉推子曲线。TRIM 输入增益，HI/MID/LOW 是三段均衡；PHONO/LINE 是唱机输入和线路输入，必须保留斜线。序号和电压数字原样保留，Danger 警告物理保持两行。TYPE SMG1 是型号，RF 是射频，4-TRACK 的 4 原样保留。各条独立用于小号面板印字，保留技术名词和简洁性。"
+}

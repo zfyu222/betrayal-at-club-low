@@ -1,0 +1,2528 @@
+{
+  "schema": 2,
+  "csv_sha256": "c77247925a4ee8119a178781f2867203c0429030e217f8b65195e374e5e324c4",
+  "records": 37,
+  "regions": [
+    {
+      "csv_row": 1,
+      "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+      "region_id": "confirmed-108ef0624a86bc21-0",
+      "box": [
+        84.992,
+        41.984,
+        114.176,
+        48.64
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_948.png",
+          "file_sha256": "321c1cab8c6e179ecec8fa22ed71ce2415adca6df441e0f0bfb9a8c8d90e1da1",
+          "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 948,
+            "name": "DJ-Tech_albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "实际 DJ 台四处模型使用的 DIF-1S 混音器正面主标。用原始游戏图片定位，厂家手册核对按键名。保留品牌、计量值、转盘刻度和合规标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\4.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 1,
+      "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+      "region_id": "confirmed-108ef0624a86bc21-1",
+      "box": [
+        188.416,
+        41.984,
+        218.112,
+        48.64
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_948.png",
+          "file_sha256": "321c1cab8c6e179ecec8fa22ed71ce2415adca6df441e0f0bfb9a8c8d90e1da1",
+          "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 948,
+            "name": "DJ-Tech_albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "实际 DJ 台四处模型使用的 DIF-1S 混音器正面主标。用原始游戏图片定位，厂家手册核对按键名。保留品牌、计量值、转盘刻度和合规标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\4.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+      "region_id": "confirmed-108ef0624a86bc21-2",
+      "box": [
+        139.776,
+        56.832,
+        162.304,
+        62.976
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_948.png",
+          "file_sha256": "321c1cab8c6e179ecec8fa22ed71ce2415adca6df441e0f0bfb9a8c8d90e1da1",
+          "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 948,
+            "name": "DJ-Tech_albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "实际 DJ 台四处模型使用的 DIF-1S 混音器正面主标。用原始游戏图片定位，厂家手册核对按键名。保留品牌、计量值、转盘刻度和合规标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\4.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 3,
+      "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+      "region_id": "confirmed-108ef0624a86bc21-3",
+      "box": [
+        45.056,
+        56.832,
+        59.392,
+        62.464
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_948.png",
+          "file_sha256": "321c1cab8c6e179ecec8fa22ed71ce2415adca6df441e0f0bfb9a8c8d90e1da1",
+          "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 948,
+            "name": "DJ-Tech_albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "实际 DJ 台四处模型使用的 DIF-1S 混音器正面主标。用原始游戏图片定位，厂家手册核对按键名。保留品牌、计量值、转盘刻度和合规标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\4.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 4,
+      "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+      "region_id": "confirmed-108ef0624a86bc21-4",
+      "box": [
+        39.936,
+        100.352,
+        65.024,
+        107.008
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_948.png",
+          "file_sha256": "321c1cab8c6e179ecec8fa22ed71ce2415adca6df441e0f0bfb9a8c8d90e1da1",
+          "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 948,
+            "name": "DJ-Tech_albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "实际 DJ 台四处模型使用的 DIF-1S 混音器正面主标。用原始游戏图片定位，厂家手册核对按键名。保留品牌、计量值、转盘刻度和合规标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\4.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 5,
+      "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+      "region_id": "confirmed-108ef0624a86bc21-5",
+      "box": [
+        237.568,
+        56.832,
+        263.168,
+        62.976
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_948.png",
+          "file_sha256": "321c1cab8c6e179ecec8fa22ed71ce2415adca6df441e0f0bfb9a8c8d90e1da1",
+          "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 948,
+            "name": "DJ-Tech_albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "实际 DJ 台四处模型使用的 DIF-1S 混音器正面主标。用原始游戏图片定位，厂家手册核对按键名。保留品牌、计量值、转盘刻度和合规标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\4.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 5,
+      "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+      "region_id": "confirmed-108ef0624a86bc21-6",
+      "box": [
+        150.016,
+        80.896,
+        169.472,
+        86.528
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_948.png",
+          "file_sha256": "321c1cab8c6e179ecec8fa22ed71ce2415adca6df441e0f0bfb9a8c8d90e1da1",
+          "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 948,
+            "name": "DJ-Tech_albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "实际 DJ 台四处模型使用的 DIF-1S 混音器正面主标。用原始游戏图片定位，厂家手册核对按键名。保留品牌、计量值、转盘刻度和合规标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\4.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 6,
+      "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+      "region_id": "confirmed-108ef0624a86bc21-7",
+      "box": [
+        236.032,
+        100.352,
+        264.192,
+        107.008
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_948.png",
+          "file_sha256": "321c1cab8c6e179ecec8fa22ed71ce2415adca6df441e0f0bfb9a8c8d90e1da1",
+          "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 948,
+            "name": "DJ-Tech_albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "实际 DJ 台四处模型使用的 DIF-1S 混音器正面主标。用原始游戏图片定位，厂家手册核对按键名。保留品牌、计量值、转盘刻度和合规标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\4.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 7,
+      "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+      "region_id": "confirmed-108ef0624a86bc21-8",
+      "box": [
+        74.752,
+        56.32,
+        97.792,
+        62.464
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_948.png",
+          "file_sha256": "321c1cab8c6e179ecec8fa22ed71ce2415adca6df441e0f0bfb9a8c8d90e1da1",
+          "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 948,
+            "name": "DJ-Tech_albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "实际 DJ 台四处模型使用的 DIF-1S 混音器正面主标。用原始游戏图片定位，厂家手册核对按键名。保留品牌、计量值、转盘刻度和合规标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\4.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 7,
+      "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+      "region_id": "confirmed-108ef0624a86bc21-9",
+      "box": [
+        180.736,
+        56.32,
+        204.8,
+        62.464
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_948.png",
+          "file_sha256": "321c1cab8c6e179ecec8fa22ed71ce2415adca6df441e0f0bfb9a8c8d90e1da1",
+          "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 948,
+            "name": "DJ-Tech_albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "实际 DJ 台四处模型使用的 DIF-1S 混音器正面主标。用原始游戏图片定位，厂家手册核对按键名。保留品牌、计量值、转盘刻度和合规标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\4.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 8,
+      "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+      "region_id": "confirmed-108ef0624a86bc21-10",
+      "box": [
+        91.648,
+        88.576,
+        108.032,
+        95.232
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_948.png",
+          "file_sha256": "321c1cab8c6e179ecec8fa22ed71ce2415adca6df441e0f0bfb9a8c8d90e1da1",
+          "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 948,
+            "name": "DJ-Tech_albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "实际 DJ 台四处模型使用的 DIF-1S 混音器正面主标。用原始游戏图片定位，厂家手册核对按键名。保留品牌、计量值、转盘刻度和合规标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\4.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 8,
+      "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+      "region_id": "confirmed-108ef0624a86bc21-11",
+      "box": [
+        193.536,
+        88.576,
+        212.48,
+        95.232
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_948.png",
+          "file_sha256": "321c1cab8c6e179ecec8fa22ed71ce2415adca6df441e0f0bfb9a8c8d90e1da1",
+          "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 948,
+            "name": "DJ-Tech_albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "实际 DJ 台四处模型使用的 DIF-1S 混音器正面主标。用原始游戏图片定位，厂家手册核对按键名。保留品牌、计量值、转盘刻度和合规标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\4.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 9,
+      "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+      "region_id": "confirmed-108ef0624a86bc21-12",
+      "box": [
+        95.232,
+        120.832,
+        103.936,
+        127.488
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_948.png",
+          "file_sha256": "321c1cab8c6e179ecec8fa22ed71ce2415adca6df441e0f0bfb9a8c8d90e1da1",
+          "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 948,
+            "name": "DJ-Tech_albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "实际 DJ 台四处模型使用的 DIF-1S 混音器正面主标。用原始游戏图片定位，厂家手册核对按键名。保留品牌、计量值、转盘刻度和合规标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\4.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 9,
+      "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+      "region_id": "confirmed-108ef0624a86bc21-13",
+      "box": [
+        198.656,
+        120.832,
+        205.312,
+        127.488
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_948.png",
+          "file_sha256": "321c1cab8c6e179ecec8fa22ed71ce2415adca6df441e0f0bfb9a8c8d90e1da1",
+          "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 948,
+            "name": "DJ-Tech_albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "实际 DJ 台四处模型使用的 DIF-1S 混音器正面主标。用原始游戏图片定位，厂家手册核对按键名。保留品牌、计量值、转盘刻度和合规标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\4.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 10,
+      "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+      "region_id": "confirmed-108ef0624a86bc21-14",
+      "box": [
+        93.696,
+        153.088,
+        105.984,
+        159.232
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_948.png",
+          "file_sha256": "321c1cab8c6e179ecec8fa22ed71ce2415adca6df441e0f0bfb9a8c8d90e1da1",
+          "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 948,
+            "name": "DJ-Tech_albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "实际 DJ 台四处模型使用的 DIF-1S 混音器正面主标。用原始游戏图片定位，厂家手册核对按键名。保留品牌、计量值、转盘刻度和合规标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\4.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 10,
+      "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+      "region_id": "confirmed-108ef0624a86bc21-15",
+      "box": [
+        197.12,
+        153.088,
+        208.896,
+        159.744
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_948.png",
+          "file_sha256": "321c1cab8c6e179ecec8fa22ed71ce2415adca6df441e0f0bfb9a8c8d90e1da1",
+          "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 948,
+            "name": "DJ-Tech_albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "实际 DJ 台四处模型使用的 DIF-1S 混音器正面主标。用原始游戏图片定位，厂家手册核对按键名。保留品牌、计量值、转盘刻度和合规标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\4.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 11,
+      "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+      "region_id": "confirmed-108ef0624a86bc21-16",
+      "box": [
+        93.696,
+        184.832,
+        109.056,
+        192.512
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_948.png",
+          "file_sha256": "321c1cab8c6e179ecec8fa22ed71ce2415adca6df441e0f0bfb9a8c8d90e1da1",
+          "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 948,
+            "name": "DJ-Tech_albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "实际 DJ 台四处模型使用的 DIF-1S 混音器正面主标。用原始游戏图片定位，厂家手册核对按键名。保留品牌、计量值、转盘刻度和合规标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\4.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 11,
+      "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+      "region_id": "confirmed-108ef0624a86bc21-17",
+      "box": [
+        195.584,
+        184.832,
+        211.968,
+        192.512
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_948.png",
+          "file_sha256": "321c1cab8c6e179ecec8fa22ed71ce2415adca6df441e0f0bfb9a8c8d90e1da1",
+          "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 948,
+            "name": "DJ-Tech_albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "实际 DJ 台四处模型使用的 DIF-1S 混音器正面主标。用原始游戏图片定位，厂家手册核对按键名。保留品牌、计量值、转盘刻度和合规标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\4.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 12,
+      "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+      "region_id": "confirmed-108ef0624a86bc21-18",
+      "box": [
+        43.52,
+        90.624,
+        60.928,
+        96.256
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_948.png",
+          "file_sha256": "321c1cab8c6e179ecec8fa22ed71ce2415adca6df441e0f0bfb9a8c8d90e1da1",
+          "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 948,
+            "name": "DJ-Tech_albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "实际 DJ 台四处模型使用的 DIF-1S 混音器正面主标。用原始游戏图片定位，厂家手册核对按键名。保留品牌、计量值、转盘刻度和合规标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\4.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 12,
+      "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+      "region_id": "confirmed-108ef0624a86bc21-19",
+      "box": [
+        45.056,
+        134.656,
+        59.392,
+        139.776
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_948.png",
+          "file_sha256": "321c1cab8c6e179ecec8fa22ed71ce2415adca6df441e0f0bfb9a8c8d90e1da1",
+          "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 948,
+            "name": "DJ-Tech_albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "实际 DJ 台四处模型使用的 DIF-1S 混音器正面主标。用原始游戏图片定位，厂家手册核对按键名。保留品牌、计量值、转盘刻度和合规标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\4.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 12,
+      "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+      "region_id": "confirmed-108ef0624a86bc21-20",
+      "box": [
+        241.152,
+        90.624,
+        261.12,
+        96.256
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_948.png",
+          "file_sha256": "321c1cab8c6e179ecec8fa22ed71ce2415adca6df441e0f0bfb9a8c8d90e1da1",
+          "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 948,
+            "name": "DJ-Tech_albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "实际 DJ 台四处模型使用的 DIF-1S 混音器正面主标。用原始游戏图片定位，厂家手册核对按键名。保留品牌、计量值、转盘刻度和合规标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\4.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 12,
+      "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+      "region_id": "confirmed-108ef0624a86bc21-21",
+      "box": [
+        242.688,
+        134.656,
+        259.584,
+        139.776
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_948.png",
+          "file_sha256": "321c1cab8c6e179ecec8fa22ed71ce2415adca6df441e0f0bfb9a8c8d90e1da1",
+          "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 948,
+            "name": "DJ-Tech_albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "实际 DJ 台四处模型使用的 DIF-1S 混音器正面主标。用原始游戏图片定位，厂家手册核对按键名。保留品牌、计量值、转盘刻度和合规标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\4.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 13,
+      "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+      "region_id": "confirmed-108ef0624a86bc21-22",
+      "box": [
+        136.704,
+        80.384,
+        146.944,
+        86.016
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_948.png",
+          "file_sha256": "321c1cab8c6e179ecec8fa22ed71ce2415adca6df441e0f0bfb9a8c8d90e1da1",
+          "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 948,
+            "name": "DJ-Tech_albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "实际 DJ 台四处模型使用的 DIF-1S 混音器正面主标。用原始游戏图片定位，厂家手册核对按键名。保留品牌、计量值、转盘刻度和合规标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\4.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 14,
+      "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+      "region_id": "confirmed-108ef0624a86bc21-23",
+      "box": [
+        138.752,
+        186.368,
+        162.304,
+        193.024
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_948.png",
+          "file_sha256": "321c1cab8c6e179ecec8fa22ed71ce2415adca6df441e0f0bfb9a8c8d90e1da1",
+          "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 948,
+            "name": "DJ-Tech_albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "实际 DJ 台四处模型使用的 DIF-1S 混音器正面主标。用原始游戏图片定位，厂家手册核对按键名。保留品牌、计量值、转盘刻度和合规标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\4.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 15,
+      "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+      "region_id": "confirmed-108ef0624a86bc21-24",
+      "box": [
+        91.648,
+        211.968,
+        110.592,
+        217.6
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_948.png",
+          "file_sha256": "321c1cab8c6e179ecec8fa22ed71ce2415adca6df441e0f0bfb9a8c8d90e1da1",
+          "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 948,
+            "name": "DJ-Tech_albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "实际 DJ 台四处模型使用的 DIF-1S 混音器正面主标。用原始游戏图片定位，厂家手册核对按键名。保留品牌、计量值、转盘刻度和合规标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\4.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 15,
+      "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+      "region_id": "confirmed-108ef0624a86bc21-25",
+      "box": [
+        194.56,
+        211.456,
+        210.432,
+        217.6
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_948.png",
+          "file_sha256": "321c1cab8c6e179ecec8fa22ed71ce2415adca6df441e0f0bfb9a8c8d90e1da1",
+          "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 948,
+            "name": "DJ-Tech_albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "实际 DJ 台四处模型使用的 DIF-1S 混音器正面主标。用原始游戏图片定位，厂家手册核对按键名。保留品牌、计量值、转盘刻度和合规标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\4.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 16,
+      "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+      "region_id": "confirmed-108ef0624a86bc21-26",
+      "box": [
+        135.68,
+        211.456,
+        165.888,
+        217.6
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_948.png",
+          "file_sha256": "321c1cab8c6e179ecec8fa22ed71ce2415adca6df441e0f0bfb9a8c8d90e1da1",
+          "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 948,
+            "name": "DJ-Tech_albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "实际 DJ 台四处模型使用的 DIF-1S 混音器正面主标。用原始游戏图片定位，厂家手册核对按键名。保留品牌、计量值、转盘刻度和合规标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\4.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 17,
+      "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+      "region_id": "confirmed-108ef0624a86bc21-27",
+      "box": [
+        91.648,
+        230.4,
+        107.52,
+        237.056
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_948.png",
+          "file_sha256": "321c1cab8c6e179ecec8fa22ed71ce2415adca6df441e0f0bfb9a8c8d90e1da1",
+          "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 948,
+            "name": "DJ-Tech_albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "实际 DJ 台四处模型使用的 DIF-1S 混音器正面主标。用原始游戏图片定位，厂家手册核对按键名。保留品牌、计量值、转盘刻度和合规标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\4.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 18,
+      "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+      "region_id": "confirmed-108ef0624a86bc21-28",
+      "box": [
+        193.536,
+        230.4,
+        210.432,
+        237.056
+      ],
+      "sources": [
+        {
+          "path": "sharedassets0.assets_948.png",
+          "file_sha256": "321c1cab8c6e179ecec8fa22ed71ce2415adca6df441e0f0bfb9a8c8d90e1da1",
+          "image_id": "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets0.assets",
+            "path_id": 948,
+            "name": "DJ-Tech_albedo"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "实际 DJ 台四处模型使用的 DIF-1S 混音器正面主标。用原始游戏图片定位，厂家手册核对按键名。保留品牌、计量值、转盘刻度和合规标志。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\4.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+      "region_id": "confirmed-45ed21ef24664b47-0",
+      "box": [
+        262.144,
+        61.952,
+        289.28,
+        69.632
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_223.png",
+          "file_sha256": "430f1675cecc0b068cde002b36e9942f2c250584745f9dbe9159378e0744d8d7",
+          "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 223,
+            "name": "mixer"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "交互详情图中是同款实际混音器，原图拍摄有透视，标签意义与材质一致。暂未转写过于模糊的外围标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\5.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 3,
+      "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+      "region_id": "confirmed-45ed21ef24664b47-1",
+      "box": [
+        136.704,
+        69.12,
+        151.04,
+        74.752
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_223.png",
+          "file_sha256": "430f1675cecc0b068cde002b36e9942f2c250584745f9dbe9159378e0744d8d7",
+          "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 223,
+            "name": "mixer"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "交互详情图中是同款实际混音器，原图拍摄有透视，标签意义与材质一致。暂未转写过于模糊的外围标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\5.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 4,
+      "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+      "region_id": "confirmed-45ed21ef24664b47-2",
+      "box": [
+        129.536,
+        126.464,
+        161.792,
+        133.632
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_223.png",
+          "file_sha256": "430f1675cecc0b068cde002b36e9942f2c250584745f9dbe9159378e0744d8d7",
+          "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 223,
+            "name": "mixer"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "交互详情图中是同款实际混音器，原图拍摄有透视，标签意义与材质一致。暂未转写过于模糊的外围标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\5.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 5,
+      "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+      "region_id": "confirmed-45ed21ef24664b47-3",
+      "box": [
+        389.632,
+        55.808,
+        424.448,
+        62.976
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_223.png",
+          "file_sha256": "430f1675cecc0b068cde002b36e9942f2c250584745f9dbe9159378e0744d8d7",
+          "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 223,
+            "name": "mixer"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "交互详情图中是同款实际混音器，原图拍摄有透视，标签意义与材质一致。暂未转写过于模糊的外围标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\5.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 6,
+      "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+      "region_id": "confirmed-45ed21ef24664b47-4",
+      "box": [
+        393.216,
+        112.64,
+        427.008,
+        119.296
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_223.png",
+          "file_sha256": "430f1675cecc0b068cde002b36e9942f2c250584745f9dbe9159378e0744d8d7",
+          "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 223,
+            "name": "mixer"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "交互详情图中是同款实际混音器，原图拍摄有透视，标签意义与材质一致。暂未转写过于模糊的外围标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\5.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 1,
+      "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+      "region_id": "confirmed-45ed21ef24664b47-5",
+      "box": [
+        188.928,
+        47.104,
+        239.104,
+        53.248
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_223.png",
+          "file_sha256": "430f1675cecc0b068cde002b36e9942f2c250584745f9dbe9159378e0744d8d7",
+          "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 223,
+            "name": "mixer"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "交互详情图中是同款实际混音器，原图拍摄有透视，标签意义与材质一致。暂未转写过于模糊的外围标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\5.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 1,
+      "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+      "region_id": "confirmed-45ed21ef24664b47-6",
+      "box": [
+        325.12,
+        39.936,
+        377.856,
+        47.104
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_223.png",
+          "file_sha256": "430f1675cecc0b068cde002b36e9942f2c250584745f9dbe9159378e0744d8d7",
+          "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 223,
+            "name": "mixer"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "交互详情图中是同款实际混音器，原图拍摄有透视，标签意义与材质一致。暂未转写过于模糊的外围标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\5.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 13,
+      "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+      "region_id": "confirmed-45ed21ef24664b47-7",
+      "box": [
+        258.048,
+        94.208,
+        271.872,
+        99.84
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_223.png",
+          "file_sha256": "430f1675cecc0b068cde002b36e9942f2c250584745f9dbe9159378e0744d8d7",
+          "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 223,
+            "name": "mixer"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "交互详情图中是同款实际混音器，原图拍摄有透视，标签意义与材质一致。暂未转写过于模糊的外围标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\5.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 5,
+      "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+      "region_id": "confirmed-45ed21ef24664b47-8",
+      "box": [
+        274.944,
+        93.696,
+        299.52,
+        99.328
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_223.png",
+          "file_sha256": "430f1675cecc0b068cde002b36e9942f2c250584745f9dbe9159378e0744d8d7",
+          "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 223,
+            "name": "mixer"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "交互详情图中是同款实际混音器，原图拍摄有透视，标签意义与材质一致。暂未转写过于模糊的外围标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\5.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 8,
+      "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+      "region_id": "confirmed-45ed21ef24664b47-9",
+      "box": [
+        202.752,
+        107.008,
+        226.816,
+        113.664
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_223.png",
+          "file_sha256": "430f1675cecc0b068cde002b36e9942f2c250584745f9dbe9159378e0744d8d7",
+          "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 223,
+            "name": "mixer"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "交互详情图中是同款实际混音器，原图拍摄有透视，标签意义与材质一致。暂未转写过于模糊的外围标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\5.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 8,
+      "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+      "region_id": "confirmed-45ed21ef24664b47-10",
+      "box": [
+        334.848,
+        100.864,
+        360.448,
+        107.52
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_223.png",
+          "file_sha256": "430f1675cecc0b068cde002b36e9942f2c250584745f9dbe9159378e0744d8d7",
+          "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 223,
+            "name": "mixer"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "交互详情图中是同款实际混音器，原图拍摄有透视，标签意义与材质一致。暂未转写过于模糊的外围标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\5.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 9,
+      "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+      "region_id": "confirmed-45ed21ef24664b47-11",
+      "box": [
+        205.824,
+        150.528,
+        220.16,
+        158.208
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_223.png",
+          "file_sha256": "430f1675cecc0b068cde002b36e9942f2c250584745f9dbe9159378e0744d8d7",
+          "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 223,
+            "name": "mixer"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "交互详情图中是同款实际混音器，原图拍摄有透视，标签意义与材质一致。暂未转写过于模糊的外围标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\5.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 9,
+      "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+      "region_id": "confirmed-45ed21ef24664b47-12",
+      "box": [
+        339.456,
+        145.408,
+        352.256,
+        153.088
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_223.png",
+          "file_sha256": "430f1675cecc0b068cde002b36e9942f2c250584745f9dbe9159378e0744d8d7",
+          "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 223,
+            "name": "mixer"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "交互详情图中是同款实际混音器，原图拍摄有透视，标签意义与材质一致。暂未转写过于模糊的外围标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\5.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 10,
+      "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+      "region_id": "confirmed-45ed21ef24664b47-13",
+      "box": [
+        204.8,
+        190.976,
+        224.256,
+        198.656
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_223.png",
+          "file_sha256": "430f1675cecc0b068cde002b36e9942f2c250584745f9dbe9159378e0744d8d7",
+          "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 223,
+            "name": "mixer"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "交互详情图中是同款实际混音器，原图拍摄有透视，标签意义与材质一致。暂未转写过于模糊的外围标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\5.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 10,
+      "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+      "region_id": "confirmed-45ed21ef24664b47-14",
+      "box": [
+        337.408,
+        186.368,
+        360.96,
+        194.048
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_223.png",
+          "file_sha256": "430f1675cecc0b068cde002b36e9942f2c250584745f9dbe9159378e0744d8d7",
+          "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 223,
+            "name": "mixer"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "交互详情图中是同款实际混音器，原图拍摄有透视，标签意义与材质一致。暂未转写过于模糊的外围标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\5.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 11,
+      "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+      "region_id": "confirmed-45ed21ef24664b47-15",
+      "box": [
+        202.752,
+        234.496,
+        225.28,
+        242.176
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_223.png",
+          "file_sha256": "430f1675cecc0b068cde002b36e9942f2c250584745f9dbe9159378e0744d8d7",
+          "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 223,
+            "name": "mixer"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "交互详情图中是同款实际混音器，原图拍摄有透视，标签意义与材质一致。暂未转写过于模糊的外围标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\5.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 11,
+      "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+      "region_id": "confirmed-45ed21ef24664b47-16",
+      "box": [
+        338.944,
+        232.96,
+        363.008,
+        239.104
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_223.png",
+          "file_sha256": "430f1675cecc0b068cde002b36e9942f2c250584745f9dbe9159378e0744d8d7",
+          "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 223,
+            "name": "mixer"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "交互详情图中是同款实际混音器，原图拍摄有透视，标签意义与材质一致。暂未转写过于模糊的外围标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\5.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 12,
+      "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+      "region_id": "confirmed-45ed21ef24664b47-17",
+      "box": [
+        135.168,
+        113.152,
+        156.16,
+        119.808
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_223.png",
+          "file_sha256": "430f1675cecc0b068cde002b36e9942f2c250584745f9dbe9159378e0744d8d7",
+          "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 223,
+            "name": "mixer"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "交互详情图中是同款实际混音器，原图拍摄有透视，标签意义与材质一致。暂未转写过于模糊的外围标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\5.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 12,
+      "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+      "region_id": "confirmed-45ed21ef24664b47-18",
+      "box": [
+        136.704,
+        169.984,
+        159.744,
+        176.64
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_223.png",
+          "file_sha256": "430f1675cecc0b068cde002b36e9942f2c250584745f9dbe9159378e0744d8d7",
+          "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 223,
+            "name": "mixer"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "交互详情图中是同款实际混音器，原图拍摄有透视，标签意义与材质一致。暂未转写过于模糊的外围标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\5.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 12,
+      "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+      "region_id": "confirmed-45ed21ef24664b47-19",
+      "box": [
+        398.336,
+        102.4,
+        418.816,
+        108.032
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_223.png",
+          "file_sha256": "430f1675cecc0b068cde002b36e9942f2c250584745f9dbe9159378e0744d8d7",
+          "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 223,
+            "name": "mixer"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "交互详情图中是同款实际混音器，原图拍摄有透视，标签意义与材质一致。暂未转写过于模糊的外围标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\5.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 12,
+      "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+      "region_id": "confirmed-45ed21ef24664b47-20",
+      "box": [
+        406.528,
+        158.72,
+        429.056,
+        165.376
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_223.png",
+          "file_sha256": "430f1675cecc0b068cde002b36e9942f2c250584745f9dbe9159378e0744d8d7",
+          "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 223,
+            "name": "mixer"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "交互详情图中是同款实际混音器，原图拍摄有透视，标签意义与材质一致。暂未转写过于模糊的外围标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\5.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 15,
+      "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+      "region_id": "confirmed-45ed21ef24664b47-21",
+      "box": [
+        206.848,
+        268.8,
+        225.28,
+        275.968
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_223.png",
+          "file_sha256": "430f1675cecc0b068cde002b36e9942f2c250584745f9dbe9159378e0744d8d7",
+          "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 223,
+            "name": "mixer"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "交互详情图中是同款实际混音器，原图拍摄有透视，标签意义与材质一致。暂未转写过于模糊的外围标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\5.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 15,
+      "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+      "region_id": "confirmed-45ed21ef24664b47-22",
+      "box": [
+        349.696,
+        259.072,
+        371.712,
+        265.728
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_223.png",
+          "file_sha256": "430f1675cecc0b068cde002b36e9942f2c250584745f9dbe9159378e0744d8d7",
+          "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 223,
+            "name": "mixer"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "交互详情图中是同款实际混音器，原图拍摄有透视，标签意义与材质一致。暂未转写过于模糊的外围标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\5.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 16,
+      "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+      "region_id": "confirmed-45ed21ef24664b47-23",
+      "box": [
+        264.704,
+        261.12,
+        304.128,
+        269.312
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_223.png",
+          "file_sha256": "430f1675cecc0b068cde002b36e9942f2c250584745f9dbe9159378e0744d8d7",
+          "image_id": "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 223,
+            "name": "mixer"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "交互详情图中是同款实际混音器，原图拍摄有透视，标签意义与材质一致。暂未转写过于模糊的外围标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\5.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 19,
+      "image_id": "a1a61cd25c1c1ccf59ffdfdc5e365f7583b2a465d65d0687fe0f1b78060a2817",
+      "region_id": "confirmed-a1a61cd25c1c1ccf-0",
+      "box": [
+        351.708,
+        121.704,
+        527.244,
+        413.056
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_319.png",
+          "file_sha256": "865418e8312c87eb1851788b0fec41d61402956e8dd8d3fbcf255af0b68ce599",
+          "image_id": "a1a61cd25c1c1ccf59ffdfdc5e365f7583b2a465d65d0687fe0f1b78060a2817",
+          "width": 636,
+          "height": 922,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 319,
+            "name": "illuminated manuscript"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "同一贴图用于 level1 的彩绘手稿模型和发光材质。核对图中文字与《格林多后书》和《罗马书》拉丁文。末句在页尾截断，只录可见内容。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\6.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 20,
+      "image_id": "a1a61cd25c1c1ccf59ffdfdc5e365f7583b2a465d65d0687fe0f1b78060a2817",
+      "region_id": "confirmed-a1a61cd25c1c1ccf-1",
+      "box": [
+        104.94,
+        416.744,
+        527.244,
+        645.4
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_319.png",
+          "file_sha256": "865418e8312c87eb1851788b0fec41d61402956e8dd8d3fbcf255af0b68ce599",
+          "image_id": "a1a61cd25c1c1ccf59ffdfdc5e365f7583b2a465d65d0687fe0f1b78060a2817",
+          "width": 636,
+          "height": 922,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 319,
+            "name": "illuminated manuscript"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "同一贴图用于 level1 的彩绘手稿模型和发光材质。核对图中文字与《格林多后书》和《罗马书》拉丁文。末句在页尾截断，只录可见内容。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\6.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 21,
+      "image_id": "a1a61cd25c1c1ccf59ffdfdc5e365f7583b2a465d65d0687fe0f1b78060a2817",
+      "region_id": "confirmed-a1a61cd25c1c1ccf-2",
+      "box": [
+        153.276,
+        648.166,
+        527.244,
+        696.11
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_319.png",
+          "file_sha256": "865418e8312c87eb1851788b0fec41d61402956e8dd8d3fbcf255af0b68ce599",
+          "image_id": "a1a61cd25c1c1ccf59ffdfdc5e365f7583b2a465d65d0687fe0f1b78060a2817",
+          "width": 636,
+          "height": 922,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 319,
+            "name": "illuminated manuscript"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "同一贴图用于 level1 的彩绘手稿模型和发光材质。核对图中文字与《格林多后书》和《罗马书》拉丁文。末句在页尾截断，只录可见内容。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\6.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 22,
+      "image_id": "a1a61cd25c1c1ccf59ffdfdc5e365f7583b2a465d65d0687fe0f1b78060a2817",
+      "region_id": "confirmed-a1a61cd25c1c1ccf-3",
+      "box": [
+        235.956,
+        698.876,
+        527.244,
+        791.998
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_319.png",
+          "file_sha256": "865418e8312c87eb1851788b0fec41d61402956e8dd8d3fbcf255af0b68ce599",
+          "image_id": "a1a61cd25c1c1ccf59ffdfdc5e365f7583b2a465d65d0687fe0f1b78060a2817",
+          "width": 636,
+          "height": 922,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 319,
+            "name": "illuminated manuscript"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "同一贴图用于 level1 的彩绘手稿模型和发光材质。核对图中文字与《格林多后书》和《罗马书》拉丁文。末句在页尾截断，只录可见内容。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\6.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 23,
+      "image_id": "04f545ad9efa9f71917412ace084b2e3f08da24cfede6b9984b3af03eaffdd9d",
+      "region_id": "confirmed-04f545ad9efa9f71-0",
+      "box": [
+        1171.456,
+        2351.104,
+        2039.808,
+        2523.136
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_329.png",
+          "file_sha256": "9b876395b3e349c19ada46237e0a670c1b13dcfeeb6b573baeae2a9bd19cfa63",
+          "image_id": "04f545ad9efa9f71917412ace084b2e3f08da24cfede6b9984b3af03eaffdd9d",
+          "width": 4096,
+          "height": 4096,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 329,
+            "name": "tape_export_Material__31_AlbedoTransparenc"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "放大磁带图，白色磨损标签中心为清晰手写字。Alpha 和底色贴图用于 level1 Tape 道具。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\1.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 24,
+      "image_id": "0e37ed131912ee993a01fa9e92adc1271feff3d31d3f3dda8bbd6ec31f33a26a",
+      "region_id": "confirmed-0e37ed131912ee99-0",
+      "box": [
+        206.848,
+        373.248,
+        286.208,
+        380.928
+      ],
+      "sources": [
+        {
+          "path": "sharedassets1.assets_406.png",
+          "file_sha256": "189266fa0887d26a80522ce6516c7cad61db4f20a7e1f882e1fcd269c85eb770",
+          "image_id": "0e37ed131912ee993a01fa9e92adc1271feff3d31d3f3dda8bbd6ec31f33a26a",
+          "width": 512,
+          "height": 512,
+          "provenance": {
+            "asset_file": "sharedassets1.assets",
+            "path_id": 406,
+            "name": "tape_machine_Base_Color"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "卷盘录音机图上能单独辨认中央四轨说明。型号与制造商保留，其余像素太小的标签不猜。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\2.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 25,
+      "image_id": "ea7558d4eaecbd6a4e219fe9128f1abadb2530101fb278f589d9532f7c825ee5",
+      "region_id": "confirmed-ea7558d4eaecbd6a-0",
+      "box": [
+        57.344,
+        1656.832,
+        221.184,
+        1693.696
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_120.png",
+          "file_sha256": "aba9e287307044e8343e02301282ef0f4d644074b3a1e6719d084e03ccb6eeeb",
+          "image_id": "ea7558d4eaecbd6a4e219fe9128f1abadb2530101fb278f589d9532f7c825ee5",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 120,
+            "name": "Misc_BaseColor"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "使用中的报纸道具图集有两份 The Daily 报头。目的仅是报头，正文是 Lorem ipsum 占位印刷及污损难读字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\10.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 25,
+      "image_id": "ea7558d4eaecbd6a4e219fe9128f1abadb2530101fb278f589d9532f7c825ee5",
+      "region_id": "confirmed-ea7558d4eaecbd6a-1",
+      "box": [
+        346.112,
+        1656.832,
+        507.904,
+        1693.696
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_120.png",
+          "file_sha256": "aba9e287307044e8343e02301282ef0f4d644074b3a1e6719d084e03ccb6eeeb",
+          "image_id": "ea7558d4eaecbd6a4e219fe9128f1abadb2530101fb278f589d9532f7c825ee5",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 120,
+            "name": "Misc_BaseColor"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "使用中的报纸道具图集有两份 The Daily 报头。目的仅是报头，正文是 Lorem ipsum 占位印刷及污损难读字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\10.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 26,
+      "image_id": "e46e6b298c4cd17f8bbde26c468910a1b33124b643f2b596c62d6200cddeb669",
+      "region_id": "confirmed-e46e6b298c4cd17f-0",
+      "box": [
+        1652.736,
+        1822.72,
+        1701.888,
+        1941.504
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_122.png",
+          "file_sha256": "e5d78428b90b9e3d9604a39abc6a5bfac529f37e491dc06c18d7dee96f71592c",
+          "image_id": "e46e6b298c4cd17f8bbde26c468910a1b33124b643f2b596c62d6200cddeb669",
+          "width": 2048,
+          "height": 2048,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 122,
+            "name": "Electric"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "定位实际使用的电器图集小型电箱铭牌。保留 ELEX、数字、警告图标和其它磨损细字。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\9.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "c8930d5d59565cac4005f7f8b6356d2bb8438e224cce8671104d80fa54572fea",
+      "region_id": "confirmed-c8930d5d59565cac-0",
+      "box": [
+        459.776,
+        19.456,
+        468.992,
+        39.936
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_186.png",
+          "file_sha256": "b29eb04586bac487af3421fcec2db4e7b9e6ac27fece9880807704df37faeeee",
+          "image_id": "c8930d5d59565cac4005f7f8b6356d2bb8438e224cce8671104d80fa54572fea",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 186,
+            "name": "Radio_Sony_BaseColor"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "索尼收音机机身的可读开关、插口及调谐标签，型号数字、刻度、FM/AM 与 Sony 保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\7.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 27,
+      "image_id": "c8930d5d59565cac4005f7f8b6356d2bb8438e224cce8671104d80fa54572fea",
+      "region_id": "confirmed-c8930d5d59565cac-1",
+      "box": [
+        452.608,
+        9.216,
+        460.8,
+        20.48
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_186.png",
+          "file_sha256": "b29eb04586bac487af3421fcec2db4e7b9e6ac27fece9880807704df37faeeee",
+          "image_id": "c8930d5d59565cac4005f7f8b6356d2bb8438e224cce8671104d80fa54572fea",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 186,
+            "name": "Radio_Sony_BaseColor"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "索尼收音机机身的可读开关、插口及调谐标签，型号数字、刻度、FM/AM 与 Sony 保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\7.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 28,
+      "image_id": "c8930d5d59565cac4005f7f8b6356d2bb8438e224cce8671104d80fa54572fea",
+      "region_id": "confirmed-c8930d5d59565cac-2",
+      "box": [
+        436.224,
+        9.216,
+        445.44,
+        20.48
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_186.png",
+          "file_sha256": "b29eb04586bac487af3421fcec2db4e7b9e6ac27fece9880807704df37faeeee",
+          "image_id": "c8930d5d59565cac4005f7f8b6356d2bb8438e224cce8671104d80fa54572fea",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 186,
+            "name": "Radio_Sony_BaseColor"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "索尼收音机机身的可读开关、插口及调谐标签，型号数字、刻度、FM/AM 与 Sony 保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\7.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 29,
+      "image_id": "c8930d5d59565cac4005f7f8b6356d2bb8438e224cce8671104d80fa54572fea",
+      "region_id": "confirmed-c8930d5d59565cac-3",
+      "box": [
+        490.496,
+        365.568,
+        497.664,
+        386.048
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_186.png",
+          "file_sha256": "b29eb04586bac487af3421fcec2db4e7b9e6ac27fece9880807704df37faeeee",
+          "image_id": "c8930d5d59565cac4005f7f8b6356d2bb8438e224cce8671104d80fa54572fea",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 186,
+            "name": "Radio_Sony_BaseColor"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "索尼收音机机身的可读开关、插口及调谐标签，型号数字、刻度、FM/AM 与 Sony 保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\7.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 30,
+      "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+      "region_id": "confirmed-ce79ccd3be8197fe-0",
+      "box": [
+        123.904,
+        62.464,
+        139.264,
+        158.72
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_95.png",
+          "file_sha256": "a7329f1ad153d0d6033b78bce79a8778c96014dc9b41f2359a1485145fb75e59",
+          "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 95,
+            "name": "Radio_UVMapBase_BaseColor"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "哥本哈根生产的立体声信号发生器机身。字样沿真实控制面板纵向排版；只收录原纹理可读的组标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\8.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 31,
+      "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+      "region_id": "confirmed-ce79ccd3be8197fe-1",
+      "box": [
+        109.568,
+        46.08,
+        120.832,
+        83.968
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_95.png",
+          "file_sha256": "a7329f1ad153d0d6033b78bce79a8778c96014dc9b41f2359a1485145fb75e59",
+          "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 95,
+            "name": "Radio_UVMapBase_BaseColor"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "哥本哈根生产的立体声信号发生器机身。字样沿真实控制面板纵向排版；只收录原纹理可读的组标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\8.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 32,
+      "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+      "region_id": "confirmed-ce79ccd3be8197fe-2",
+      "box": [
+        109.568,
+        82.944,
+        122.88,
+        158.72
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_95.png",
+          "file_sha256": "a7329f1ad153d0d6033b78bce79a8778c96014dc9b41f2359a1485145fb75e59",
+          "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 95,
+            "name": "Radio_UVMapBase_BaseColor"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "哥本哈根生产的立体声信号发生器机身。字样沿真实控制面板纵向排版；只收录原纹理可读的组标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\8.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 33,
+      "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+      "region_id": "confirmed-ce79ccd3be8197fe-3",
+      "box": [
+        117.76,
+        162.816,
+        129.024,
+        190.464
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_95.png",
+          "file_sha256": "a7329f1ad153d0d6033b78bce79a8778c96014dc9b41f2359a1485145fb75e59",
+          "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 95,
+            "name": "Radio_UVMapBase_BaseColor"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "哥本哈根生产的立体声信号发生器机身。字样沿真实控制面板纵向排版；只收录原纹理可读的组标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\8.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 34,
+      "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+      "region_id": "confirmed-ce79ccd3be8197fe-4",
+      "box": [
+        59.392,
+        220.16,
+        72.704,
+        261.12
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_95.png",
+          "file_sha256": "a7329f1ad153d0d6033b78bce79a8778c96014dc9b41f2359a1485145fb75e59",
+          "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 95,
+            "name": "Radio_UVMapBase_BaseColor"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "哥本哈根生产的立体声信号发生器机身。字样沿真实控制面板纵向排版；只收录原纹理可读的组标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\8.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 35,
+      "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+      "region_id": "confirmed-ce79ccd3be8197fe-5",
+      "box": [
+        72.704,
+        387.072,
+        84.992,
+        424.96
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_95.png",
+          "file_sha256": "a7329f1ad153d0d6033b78bce79a8778c96014dc9b41f2359a1485145fb75e59",
+          "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 95,
+            "name": "Radio_UVMapBase_BaseColor"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "哥本哈根生产的立体声信号发生器机身。字样沿真实控制面板纵向排版；只收录原纹理可读的组标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\8.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+      "region_id": "confirmed-ce79ccd3be8197fe-6",
+      "box": [
+        129.024,
+        393.216,
+        140.288,
+        417.792
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_95.png",
+          "file_sha256": "a7329f1ad153d0d6033b78bce79a8778c96014dc9b41f2359a1485145fb75e59",
+          "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 95,
+            "name": "Radio_UVMapBase_BaseColor"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "哥本哈根生产的立体声信号发生器机身。字样沿真实控制面板纵向排版；只收录原纹理可读的组标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\8.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 36,
+      "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+      "region_id": "confirmed-ce79ccd3be8197fe-7",
+      "box": [
+        28.672,
+        423.936,
+        39.936,
+        462.848
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_95.png",
+          "file_sha256": "a7329f1ad153d0d6033b78bce79a8778c96014dc9b41f2359a1485145fb75e59",
+          "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 95,
+            "name": "Radio_UVMapBase_BaseColor"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "哥本哈根生产的立体声信号发生器机身。字样沿真实控制面板纵向排版；只收录原纹理可读的组标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\8.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 37,
+      "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+      "region_id": "confirmed-ce79ccd3be8197fe-8",
+      "box": [
+        39.936,
+        419.84,
+        53.248,
+        463.872
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_95.png",
+          "file_sha256": "a7329f1ad153d0d6033b78bce79a8778c96014dc9b41f2359a1485145fb75e59",
+          "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 95,
+            "name": "Radio_UVMapBase_BaseColor"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "哥本哈根生产的立体声信号发生器机身。字样沿真实控制面板纵向排版；只收录原纹理可读的组标签。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\8.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    }
+  ],
+  "scan_hash": "fb2cba12aa05126027608950bd7f4482823a0c14229dce19c015f7ea55108f4d",
+  "plan_hash": "b51ea26059bf59110122330d2d08191fc719efea9b2e9eaea109ffad3f009a08",
+  "unresolved_image_ids": [
+    "0624c31b25c17c274269f967a736f16fd4f65a8b816730eb2eadcbbb1e240648",
+    "0e37ed131912ee993a01fa9e92adc1271feff3d31d3f3dda8bbd6ec31f33a26a",
+    "0f63237e964982b5ec9bbca61fe580d804a829c8500408bf96cc7468e512e944",
+    "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+    "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+    "1c9d8b0d5e71b0774ff3232a0c0b8c5b51dca4cd9ff0da81c839a9579993a811",
+    "1eb0c70f758891db5a10efdf4fb5028cf8e86f76fa1253e00dcb079f32ba5fd1",
+    "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+    "26c04aa9de68795b519f62f5c4c32bb0e9efd716f7bf611ba719dd7801d084d3",
+    "2741f7dea5cb919f8bf35d0c45a5fdcad4646d770731f1b2920f3f22d7c52e6f",
+    "28963ba99dfc3147ba29e12f26157e6eb0e3910e3b6a7b395cef7103abd00a32",
+    "342b3eefe12194be662fe54ac531351551d9ba5d3f132eea24c0e6c0ba33585f",
+    "3d3c6f655038713b95a35f3cec7ac9f1251cbc91af80a81add6d0bcc3b061f08",
+    "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+    "46235482f045ddd3c7ad0460e08c19cf36a7e43355295fe288bc319a8e3e45d3",
+    "4a5627b5a206d1390e13b99d20f37f5de4b5eedf77232c7034ac6e2df6e0e25d",
+    "4b63a005367e3e2b705f1fc74d66853adc0c3fe187af823d8da2da958f638e49",
+    "5ae3b852c7b6d6f311dd77822684bfed3bc2e99645faa6a7860614fd8786b756",
+    "6e06ce4e832a00f3c41cfea6c52205cda1f372ecc1226eb6e1f72e5340bcaa63",
+    "7b5a458e35c7e9ab76fe75f50fd6279e6d2178499b4845f441c3c6f37cce7b51",
+    "8fd7a627c1dca0557f18d225e1c405980a8ecd7486e01f5b8bef8d46274fc314",
+    "9043d063cae97c0a5523f3503ca8ad0f9ee6143bc4ab85a0863201d4628bd8ec",
+    "91c82de0857887af7ad53383fd4ec883f6f5b0b1ce74776448b5aa4221de5bff",
+    "976782e6907a03be022fb07724ccb66b74ce8f9a72f662966c60daafeec8a887",
+    "9b496ca150b699ecba054ff5c58894c356570b4a0a9befda60ee5e52b1b1911c",
+    "9f311007e13e4ce2f34f2eda87f4b3cc702958075c665e3b9d68026d10a67b99",
+    "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+    "c8930d5d59565cac4005f7f8b6356d2bb8438e224cce8671104d80fa54572fea",
+    "cd903000136ae249f24eabc7c32a763ff2c26cd5b7dacb996fbc7dd00010e218",
+    "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+    "da67117723f91d0cb87e95c7eff1be16d67ea4d02615dea4053fa7218f9e7dfc",
+    "e01f8f49056bbe8d3484086eee7645f07d70269c3dd12e8a032a931e73d92cc2",
+    "e2312e61a2b6b5e4df9bccde425626eb3373ab11a3c74b92872d828bfb7b7e51",
+    "e46e6b298c4cd17f8bbde26c468910a1b33124b643f2b596c62d6200cddeb669",
+    "ea7558d4eaecbd6a4e219fe9128f1abadb2530101fb278f589d9532f7c825ee5",
+    "edb802b1368b5533c62f385d5cb129a4d8d424d09e556d4a88ceb7532af18b7a",
+    "f9fd6cdadf2824ef6cde5a083a83bd8c64f9c0e43907c107851e8fc99c80ba59",
+    "fa0a6f94a518e5027aedd73cdca68bc03373b805b1999686c39e6adb70b3910d",
+    "fac4e2a1cb002240fa991753d6d60ca723ccec60b16edcf08d26a27bcecbf7f5"
+  ],
+  "scope": "visually_confirmed_subset",
+  "human_approval": false,
+  "audit_mapping_sha256": "0f0cd553fb7305332f4f05cdee4c35b4a8cc91305d986811b5c8f4f9c5c18e71"
+}

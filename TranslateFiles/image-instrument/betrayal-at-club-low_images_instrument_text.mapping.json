@@ -1,0 +1,284 @@
+{
+  "schema": 2,
+  "csv_sha256": "1154f370d4f408d11be4ac49d0aecbc4402a77f11deb643dcefb720c08183d2c",
+  "records": 7,
+  "regions": [
+    {
+      "csv_row": 1,
+      "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+      "region_id": "confirmed-ce79ccd3be8197fe-8",
+      "box": [
+        37.888,
+        393.216,
+        49.152,
+        419.84
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_95.png",
+          "file_sha256": "a7329f1ad153d0d6033b78bce79a8778c96014dc9b41f2359a1485145fb75e59",
+          "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 95,
+            "name": "Radio_UVMapBase_BaseColor"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "从实际面板原图旋转读字，Radiometer SMG1 原厂说明核对插口名称。撤掉 AUDIO OUTPUT 的误读，其余过细的电压值和刻度保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\8.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 2,
+      "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+      "region_id": "confirmed-ce79ccd3be8197fe-9",
+      "box": [
+        110.592,
+        197.632,
+        120.832,
+        265.216
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_95.png",
+          "file_sha256": "a7329f1ad153d0d6033b78bce79a8778c96014dc9b41f2359a1485145fb75e59",
+          "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 95,
+            "name": "Radio_UVMapBase_BaseColor"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "从实际面板原图旋转读字，Radiometer SMG1 原厂说明核对插口名称。撤掉 AUDIO OUTPUT 的误读，其余过细的电压值和刻度保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\8.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 3,
+      "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+      "region_id": "confirmed-ce79ccd3be8197fe-11",
+      "box": [
+        128.0,
+        434.176,
+        137.216,
+        461.824
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_95.png",
+          "file_sha256": "a7329f1ad153d0d6033b78bce79a8778c96014dc9b41f2359a1485145fb75e59",
+          "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 95,
+            "name": "Radio_UVMapBase_BaseColor"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "从实际面板原图旋转读字，Radiometer SMG1 原厂说明核对插口名称。撤掉 AUDIO OUTPUT 的误读，其余过细的电压值和刻度保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\8.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 4,
+      "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+      "region_id": "confirmed-ce79ccd3be8197fe-12",
+      "box": [
+        62.464,
+        78.848,
+        69.632,
+        96.256
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_95.png",
+          "file_sha256": "a7329f1ad153d0d6033b78bce79a8778c96014dc9b41f2359a1485145fb75e59",
+          "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 95,
+            "name": "Radio_UVMapBase_BaseColor"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "从实际面板原图旋转读字，Radiometer SMG1 原厂说明核对插口名称。撤掉 AUDIO OUTPUT 的误读，其余过细的电压值和刻度保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\8.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 5,
+      "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+      "region_id": "confirmed-ce79ccd3be8197fe-13",
+      "box": [
+        63.488,
+        118.784,
+        72.704,
+        149.504
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_95.png",
+          "file_sha256": "a7329f1ad153d0d6033b78bce79a8778c96014dc9b41f2359a1485145fb75e59",
+          "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 95,
+            "name": "Radio_UVMapBase_BaseColor"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "从实际面板原图旋转读字，Radiometer SMG1 原厂说明核对插口名称。撤掉 AUDIO OUTPUT 的误读，其余过细的电压值和刻度保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\8.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 6,
+      "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+      "region_id": "confirmed-ce79ccd3be8197fe-14",
+      "box": [
+        14.336,
+        293.888,
+        21.504,
+        324.608
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_95.png",
+          "file_sha256": "a7329f1ad153d0d6033b78bce79a8778c96014dc9b41f2359a1485145fb75e59",
+          "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 95,
+            "name": "Radio_UVMapBase_BaseColor"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "从实际面板原图旋转读字，Radiometer SMG1 原厂说明核对插口名称。撤掉 AUDIO OUTPUT 的误读，其余过细的电压值和刻度保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\8.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    },
+    {
+      "csv_row": 7,
+      "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+      "region_id": "confirmed-ce79ccd3be8197fe-15",
+      "box": [
+        101.376,
+        449.536,
+        110.592,
+        480.256
+      ],
+      "sources": [
+        {
+          "path": "sharedassets5.assets_95.png",
+          "file_sha256": "a7329f1ad153d0d6033b78bce79a8778c96014dc9b41f2359a1485145fb75e59",
+          "image_id": "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+          "width": 1024,
+          "height": 1024,
+          "provenance": {
+            "asset_file": "sharedassets5.assets",
+            "path_id": 95,
+            "name": "Radio_UVMapBase_BaseColor"
+          }
+        }
+      ],
+      "confirmation": {
+        "status": "agent_visual_confirmed",
+        "reason": "从实际面板原图旋转读字，Radiometer SMG1 原厂说明核对插口名称。撤掉 AUDIO OUTPUT 的误读，其余过细的电压值和刻度保留。",
+        "reviewer_type": "conversation_agent",
+        "model_label": null,
+        "evidence": "tiered\\agent\\80a21ec6c42e44d56aea668313cf6bd2de2eab670060439767d371edc110c558\\8.png",
+        "package_hash": "938cdfefcfa964d930453abeb781d6018d99b8f1e395dc7c18a6c951af3406d1"
+      }
+    }
+  ],
+  "scan_hash": "fb2cba12aa05126027608950bd7f4482823a0c14229dce19c015f7ea55108f4d",
+  "plan_hash": "b51ea26059bf59110122330d2d08191fc719efea9b2e9eaea109ffad3f009a08",
+  "unresolved_image_ids": [
+    "0624c31b25c17c274269f967a736f16fd4f65a8b816730eb2eadcbbb1e240648",
+    "0e37ed131912ee993a01fa9e92adc1271feff3d31d3f3dda8bbd6ec31f33a26a",
+    "0f63237e964982b5ec9bbca61fe580d804a829c8500408bf96cc7468e512e944",
+    "108ef0624a86bc2100b332251d863765f2270991dad84632219a1a2a9743dfe4",
+    "161f9f45f4fb82259053cbe0d589bade768fc14b709d06ac436679a352bb0103",
+    "1c9d8b0d5e71b0774ff3232a0c0b8c5b51dca4cd9ff0da81c839a9579993a811",
+    "1eb0c70f758891db5a10efdf4fb5028cf8e86f76fa1253e00dcb079f32ba5fd1",
+    "235b0e7d88faef1d2e88014bc61676912c6a2b1f813a457c116d10e5d76ae4fa",
+    "26c04aa9de68795b519f62f5c4c32bb0e9efd716f7bf611ba719dd7801d084d3",
+    "2741f7dea5cb919f8bf35d0c45a5fdcad4646d770731f1b2920f3f22d7c52e6f",
+    "28963ba99dfc3147ba29e12f26157e6eb0e3910e3b6a7b395cef7103abd00a32",
+    "342b3eefe12194be662fe54ac531351551d9ba5d3f132eea24c0e6c0ba33585f",
+    "3d3c6f655038713b95a35f3cec7ac9f1251cbc91af80a81add6d0bcc3b061f08",
+    "45ed21ef24664b47b4f67dc8e24671bb78667cf40c8a2658bf1b201a914433da",
+    "46235482f045ddd3c7ad0460e08c19cf36a7e43355295fe288bc319a8e3e45d3",
+    "4a5627b5a206d1390e13b99d20f37f5de4b5eedf77232c7034ac6e2df6e0e25d",
+    "4b63a005367e3e2b705f1fc74d66853adc0c3fe187af823d8da2da958f638e49",
+    "5ae3b852c7b6d6f311dd77822684bfed3bc2e99645faa6a7860614fd8786b756",
+    "6e06ce4e832a00f3c41cfea6c52205cda1f372ecc1226eb6e1f72e5340bcaa63",
+    "7b5a458e35c7e9ab76fe75f50fd6279e6d2178499b4845f441c3c6f37cce7b51",
+    "8fd7a627c1dca0557f18d225e1c405980a8ecd7486e01f5b8bef8d46274fc314",
+    "9043d063cae97c0a5523f3503ca8ad0f9ee6143bc4ab85a0863201d4628bd8ec",
+    "91c82de0857887af7ad53383fd4ec883f6f5b0b1ce74776448b5aa4221de5bff",
+    "976782e6907a03be022fb07724ccb66b74ce8f9a72f662966c60daafeec8a887",
+    "9b496ca150b699ecba054ff5c58894c356570b4a0a9befda60ee5e52b1b1911c",
+    "9f311007e13e4ce2f34f2eda87f4b3cc702958075c665e3b9d68026d10a67b99",
+    "a801f08f82e49b9d6908d9ad7c05a2e236580a3acf6268c4272d4103d1553947",
+    "c8930d5d59565cac4005f7f8b6356d2bb8438e224cce8671104d80fa54572fea",
+    "cd903000136ae249f24eabc7c32a763ff2c26cd5b7dacb996fbc7dd00010e218",
+    "ce79ccd3be8197febdf30fb0a6ef6315dc072240c13ffd79d8fe6b8e56d0b1ca",
+    "da67117723f91d0cb87e95c7eff1be16d67ea4d02615dea4053fa7218f9e7dfc",
+    "e01f8f49056bbe8d3484086eee7645f07d70269c3dd12e8a032a931e73d92cc2",
+    "e2312e61a2b6b5e4df9bccde425626eb3373ab11a3c74b92872d828bfb7b7e51",
+    "e46e6b298c4cd17f8bbde26c468910a1b33124b643f2b596c62d6200cddeb669",
+    "ea7558d4eaecbd6a4e219fe9128f1abadb2530101fb278f589d9532f7c825ee5",
+    "edb802b1368b5533c62f385d5cb129a4d8d424d09e556d4a88ceb7532af18b7a",
+    "f9fd6cdadf2824ef6cde5a083a83bd8c64f9c0e43907c107851e8fc99c80ba59",
+    "fa0a6f94a518e5027aedd73cdca68bc03373b805b1999686c39e6adb70b3910d",
+    "fac4e2a1cb002240fa991753d6d60ca723ccec60b16edcf08d26a27bcecbf7f5"
+  ],
+  "scope": "visually_confirmed_subset",
+  "human_approval": false,
+  "audit_mapping_sha256": "63172e1b81bf26eb1f4356b70ab9245a12d4b98165da3afc6041ad705e041b52"
+}

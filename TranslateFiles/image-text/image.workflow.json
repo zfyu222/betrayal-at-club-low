@@ -1,0 +1,8 @@
+{
+  "workflow": "custom",
+  "backend": "api",
+  "escalation_backend": "api",
+  "source_language": "en",
+  "target_language": "zh-CN",
+  "style": "简体中文的游戏贴图短文。路牌、警示牌、菜单和产品标签简洁清楚，用成熟的中文招牌措辞，尽量不超过原图可容纳幅面。Club Low 采用常规文本术语「低调俱乐部」，全标题采用「低调俱乐部的背叛」。TALES FROM OFF-PEAK CITY 的基础译名统一为「错峰城故事」，VOL. 1 写「第一卷」。同一系列保留相同专名。电气警示保持指令语气。啤酒类型 STOUT 译「世涛」，LAGER 译「拉格」。保留营业时间和必要的换行结构，字面标签可减少多余字。"
+}

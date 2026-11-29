@@ -1,0 +1,604 @@
+{
+  "store_build": 10850944,
+  "runtime_launched": false,
+  "install_receipts": 39,
+  "installed_file_count": 19,
+  "files": {
+    "Betrayal At Club Low_Data/Managed/Assembly-CSharp.dll": {
+      "sha256": "4cbb22b16c00d00692aaa7190f411e9bba63f9a47563a850edda7d78823058ab",
+      "stage": "InterfaceExtras",
+      "passed": true
+    },
+    "Betrayal At Club Low_Data/Managed/ClubLowLocalization.dll": {
+      "sha256": "f5cd0958017512faa1d830a70b71333d9b73d4eba28ab14d56b076d5122db0fc",
+      "stage": "EmbeddedFont",
+      "passed": true
+    },
+    "Betrayal At Club Low_Data/Managed/Unity.TextMeshPro.dll": {
+      "sha256": "c3d7e67fdd68c47ece53ee5262d3a62fef04f9ba491f5560a00afc38515c3824",
+      "stage": "EmbeddedFont",
+      "passed": true
+    },
+    "Betrayal At Club Low_Data/Managed/UnityEngine.UI.dll": {
+      "sha256": "a4e12a217794d60be4379aa8e0e40a1f5bffdef6b12ddac2d1cc87e7e3ac81e6",
+      "stage": "EmbeddedFont",
+      "passed": true
+    },
+    "Betrayal At Club Low_Data/globalgamemanagers": {
+      "sha256": "0ce78230059a39eb10650dc819f1de0c3ddfebb12c410bf8c512a54feb47f601",
+      "stage": "EmbeddedFont",
+      "passed": true
+    },
+    "Betrayal At Club Low_Data/globalgamemanagers.assets": {
+      "sha256": "ebe4d17a3572866fa7ed462b98167d10491490389be9c8bb773a16b2a6b1d84c",
+      "stage": "LocalTest",
+      "passed": true
+    },
+    "Betrayal At Club Low_Data/level0": {
+      "sha256": "4e4dab052a9de59e67333887f3912a459b7e9c3c24357445ae686dab1b37ef82",
+      "stage": "RuntimeSupplement",
+      "passed": true
+    },
+    "Betrayal At Club Low_Data/level1": {
+      "sha256": "ead424a70c6383a686f589e466a28c20585150881c9df132ba395bf9e77c48c9",
+      "stage": "RuntimeSupplement",
+      "passed": true
+    },
+    "Betrayal At Club Low_Data/level2": {
+      "sha256": "89e7be32b1196fdde18501e89b71dad3851cb3b29942b3c6ac198ba4a4de6c9c",
+      "stage": "InterfaceExtras",
+      "passed": true
+    },
+    "Betrayal At Club Low_Data/level3": {
+      "sha256": "ee77e77d13d9c73d9a6dd42e6b94c82a4143940075bb20df27b9192aaff319ec",
+      "stage": "LocalTest",
+      "passed": true
+    },
+    "Betrayal At Club Low_Data/level5": {
+      "sha256": "57159037df91f9be5f4c24cc282187f368fd59a66458763a655efaa5adf06b11",
+      "stage": "LocalTest",
+      "passed": true
+    },
+    "Betrayal At Club Low_Data/level6": {
+      "sha256": "2e349449ad53e927ddb4ebdacacead536c589896b881f97c9ce7107781e55e89",
+      "stage": "LocalTest",
+      "passed": true
+    },
+    "Betrayal At Club Low_Data/level7": {
+      "sha256": "a090fb1968984396c668a5cee5b66a953f2e5a37a18fa8d26199e1c5d4d5f090",
+      "stage": "LocalTest",
+      "passed": true
+    },
+    "Betrayal At Club Low_Data/resources.assets": {
+      "sha256": "96bc8e5f157c6bb861d1e6005550ed69e2297d5dd6176ea9a7c88a7f4a573267",
+      "stage": "EmbeddedFont",
+      "passed": true
+    },
+    "Betrayal At Club Low_Data/sharedassets0.assets": {
+      "sha256": "4715b7b55266a814ef0c1b6f7abfcb44eef273b1ae46c9d6eb7fdb77245a2870",
+      "stage": "PropLabelSupplement",
+      "passed": true
+    },
+    "Betrayal At Club Low_Data/sharedassets1.assets": {
+      "sha256": "83506c3fa4908c4ae547056ced58ad5215e78e706aea70c8d0dd4db4e43038d6",
+      "stage": "InstrumentLabelSupplement",
+      "passed": true
+    },
+    "Betrayal At Club Low_Data/sharedassets2.assets": {
+      "sha256": "763f590ff15acf7e92d29b45ebf0745bdc564a474bc7befd49f79c2d88009eaa",
+      "stage": "MonochromeVSSupplement",
+      "passed": true
+    },
+    "Betrayal At Club Low_Data/sharedassets3.assets": {
+      "sha256": "10844908c31c88baa49f638fefaeaba9ef8d1c0940671b77a749045dcbf01825",
+      "stage": "LocalTest",
+      "passed": true
+    },
+    "Betrayal At Club Low_Data/sharedassets5.assets": {
+      "sha256": "f5a32ddb6b06c49c363e67e4d215304a615a6f3ae3bfd4f479b37dde22df7860",
+      "stage": "InstrumentLabelSupplement",
+      "passed": true
+    }
+  },
+  "unique_texture_sources": 69,
+  "texture_object_count": 70,
+  "textures": [
+    {
+      "asset_file": "globalgamemanagers.assets",
+      "path_id": 33,
+      "name": "cosmo d studios",
+      "pixel_sha256": "d92665e29166e918ab8244ccdb13a337e10d9ba61551fd58d87c956a4bf9121c",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets0.assets",
+      "path_id": 536,
+      "name": "doors_bar",
+      "pixel_sha256": "d5d95c927a631af86db87beece38376616c67329cccbff1d2f27321cd9bdccd9",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets0.assets",
+      "path_id": 560,
+      "name": "menus",
+      "pixel_sha256": "53a6f623508f637d33f4d1abb8a1e68818f7406844bfdf5d0c182e19374c0295",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets0.assets",
+      "path_id": 656,
+      "name": "one dollar bill r1",
+      "pixel_sha256": "d8437c1e8b795b3e084cb43c8b68b6b5da6d5e7a699b57f97452be509eccd46e",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets0.assets",
+      "path_id": 743,
+      "name": "spritesheet",
+      "pixel_sha256": "c666485f9f8be50b8efcf6fec3f556732c32b3b11c972c418626c15f394a0e24",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets0.assets",
+      "path_id": 763,
+      "name": "photos",
+      "pixel_sha256": "9f4476c39e1afff5fb775b3a422e05d17c3ada98de25599de85f710338822595",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets0.assets",
+      "path_id": 767,
+      "name": "11306_shop01_AlbedoTransparency",
+      "pixel_sha256": "163c4ac2a5f052f2ad28cf133ccb2b1608975ccd39ad9f2c836a892a622650b9",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets0.assets",
+      "path_id": 775,
+      "name": "beer_coaster",
+      "pixel_sha256": "2694c141694ad122980d56445bdd8174ba6acf53982b0b8b536b6fee61442b1f",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets0.assets",
+      "path_id": 799,
+      "name": "testpressungen2",
+      "pixel_sha256": "8188039bd09f0453605e24e0dd7adb3ec52ef2e724d6b6483d529d7a7fc07020",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets0.assets",
+      "path_id": 805,
+      "name": "The Society normal",
+      "pixel_sha256": "271bf4d60569aec0307e0f5dc86e414b749cbdf579f669482a7f125243021aaf",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets0.assets",
+      "path_id": 824,
+      "name": "The Society",
+      "pixel_sha256": "16fe63a2bb5c19ff5668b9367be4fbffef50a4a973f36db73b7fd043cd10a136",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets0.assets",
+      "path_id": 838,
+      "name": "blue moose",
+      "pixel_sha256": "6a153425c91025518f68e6f878f0175bd5de7ee1de69be402f659201f7e096b9",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets0.assets",
+      "path_id": 895,
+      "name": "ending 10 - data tank",
+      "pixel_sha256": "29f42d3fe509040bc0e582fbdf825bdfe4c2528748cc066afa3a4e7a4b2e43cb",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets0.assets",
+      "path_id": 904,
+      "name": "The Society Metallic",
+      "pixel_sha256": "30992e50c6cf43accdddf4418a7e780f067c9cbb3f5171085f55374ee9e64151",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets0.assets",
+      "path_id": 921,
+      "name": "blue moose",
+      "pixel_sha256": "6a153425c91025518f68e6f878f0175bd5de7ee1de69be402f659201f7e096b9",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets0.assets",
+      "path_id": 934,
+      "name": "CrateTexture1",
+      "pixel_sha256": "1c4cad74bedebf257ae404c6820cda6a7f4b0641ff9582775a7aa261fd1b2402",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets0.assets",
+      "path_id": 945,
+      "name": "chad blueprint",
+      "pixel_sha256": "f90c24ba821f5fb9f49a3367a94b6c172b5b2c84cee4192fa9ca43228199d570",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets0.assets",
+      "path_id": 948,
+      "name": "DJ-Tech_albedo",
+      "pixel_sha256": "6a5de0f8692345fa98694a241da59b2f213dc1e2cceb527c0fe1fc0a07a98c9a",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets0.assets",
+      "path_id": 953,
+      "name": "The Society Glowing",
+      "pixel_sha256": "6245f356773cdd7d4ad2c02fe343207ed72009ae1b5e343990aebb51d8748a04",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets0.assets",
+      "path_id": 984,
+      "name": "cosmo d studios HQ",
+      "pixel_sha256": "038e48e80449e12350a478d952c99050d64cc8daf5b20c4a035235f126ae74a6",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets0.assets",
+      "path_id": 1032,
+      "name": "beer_taps",
+      "pixel_sha256": "cd6feafa6a9ed4f84f232ce6d37f6c53b639e25c42c164e2008b67c297fcc4f1",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets0.assets",
+      "path_id": 1054,
+      "name": "decal textures",
+      "pixel_sha256": "bb99889650306b0c603456c39f52adbabb40518996eaa0cc1ee1cb34e0c586fd",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets0.assets",
+      "path_id": 1055,
+      "name": "betrayal at club low logo",
+      "pixel_sha256": "48cb8dc55db06f58a72296c1c9d52cdb30dd3eeb38900795edea2e30b2c9a5dc",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets0.assets",
+      "path_id": 1059,
+      "name": "kz_freight_and_hazard_decals_4k sprite",
+      "pixel_sha256": "6bf90548b64bc83e6ef0f6786f0bac8fe94ef0a8f7c0c0f4f8ea560f085b02a8",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets0.assets",
+      "path_id": 1069,
+      "name": "mk2_font",
+      "pixel_sha256": "220f700b18b800a971f1aa0ed991da985b0e7ed698e31b639ee2aa43ad8aba0a",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets0.assets",
+      "path_id": 1118,
+      "name": "CrateBump",
+      "pixel_sha256": "65f1baef50e8788a79f5c688fc34f17e77064a9a623efe0cffc4b2009d0a82d7",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets1.assets",
+      "path_id": 206,
+      "name": "Teaser Trailer Text",
+      "pixel_sha256": "3c32f35cdc1c327bfdbdc37d6792db116c8e38bec75eb54ee0023e7a072bbc46",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets1.assets",
+      "path_id": 223,
+      "name": "mixer",
+      "pixel_sha256": "f24f30abd158dfb238b2c2857ca5f79f101664a3e506b6cacad6b86919e227a9",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets1.assets",
+      "path_id": 247,
+      "name": "Dumpster_green_A_alt",
+      "pixel_sha256": "ac442930764fa5964d6281b1797e00197cf055eb759ce84c29276973482dc683",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets1.assets",
+      "path_id": 272,
+      "name": "subway sign",
+      "pixel_sha256": "795050ccae1e6b635b024fbe8392d4c41e2331e627e7f44739c7ecd1c0971c69",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets1.assets",
+      "path_id": 273,
+      "name": "CLUB SIGN",
+      "pixel_sha256": "5ebf7c7d7c084ebc8c71c06730bb50aa50a0b83a0487208cd5832339e7d40599",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets1.assets",
+      "path_id": 292,
+      "name": "title screen- test pressing",
+      "pixel_sha256": "575b77eedccd332bb36ff211f3d1e140118be82d7aa6ec1cb756771dde1c8ad2",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets1.assets",
+      "path_id": 308,
+      "name": "To GARAGE",
+      "pixel_sha256": "36bfc9293d48620561e22f924a04860bf34be4d1505eb29aeb41fef3d570d72f",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets1.assets",
+      "path_id": 319,
+      "name": "illuminated manuscript",
+      "pixel_sha256": "40fb6b537c132c242609036136558db8b6a71769a3722a8c2054c9ae3f1ae7d9",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets1.assets",
+      "path_id": 328,
+      "name": "service entrance",
+      "pixel_sha256": "6964f27d84dfdb9c08bd9e68fe7405e36568658c10aa387b5827631c2c4cf7e4",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets1.assets",
+      "path_id": 329,
+      "name": "tape_export_Material__31_AlbedoTransparenc",
+      "pixel_sha256": "f9dab2bbe333247a48a75a00eaefe6e6b01432b2bda482da14bc5f909c6717a4",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets1.assets",
+      "path_id": 369,
+      "name": "T_Metal_Door_BaseColor",
+      "pixel_sha256": "23e07f15aa9383b303912f59b5bbc2fdf200de98cc2db7f550e8a7f313b7b551",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets1.assets",
+      "path_id": 372,
+      "name": "dj mixer",
+      "pixel_sha256": "2827dd66b3354f25c237de5a1eb2bd5305c7251527013cc464c67e4834206aeb",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets1.assets",
+      "path_id": 375,
+      "name": "compostBin_Normal",
+      "pixel_sha256": "f4c54abb43cc0afdf6e60656517b4ed40b4f4d4d8a8b5c4cad089df9d90abb71",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets1.assets",
+      "path_id": 384,
+      "name": "stage door",
+      "pixel_sha256": "72d502c4b32ca5cd61785bfbe3139eda3a61a60a6c7a9a5c44fc32132cff9a0d",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets1.assets",
+      "path_id": 393,
+      "name": "tennis match",
+      "pixel_sha256": "8627e26447a2db8c651706c64678e474325f3355a8ce500b9ec4ee7ab670040b",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets1.assets",
+      "path_id": 406,
+      "name": "tape_machine_Base_Color",
+      "pixel_sha256": "5e02862f8c722cfed30043af42c802bb242da88febc9d32ea97c669e99188502",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets1.assets",
+      "path_id": 407,
+      "name": "compostBin_Emission_Alt",
+      "pixel_sha256": "14b45383bcc0434c536a31ddaae3b493aceecea16243bcfc85e3684c7d5a0229",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets1.assets",
+      "path_id": 422,
+      "name": "compostBin_BaseColor_alt",
+      "pixel_sha256": "768005baf2366dc91265ec8181d59e791df93fd777c98f18a2f95923f4562f88",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets2.assets",
+      "path_id": 12,
+      "name": "skill row",
+      "pixel_sha256": "2b1125e69452c59f3aa56151ecf024ce2239324657ae7ec6993118ed1a6c099b",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets2.assets",
+      "path_id": 13,
+      "name": "action button",
+      "pixel_sha256": "558d8e4a40b160c778a23a71cd4af8352ccc2727e55b9caf515eaa6606b3f9c4",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets2.assets",
+      "path_id": 23,
+      "name": "skill row - face upgraded",
+      "pixel_sha256": "d20f5364badfdd04fc6073022e48b887cb89ed3af2479f426e8ec64d2cf5ce2a",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets2.assets",
+      "path_id": 25,
+      "name": "skill row - row upgraded",
+      "pixel_sha256": "d8ffd493f4751ca69a450ec54bb030e824c8c239f6c09d5f6da9acc836b40188",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets2.assets",
+      "path_id": 26,
+      "name": "id_card",
+      "pixel_sha256": "6690110beee2a40def5f4278377205b5d41c6c5e873ad1a8994291ea9c6b2cfa",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets2.assets",
+      "path_id": 32,
+      "name": "helpful condition",
+      "pixel_sha256": "4f92624b5192258d4d35272abfff3ce0737bd82b38e169835f816ecfb4dd364d",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets2.assets",
+      "path_id": 39,
+      "name": "determined",
+      "pixel_sha256": "f5f72a9ede2448ea42893fbcd4d0d2c515ce0e712589feda2f1b66a1ddb49eff",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets2.assets",
+      "path_id": 45,
+      "name": "vs",
+      "pixel_sha256": "519bead468d819816b7a51483ca7f58d63a87bee417b2da4992ef12024c937fe",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets2.assets",
+      "path_id": 51,
+      "name": "skill row - row to ugprade",
+      "pixel_sha256": "a181aaedb24072407dc0bb06c09c9addbf83df3fd38ce3a7f5608a1011ca3c01",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets2.assets",
+      "path_id": 56,
+      "name": "helpful and harmful",
+      "pixel_sha256": "64557b3ca79334428af0a553e62897f3f629ae627c2f88c88e1edc2760c4528d",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets2.assets",
+      "path_id": 57,
+      "name": "deception skill",
+      "pixel_sha256": "fd40431729dcffe6cf9bcb425ec10696899da5ea03f040b9d221eaffa0433a13",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets2.assets",
+      "path_id": 61,
+      "name": "harmful condition",
+      "pixel_sha256": "bd4c6236aac16d76f2a67ce1fbc3b08896a1b5f30898d6d93bb66fab2a6a4d46",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets5.assets",
+      "path_id": 88,
+      "name": "power box - albedo",
+      "pixel_sha256": "53945ab308df581b28020cddf942fbc5744fbb2bae5c0227571cfc44fde709b3",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets5.assets",
+      "path_id": 93,
+      "name": "bottle_3",
+      "pixel_sha256": "cc693aa10b72b1377e0ce523462c04c6b53be3eff792c4bd120a91832a7c657c",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets5.assets",
+      "path_id": 95,
+      "name": "Radio_UVMapBase_BaseColor",
+      "pixel_sha256": "b965ade9af48e7ca715851c7a8a09a07af63f333fd028dfa3d7f9575a6f798f0",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets5.assets",
+      "path_id": 106,
+      "name": "Boxes_BaseColor",
+      "pixel_sha256": "34a8b8b010a561b897d010066c7127153f4b3b31a694324ad9937c370d1dcf89",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets5.assets",
+      "path_id": 120,
+      "name": "Misc_BaseColor",
+      "pixel_sha256": "ff21bc3b0cf586b6a29b12605b828b4a867d7855b3cc8fea1c4193fcfe5731e9",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets5.assets",
+      "path_id": 122,
+      "name": "Electric",
+      "pixel_sha256": "d315f941003d71773f2c7b7c3fc9942ed90578deee1a38cebeda2dde3933267b",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets5.assets",
+      "path_id": 124,
+      "name": "coffin diagram",
+      "pixel_sha256": "114e49588f005f2c6bd9fe9b42f46f72906c76c65c21c9da12653288f88e4baa",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets5.assets",
+      "path_id": 125,
+      "name": "zorlum and sons",
+      "pixel_sha256": "5f73c0d6ebe58d083eca27a2ed07ef2ceeb4cf63aecf09c1ac87523b148e412e",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets5.assets",
+      "path_id": 145,
+      "name": "Screens_Emission",
+      "pixel_sha256": "5b22bd8a69387eeea2d35a7621543d1970c23d7036fc336c51bc5700037eaa24",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets5.assets",
+      "path_id": 149,
+      "name": "bottle_1",
+      "pixel_sha256": "8ea782f76e7e1e25005f67b8984c59db297b3095d072dba8ffc51b0a4bb06167",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets5.assets",
+      "path_id": 155,
+      "name": "bottle_2",
+      "pixel_sha256": "29895b7126221951e5e668375e2c088e8122e567f60ff45a182bac44a86da759",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets5.assets",
+      "path_id": 186,
+      "name": "Radio_Sony_BaseColor",
+      "pixel_sha256": "16b81a70b8cebaa2d6da6f5430c7814b679dfdd65d849557074a36f3a2bffa9c",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets5.assets",
+      "path_id": 204,
+      "name": "Screens",
+      "pixel_sha256": "c77a56b2809fadd0224f4c0ea849c5ade47d086c4d545eb6b28bbfddb3e76346",
+      "passed": true
+    },
+    {
+      "asset_file": "sharedassets5.assets",
+      "path_id": 212,
+      "name": "BottlesCans_BaseColor",
+      "pixel_sha256": "e177443666180824ad5622ce24671e0f79b2fe98b5636dea8e972032d7c7c51d",
+      "passed": true
+    }
+  ],
+  "neon_mesh": {
+    "asset_file": "sharedassets0.assets",
+    "path_id": 1462,
+    "vertices": 9202,
+    "triangle_faces": 3890,
+    "passed": true
+  }
+}
