@@ -135,10 +135,10 @@
 - 已定位的运行时提示和界面显示名已回填。中文对白的逐词显示节奏沿用原游戏空格分段行为，需要实机确认。
 - 当前手工检查仅覆盖静态资源、字形可用性和安装哈希。游戏流程仍待实机测试。
 
-## 对外发布准备
+## 对外发布
 
-- 候选版本为「低调俱乐部的背叛_子非鱼汉化1.0.zip」，适用 Windows Steam v1.07（Build 10850944）。通过原游戏启动入口运行。
-- 在 `Dispatch/Files/` 暂存补丁载荷和 Windows 安装、卸载脚本。玩家说明与配置位于 `Dispatch/Release/`，发布封面见 [成图](Dispatch/Artwork/title.jpg) 与 [来源](Dispatch/Artwork/source.md)。
+- 2026-11-30 发布「低调俱乐部的背叛_子非鱼汉化1.0.zip」，适用 Windows Steam v1.07（Build 10850944）。通过原游戏启动入口运行。[GitHub Release v1.0](https://github.com/zfyu222/betrayal-at-club-low/releases/tag/v1.0)
+- 补丁包含 19 个改动后的游戏文件、字体许可及 Windows 安装和卸载脚本。ZIP 内容通过 CRC 与 SHA-256 检查，并从解压目录回放安装和卸载。玩家说明与配置位于本地 `Dispatch/Release/`，发布封面见 [成图](Dispatch/Artwork/title.jpg) 与 [来源](Dispatch/Artwork/source.md)。
 - 汉化源码、译文与资源映射在游戏独立仓库维护。原始游戏及本地回填资源不进入公开开发仓库。公开工程构建索引见 [BUILD.md](BUILD.md)。
 
 ## 版本记录
@@ -162,3 +162,4 @@
 - 2026-11-29 - 补齐仪表和设备标注，完成本机文件及贴图安装复核。
 - 2026-11-29 - 修正 Unity 中文字体加载，准备 1.0 首发候选。
 - 补译载入语录、排队对白和披萨提示，并修复掷骰面板的英文技能名。
+- 2026-11-30 - 在 GitHub 发布 1.0。
