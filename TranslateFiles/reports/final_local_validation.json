@@ -1,12 +1,12 @@
 {
   "store_build": 10850944,
   "runtime_launched": false,
-  "install_receipts": 39,
+  "install_receipts": 40,
   "installed_file_count": 19,
   "files": {
     "Betrayal At Club Low_Data/Managed/Assembly-CSharp.dll": {
-      "sha256": "4cbb22b16c00d00692aaa7190f411e9bba63f9a47563a850edda7d78823058ab",
-      "stage": "InterfaceExtras",
+      "sha256": "a15367918043bc4bb362493a7187544d296db2449f46fe200be0f927347cb07f",
+      "stage": "SceneFollowup",
       "passed": true
     },
     "Betrayal At Club Low_Data/Managed/ClubLowLocalization.dll": {
@@ -40,8 +40,8 @@
       "passed": true
     },
     "Betrayal At Club Low_Data/level1": {
-      "sha256": "ead424a70c6383a686f589e466a28c20585150881c9df132ba395bf9e77c48c9",
-      "stage": "RuntimeSupplement",
+      "sha256": "d84f5944ae9dd0c120159f807371bd80be6bc8ff837893a5f77b0345ae56eb82",
+      "stage": "SceneFollowup",
       "passed": true
     },
     "Betrayal At Club Low_Data/level2": {
@@ -60,8 +60,8 @@
       "passed": true
     },
     "Betrayal At Club Low_Data/level6": {
-      "sha256": "2e349449ad53e927ddb4ebdacacead536c589896b881f97c9ce7107781e55e89",
-      "stage": "LocalTest",
+      "sha256": "b4427fc8238e0dd39a659e2d1d283c880b464968d0209849dcecf1fab95bd2d5",
+      "stage": "SceneFollowup",
       "passed": true
     },
     "Betrayal At Club Low_Data/level7": {

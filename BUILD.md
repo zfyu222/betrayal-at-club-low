@@ -10,6 +10,8 @@
 - [补充界面译文](betrayal-at-club-low_interface_extras_text_translated.csv) 与 [资源映射](betrayal-at-club-low_interface_extras_text.mapping.json)。
 - [首批图片译文](betrayal-at-club-low_images_text_translated.csv)、[图片坐标](betrayal-at-club-low_images_text.mapping.json) 和 [后续图片批次](TranslateFiles/)。
 
+- [载入语录、排队对白及配方提示](TranslateFiles/scene-followup/betrayal-at-club-low_scene_followup_text_translated.csv) 与 [资源映射](TranslateFiles/scene-followup/betrayal-at-club-low_scene_followup_text.mapping.json)。
+
 ## 提取、构建与检查
 
 1. 使用 Python 3.12、UnityPy、Pillow、fontTools 及 Brotli。用 [extract_text.py](extract_text.py)、[extract_runtime_text.py](extract_runtime_text.py)、[extract_display_names.py](extract_display_names.py)、[extract_interface_extras.py](extract_interface_extras.py) 从相同 Build 的原版 Unity 资源和托管程序集重提源文。公开仓库保留映射，首次提取请在临时项目副本运行，并核对重提的映射与公开快照。
@@ -22,6 +24,13 @@
    ./FontPatch/build_fonts.ps1 -Managed '<原版 Managed 目录>' -Output 'Repack/font/Betrayal At Club Low_Data/Managed'
    ```
 
-5. 构建脚本重新加载 Unity 资源核对文本、贴图和字体；[install_patch.py](install_patch.py) 备份并校验实际写入的载荷。安装前先在隔离副本验证，运行时字体和布局另在游戏里查看。字体许可见 [OFL](FontPatch/OFL-NotoSansSC.txt)。
+5. 在前述文本与程序集阶段之后，用 [scene_followup.py](scene_followup.py) 构建场景补译。对已应用界面补译的程序集追加掷骰标题翻译。
+
+   ```powershell
+   python scene_followup.py --data '<合并后的游戏数据目录>' --output 'Repack/scene/Betrayal At Club Low_Data'
+   dotnet run --project RuntimePatch/DisplayNames.csproj -- '<上阶段 Assembly-CSharp.dll>' --skill-title '<输出 Assembly-CSharp.dll>'
+   ```
+
+6. 构建脚本重新加载 Unity 资源核对文本、贴图和字体；[install_patch.py](install_patch.py) 备份并校验实际写入的载荷。安装前先在隔离副本验证，运行时字体和布局另在游戏里查看。字体许可见 [OFL](FontPatch/OFL-NotoSansSC.txt)。
 
 玩家版入口见 [GitHub Releases](https://github.com/zfyu222/betrayal-at-club-low/releases/)。

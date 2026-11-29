@@ -18,3 +18,5 @@
 /TranslateFiles/image-props/*_text_translated.csv -text
 /TranslateFiles/image-instrument/*_text.csv -text
 /TranslateFiles/image-instrument/*_text_translated.csv -text
+/TranslateFiles/scene-followup/*_text.csv -text
+/TranslateFiles/scene-followup/*_text_translated.csv -text

@@ -6,6 +6,37 @@ using var assembly = AssemblyDefinition.ReadAssembly(args[0]);
 var module = assembly.MainModule;
 var methods = module.Types.SelectMany(Walk).SelectMany(t => t.Methods)
     .Where(m => m.HasBody).ToDictionary(m => m.FullName);
+if (args.Length == 3 && args[1] == "--skill-title")
+{
+    if (File.Exists(args[2]))
+        throw new IOException("Specify a new output file.");
+    var skillLookup = module.GetType("ClubLowChineseDisplayNames").Methods.Single(m => m.Name == "Translate");
+    var init = methods.Values.Single(m => m.DeclaringType.Name == "DiceDataManager2" && m.Name == "InitDice");
+    var nameRead = init.Body.Instructions.Single(i =>
+        i.Operand is MethodReference name && name.FullName == "System.String UnityEngine.Object::get_name()" &&
+        i.Previous?.Operand is FieldReference skill && skill.Name == "governingSkill");
+    var titlePrefix = nameRead.Previous.Previous.Previous.Previous.Previous;
+    if (nameRead.Next.Operand is not MethodReference concat ||
+        concat.FullName != "System.String System.String::Concat(System.String,System.String)" ||
+        nameRead.Next.Next.Operand is not MethodReference setter || setter.Name != "set_text" ||
+        titlePrefix.OpCode != OpCodes.Ldstr || !Equals(titlePrefix.Operand, "你的 "))
+        throw new InvalidDataException("The display-only dice title changed.");
+    titlePrefix.Operand = "你的";
+    init.Body.GetILProcessor().InsertAfter(nameRead, Instruction.Create(OpCodes.Call, skillLookup));
+    assembly.Write(args[2]);
+    using var check = AssemblyDefinition.ReadAssembly(args[2]);
+    var saved = check.MainModule.GetType("DiceDataManager2").Methods.Single(m => m.Name == "InitDice");
+    if (!saved.Body.Instructions.Any(i => i.Operand is MethodReference call && call.FullName == skillLookup.FullName &&
+        i.Previous.Operand is MethodReference original && original.Name == "get_name"))
+        throw new InvalidDataException("The title lookup did not survive repack.");
+    var loaded = System.Reflection.Assembly.LoadFile(Path.GetFullPath(args[2]));
+    var lookup = loaded.GetType("ClubLowChineseDisplayNames", throwOnError: true)!.GetMethod("Translate")!;
+    foreach (var key in new[] {"Wisdom", "Cooking", "Deception", "Music", "Observation", "Physique", "Wit", "ANY"})
+        if (Equals(lookup.Invoke(null, [key]), key))
+            throw new InvalidDataException("Missing reviewed skill name: " + key);
+    Console.WriteLine("Verified existing skill translations at the dice-title render call.");
+    return;
+}
 if (args.Length == 1)
 {
     string[] classes = ["InfoPanel", "InfoPanelDiceFace", "ConditionsHUDMan", "CharacterSheetCondition",

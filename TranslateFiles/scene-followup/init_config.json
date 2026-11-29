@@ -1,0 +1,20 @@
+{
+  "workflow": "custom",
+  "backend": "api",
+  "escalation_backend": "api",
+  "source_language": "en",
+  "target_language": "zh-CN",
+  "game_background": "## 游戏信息\n- 原名：Betrayal At Club Low\n- 中文名：低调俱乐部的背叛（工作译名）\n- 开发与发行：Cosmo D Studios\n- 发行平台：Steam（Windows），2022 年 9 月 9 日发售\n- 本机 Steam Build ID：10850944\n- 引擎：Unity 2021.2.14f1 Mono\n- 原语言：英语界面及字幕\n\n## 游戏简介\n\n你扮成披萨外送员，混进由棺材工厂改建的夜店，营救一名险些暴露身份的同伴。七项技能通过可逐面升级的骰子检定，选择与掷骰结果共同决定行动和结局。[Steam 商店](https://store.steampowered.com/app/1885750/Betrayal_At_Club_Low/)\n\n## 汉化目标\n- 范围：剧情、界面、检定、场景文字及可辨认的图片文字\n- 目标语言：简体中文\n- 图片文字翻译：启用",
+  "exclusions": [
+    {
+      "info": "Club Low 对话标记、动作图标和玩家姓名替换",
+      "regex": "\\[\\[[^\\]]+\\]\\]|\\[/?(?:q[0-9]*|f|s|ms|d[0-9]*|c|CLUE|-)\\]|\\$Name|\\bGrosso\\b"
+    },
+    {
+      "info": "运行时拼接的颜色标签前缀",
+      "regex": "<color=#(?![0-9A-Fa-f]{6,8}>)"
+    }
+  ],
+  "glossary_review_batch_records": 12,
+  "style": "俱乐部排队路人的短促口语、载入画面引用与披萨发现通知。正式专名为低调俱乐部、查德·布鲁普林特（单称 Blueprint 可译布鲁普林特）、大莫、红披萨、白披萨、奶奶的披萨。载入引用保留完整引文、署名、年份；俚语贴合情绪，通知简短并保持三种配方提示句式一致。"
+}

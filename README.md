@@ -123,6 +123,8 @@
 
 - 主菜单与统计面板的中文方块复现后，Player.log 显示 Unity 无法加载微软雅黑字形。改用嵌入 Unity Resources 的 Noto Sans SC，TextMesh Pro 和旧版 Unity UI 共同使用这份字体。已核对迁移后 2,230 个译文汉字的字形覆盖，以及本机 5 个更新文件的 SHA-256。原件备份位于 `Repack/EmbeddedFont/InstallReceipt/originals/`。字体来源和许可证见 [Google Fonts](https://github.com/google/fonts/tree/main/ofl/notosanssc) 与 [OFL](FontPatch/OFL-NotoSansSC.txt)。
 
+- 实机反馈定位到载入语录的两份副本、排队路人的独立气泡对白，以及用 `RaiseWithID` 显示的三种披萨配方提示。通过既有 API 路线独立润色、审校 47 条译文，另在 16 处完全一致的引语位置复用，合计回读验证 63 处。掷骰面板的技能标题在显示调用前复用已审校的技能名称，保留原逻辑索引。原件备份位于 `Repack/SceneFollowup/InstallReceipt/originals/`。
+
 ## 首测方式
 
 在 Steam 库正常启动游戏。查看主菜单和角色创建，再进入序章，检查教程对白、第一次掷骰及对战图标。进场后查看俱乐部、舞台方向标牌及地铁标牌。建议记录出现方框、截断、富文本异常、残余英文或互动停滞的位置。
@@ -159,3 +161,4 @@
 - 2026-11-29 - 回填立体霓虹字、菜单题头、唱盘、鹿群海报、彩绘手稿、磁带及设备铭文。
 - 2026-11-29 - 补齐仪表和设备标注，完成本机文件及贴图安装复核。
 - 2026-11-29 - 修正 Unity 中文字体加载，准备 1.0 首发候选。
+- 补译载入语录、排队对白和披萨提示，并修复掷骰面板的英文技能名。

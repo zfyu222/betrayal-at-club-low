@@ -1,0 +1,331 @@
+{
+  "1": {
+    "resource": "level1#14315/boolComparisonEvents/0/falseEvents/m_PersistentCalls/m_Calls/2/m_Arguments/m_StringArgument",
+    "group": "BooleanComparisonActions",
+    "speaker": "Discovered - Grandma Pizza",
+    "text_type": "BooleanComparisonActions",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "2": {
+    "resource": "level1#14486/boolComparisonEvents/0/falseEvents/m_PersistentCalls/m_Calls/2/m_Arguments/m_StringArgument",
+    "group": "BooleanComparisonActions",
+    "speaker": "Discovered - White Pizza",
+    "text_type": "BooleanComparisonActions",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "3": {
+    "resource": "level1#14591/boolComparisonEvents/0/falseEvents/m_PersistentCalls/m_Calls/2/m_Arguments/m_StringArgument",
+    "group": "BooleanComparisonActions",
+    "speaker": "Discovered - Red Pizza",
+    "text_type": "BooleanComparisonActions",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "4": {
+    "resource": "level1#15536/phrases/0",
+    "group": "TextBlockRandom",
+    "speaker": "Text - RANDOM",
+    "text_type": "TextBlockRandom",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "5": {
+    "resource": "level1#15536/phrases/1",
+    "group": "TextBlockRandom",
+    "speaker": "Text - RANDOM",
+    "text_type": "TextBlockRandom",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "6": {
+    "resource": "level1#15536/phrases/2",
+    "group": "TextBlockRandom",
+    "speaker": "Text - RANDOM",
+    "text_type": "TextBlockRandom",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "7": {
+    "resource": "level1#15536/phrases/3",
+    "group": "TextBlockRandom",
+    "speaker": "Text - RANDOM",
+    "text_type": "TextBlockRandom",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "8": {
+    "resource": "level1#15536/phrases/4",
+    "group": "TextBlockRandom",
+    "speaker": "Text - RANDOM",
+    "text_type": "TextBlockRandom",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "9": {
+    "resource": "level1#15536/phrases/5",
+    "group": "TextBlockRandom",
+    "speaker": "Text - RANDOM",
+    "text_type": "TextBlockRandom",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "10": {
+    "resource": "level1#15536/phrases/6",
+    "group": "TextBlockRandom",
+    "speaker": "Text - RANDOM",
+    "text_type": "TextBlockRandom",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "11": {
+    "resource": "level1#15536/phrases/7",
+    "group": "TextBlockRandom",
+    "speaker": "Text - RANDOM",
+    "text_type": "TextBlockRandom",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "12": {
+    "resource": "level1#15536/phrases/8",
+    "group": "TextBlockRandom",
+    "speaker": "Text - RANDOM",
+    "text_type": "TextBlockRandom",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "13": {
+    "resource": "level1#15536/phrases/9",
+    "group": "TextBlockRandom",
+    "speaker": "Text - RANDOM",
+    "text_type": "TextBlockRandom",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "14": {
+    "resource": "level1#15536/phrases/10",
+    "group": "TextBlockRandom",
+    "speaker": "Text - RANDOM",
+    "text_type": "TextBlockRandom",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "15": {
+    "resource": "level1#15536/phrases/11",
+    "group": "TextBlockRandom",
+    "speaker": "Text - RANDOM",
+    "text_type": "TextBlockRandom",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "16": {
+    "resource": "level1#15536/phrases/12",
+    "group": "TextBlockRandom",
+    "speaker": "Text - RANDOM",
+    "text_type": "TextBlockRandom",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "17": {
+    "resource": "level1#15536/phrases/13",
+    "group": "TextBlockRandom",
+    "speaker": "Text - RANDOM",
+    "text_type": "TextBlockRandom",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "18": {
+    "resource": "level1#15536/phrases/14",
+    "group": "TextBlockRandom",
+    "speaker": "Text - RANDOM",
+    "text_type": "TextBlockRandom",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "19": {
+    "resource": "level1#15536/phrases/15",
+    "group": "TextBlockRandom",
+    "speaker": "Text - RANDOM",
+    "text_type": "TextBlockRandom",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "20": {
+    "resource": "level1#15749/phrases/0",
+    "group": "TextBubbleControl",
+    "speaker": "Edna's Floating Text",
+    "text_type": "TextBubbleControl",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "21": {
+    "resource": "level1#15749/phrases/1",
+    "group": "TextBubbleControl",
+    "speaker": "Edna's Floating Text",
+    "text_type": "TextBubbleControl",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "22": {
+    "resource": "level1#15749/phrases/2",
+    "group": "TextBubbleControl",
+    "speaker": "Edna's Floating Text",
+    "text_type": "TextBubbleControl",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "23": {
+    "resource": "level1#15749/phrases/3",
+    "group": "TextBubbleControl",
+    "speaker": "Edna's Floating Text",
+    "text_type": "TextBubbleControl",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "24": {
+    "resource": "level1#15810/phrases/0",
+    "group": "TextBubbleControl",
+    "speaker": "Zurb's Flating Text",
+    "text_type": "TextBubbleControl",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "25": {
+    "resource": "level1#15810/phrases/1",
+    "group": "TextBubbleControl",
+    "speaker": "Zurb's Flating Text",
+    "text_type": "TextBubbleControl",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "26": {
+    "resource": "level1#15810/phrases/2",
+    "group": "TextBubbleControl",
+    "speaker": "Zurb's Flating Text",
+    "text_type": "TextBubbleControl",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "27": {
+    "resource": "level1#15810/phrases/3",
+    "group": "TextBubbleControl",
+    "speaker": "Zurb's Flating Text",
+    "text_type": "TextBubbleControl",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "28": {
+    "resource": "level1#15811/phrases/0",
+    "group": "TextBubbleControl",
+    "speaker": "Hans Floating Text",
+    "text_type": "TextBubbleControl",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "29": {
+    "resource": "level1#15811/phrases/1",
+    "group": "TextBubbleControl",
+    "speaker": "Hans Floating Text",
+    "text_type": "TextBubbleControl",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "30": {
+    "resource": "level1#15811/phrases/2",
+    "group": "TextBubbleControl",
+    "speaker": "Hans Floating Text",
+    "text_type": "TextBubbleControl",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "31": {
+    "resource": "level1#15811/phrases/3",
+    "group": "TextBubbleControl",
+    "speaker": "Hans Floating Text",
+    "text_type": "TextBubbleControl",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "32": {
+    "resource": "level1#15814/phrases/0",
+    "group": "TextBubbleControl",
+    "speaker": "Sheela's Floating Text",
+    "text_type": "TextBubbleControl",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "33": {
+    "resource": "level1#15814/phrases/1",
+    "group": "TextBubbleControl",
+    "speaker": "Sheela's Floating Text",
+    "text_type": "TextBubbleControl",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "34": {
+    "resource": "level1#15814/phrases/2",
+    "group": "TextBubbleControl",
+    "speaker": "Sheela's Floating Text",
+    "text_type": "TextBubbleControl",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "35": {
+    "resource": "level1#15814/phrases/3",
+    "group": "TextBubbleControl",
+    "speaker": "Sheela's Floating Text",
+    "text_type": "TextBubbleControl",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "36": {
+    "resource": "level1#15817/phrases/0",
+    "group": "TextBubbleControl",
+    "speaker": "Jay's Floating Text",
+    "text_type": "TextBubbleControl",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "37": {
+    "resource": "level1#15817/phrases/1",
+    "group": "TextBubbleControl",
+    "speaker": "Jay's Floating Text",
+    "text_type": "TextBubbleControl",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "38": {
+    "resource": "level1#15817/phrases/2",
+    "group": "TextBubbleControl",
+    "speaker": "Jay's Floating Text",
+    "text_type": "TextBubbleControl",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "39": {
+    "resource": "level1#15817/phrases/3",
+    "group": "TextBubbleControl",
+    "speaker": "Jay's Floating Text",
+    "text_type": "TextBubbleControl",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "40": {
+    "resource": "level1#15818/phrases/0",
+    "group": "TextBubbleControl",
+    "speaker": "Zent's Floating Text",
+    "text_type": "TextBubbleControl",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "41": {
+    "resource": "level1#15818/phrases/1",
+    "group": "TextBubbleControl",
+    "speaker": "Zent's Floating Text",
+    "text_type": "TextBubbleControl",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "42": {
+    "resource": "level1#15818/phrases/2",
+    "group": "TextBubbleControl",
+    "speaker": "Zent's Floating Text",
+    "text_type": "TextBubbleControl",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "43": {
+    "resource": "level1#15818/phrases/3",
+    "group": "TextBubbleControl",
+    "speaker": "Zent's Floating Text",
+    "text_type": "TextBubbleControl",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "44": {
+    "resource": "level1#15819/phrases/0",
+    "group": "TextBubbleControl",
+    "speaker": "Jer Floating Text",
+    "text_type": "TextBubbleControl",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "45": {
+    "resource": "level1#15819/phrases/1",
+    "group": "TextBubbleControl",
+    "speaker": "Jer Floating Text",
+    "text_type": "TextBubbleControl",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "46": {
+    "resource": "level1#15819/phrases/2",
+    "group": "TextBubbleControl",
+    "speaker": "Jer Floating Text",
+    "text_type": "TextBubbleControl",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  },
+  "47": {
+    "resource": "level1#15819/phrases/3",
+    "group": "TextBubbleControl",
+    "speaker": "Jer Floating Text",
+    "text_type": "TextBubbleControl",
+    "note": "已定译名：查德·布鲁普林特；红披萨、白披萨、奶奶的披萨。按语境复用。"
+  }
+}
