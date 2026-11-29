@@ -138,7 +138,7 @@
 ## 对外发布准备
 
 - 候选版本为「低调俱乐部的背叛_子非鱼汉化1.0.zip」，适用 Windows Steam v1.07（Build 10850944）。通过原游戏启动入口运行。
-- 在 `Dispatch/Files/` 暂存补丁载荷和 Windows 安装、卸载脚本。玩家说明与配置位于 `Dispatch/Release/`，发布封面见 [成图](Dispatch/Artwork/title.png) 与 [来源](Dispatch/Artwork/source.md)。
+- 在 `Dispatch/Files/` 暂存补丁载荷和 Windows 安装、卸载脚本。玩家说明与配置位于 `Dispatch/Release/`，发布封面见 [成图](Dispatch/Artwork/title.jpg) 与 [来源](Dispatch/Artwork/source.md)。
 - 汉化源码、译文与资源映射在游戏独立仓库维护。原始游戏及本地回填资源不进入公开开发仓库。公开工程构建索引见 [BUILD.md](BUILD.md)。
 
 ## 版本记录
